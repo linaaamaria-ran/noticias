@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:45:58.064701+00:00",
+ "generated_at": "2026-11-28T21:43:32.554952+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "Relatora de la ONU llegó a México tras permanecer en un aeropuerto de Costa Rica por prohibición de ingreso: “Presión”",
+   "link": "https://www.semana.com/mundo/articulo/relatora-de-la-onu-llego-a-mexico-tras-permanecer-en-un-aeropuerto-de-costa-rica-por-prohibicion-de-ingreso-presion/202633/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RFDRFGUO5NBCRKXZP4VIVU6XDI.jpg?auth=3fbb6eb8f6f46ac78f015dc8c753526fcc9f3470634c8e8fefcb6a96b1155682&smart=true&width=1024&height=682",
+   "date": "2026-11-28T21:31:33+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Salieron los resultados de Super Astro Sol tras el sorteo de este sábado, 28 de noviembre",
+   "link": "https://www.semana.com/loterias/articulo/salieron-los-resultados-de-super-astro-sol-tras-el-sorteo-de-este-sabado-28-de-noviembre/202654/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MXV6HIOBSJGZJH3INJCC7PRHB4.jpg?auth=9fedd5e1f0e6f463cd8360aa54d68370d13877b1ccbf2632240ce3ba6ea55bce&smart=true&width=1280&height=720",
+   "date": "2026-11-28T21:03:54+00:00"
+  },
+  {
+   "source": "semana",
    "title": "El Sinuano publicó los resultados de sus dos sorteos del 28 de noviembre: estos son los números ganadores",
    "link": "https://www.semana.com/loterias/articulo/el-sinuano-publico-los-resultados-de-sus-dos-sorteos-del-28-de-noviembre-estos-son-los-numeros-ganadores/202639/",
    "summary": "",
@@ -129,20 +145,12 @@
    "date": "2026-11-28T20:08:30+00:00"
   },
   {
-   "source": "semana",
-   "title": "Vincent Kompany explica por qué tiene sentado a Luis Díaz: fue honesto tras debacle del Bayern",
-   "link": "https://www.semana.com/deportes/articulo/vincent-kompany-explica-por-que-tiene-sentado-a-luis-diaz-fue-honesto-tras-debacle-del-bayern/202637/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SXMQ5YEIJFEUBFP7GKXAPZQTNA.jpg?auth=d95247a1d826353a6fddd73b880b0362e07064d0b1b7f72845539598f86a9a46&smart=true&width=1280&height=720",
-   "date": "2026-11-28T20:06:37+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Así era la emisora de $75 millones con la que disidencias de Iván Mordisco buscaban intimidar a comunidades en Argelia, Cauca",
-   "link": "https://www.semana.com/nacion/articulo/asi-era-la-emisora-de-75-millones-con-la-que-disidencias-de-ivan-mordisco-buscaban-intimidar-a-comunidades-en-argelia-cauca/202606/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GILZOULQRFD77APBD34CUP5LIE.jpg?auth=9d78951937638b89a72caac0cfdea7544f8ce3ce13fe8bb38cca6df3a51b26fa&smart=true&width=1280&height=720",
-   "date": "2026-11-28T19:51:06+00:00"
+   "source": "eltiempo",
+   "title": "Peligro en la rumba: desmantelan fábrica clandestina de cocteles en Cali que surtía a bares frecuentados por menores",
+   "link": "https://www.eltiempo.com/colombia/cali/peligro-en-la-rumba-desmantelan-fabrica-clandestina-de-cocteles-en-cali-que-surtia-a-bares-frecuentados-por-menores-3605218",
+   "summary": "Autoridades incautaron 1.400 bolsas de licor y alcohol desnaturalizado avaluados en $20 millones. La red ilícita facturaba $80 millones al mes.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/28/6b0b39a9a8c8a.jpeg",
+   "date": "2026-11-28T20:33:57+00:00"
   },
   {
    "source": "eltiempo",
@@ -181,7 +189,7 @@
    "title": "Familia de colombiana detenida por el ICE recauda fondos para pagar millonaria multa: está en juego su expulsión de Estados Unidos",
    "link": "https://www.eltiempo.com/colombia/familia-de-colombiana-detenida-por-el-ice-recauda-fondos-para-pagar-millonaria-multa-esta-en-juego-su-expulsion-de-estados-unidos-3605164",
    "summary": "Un juez de Estados Unidos fijó una fianza de 25.000 dólares para que la joven pueda salir libre.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/28/6b0af9a99766f.jpeg",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0af9a99766f.r_d.728-1381-0.jpeg",
    "date": "2026-11-28T16:04:10+00:00"
   },
   {
@@ -201,76 +209,68 @@
    "date": "2026-11-28T15:30:49+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "¿Qué revisar antes de comprar un celular, un televisor o un computador en descuento?",
-   "link": "https://www.eltiempo.com/colombia/que-revisar-antes-de-comprar-un-celular-un-televisor-o-un-computador-en-descuento-3604880",
-   "summary": "Durante Black Friday Colombia, los consumidores podrán encontrar diferentes alternativas de tecnología y otras categorías en una misma plataforma.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/27/6b09a61264230.jpeg",
-   "date": "2026-11-28T15:01:00+00:00"
-  },
-  {
    "source": "infobae",
-   "title": "Deportes Quindío vs. Boca Juniors de Cali EN VIVO, final Primera B 2026: minuto a minuto de la vuelta por el ganador del segundo semestre",
-   "link": "https://www.infobae.com/colombia/deportes/2026/11/28/deportes-quindio-vs-boca-juniors-de-cali-en-vivo-final-primera-b-2026-minuto-a-minuto-de-la-vuelta-por-el-ganador-del-segundo-semestre/",
-   "summary": "El cuyabro necesita una victoria para lograr uno de los dos ascensos a la Liga BetPlay 2027, mientras que los vallecaucanos deben remontar la serie para seguir con vida en la pelea por la “A”",
-   "image": "https://www.infobae.com/resizer/v2/GVJKRZOZRRHWNM7YEZEX3M4K44.jpg?auth=13af4b8a66c5a248e588a4154a133be3d15a11391c363f129387f8a887717020&smart=true&width=2400&height=1509",
-   "date": "2026-11-28T20:42:40+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Un Milei \"furioso\" por el \"fracaso\" argentino: la reacción de los medios británicos tras el fallo del Tribunal del Mar",
-   "link": "https://www.infobae.com/politica/2026/11/28/un-milei-furioso-por-el-fracaso-argentino-la-reaccion-de-los-medios-britanicos-tras-el-fallo-del-tribunal-del-mar/",
-   "summary": "Por 18 votos contra 3, el organismo rechazó el pedido argentino de frenar la explotación petrolera en las Malvinas. La prensa británica lo reflejó como un triunfo del Reino Unido",
-   "image": "https://www.infobae.com/resizer/v2/ZVMW3ELXXJGLRDFF3ALZICAW7I.jpg?auth=94fadcf6539d18207fe050220406b6e9f0c657ef56c6b1791fb9cd803ecc63ec&smart=true&width=1920&height=1080",
-   "date": "2026-11-28T20:42:28+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Terremoto en California: un avión tuvo que abortar su aterrizaje y hubo daños leves en el aeropuerto de Los Ángeles",
-   "link": "https://www.infobae.com/estados-unidos/2026/11/28/delta-1972-vuelva-a-ascender-un-terremoto-en-california-obligo-a-un-avion-a-abortar-su-aterrizaje/",
-   "summary": "El sismo de magnitud 5,0 provocó la caída de paneles del techo y vidrios rotos en el Aeropuerto Internacional de Los Ángeles (LAX)",
-   "image": "https://www.infobae.com/resizer/v2/EGDXGQW3QRA7NFIU2FLF6DTGIA.png?auth=f795bf624a744bb04a55fbe18f0c223a04edc57e63927aad46076a9bb8852f7c&smart=true&width=900&height=600",
-   "date": "2026-11-28T20:41:57+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Cómo evolucionó el televisor en 100 años: de una caja de imágenes a dispositivo inteligente",
-   "link": "https://www.infobae.com/tecno/2026/11/28/como-evoluciono-el-televisor-en-100-anos-de-una-caja-de-imagenes-a-dispositivo-inteligente/",
-   "summary": "Un repaso por la historia de este aparato muestra que el avance tecnológico es cada vez más acelerado",
-   "image": "https://www.infobae.com/resizer/v2/RH4B2ERTAVE5BMORR7TYKWGYHY.png?auth=25741d4d84a991ba8b4f3f6f9ef6c6721d316e35558fca21575d8e05eeec2965&smart=true&width=1920&height=1080",
-   "date": "2026-11-28T20:41:38+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Estudiantes de La Plata busca la gloria en la final de la Copa Libertadores ante Palmeiras",
+   "title": "Estudiantes de La Plata pierde en la final de la Copa Libertadores ante Palmeiras",
    "link": "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
    "summary": "En el estadio Centenario de Montevideo, el Pincha intenta conquistar el quinto trofeo continental de su historia ante el elenco brasileño",
    "image": "https://www.infobae.com/resizer/v2/WAD5MXANHJBEVIZNQDLOT3H7RQ.JPG?auth=758f31f5eca5424e8b0fe4aa22fd3da0b3529da03c97ef39fe3c5be227770b3b&smart=true&width=3041&height=1710",
-   "date": "2026-11-28T20:40:44+00:00"
+   "date": "2026-11-28T21:39:28+00:00"
   },
   {
    "source": "infobae",
-   "title": "EN VIVO | Clima CDMX y resto de México hoy sábado 28 de noviembre: cae aguanieve en el Ajusco",
-   "link": "https://www.infobae.com/mexico/2026/11/28/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-sabado-28-de-noviembre-tormenta-invernal-amenaza-con-lluvias-y-nevadas/",
-   "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-   "image": "https://www.infobae.com/resizer/v2/PQEE3P2OHNDJLOIWIUPB2YYGVE.jpg?auth=533dadf245f11611118ee9c48475d30ea8fa8fc0dbee2c49443c8d1ed6135335&smart=true&width=1920&height=1080",
-   "date": "2026-11-28T20:40:25+00:00"
+   "title": "Definidos los 13 posibles rivales de Perú en las Qualifiers de la Copa Davis 2027: ‘bicolor’ asegura localía solo ante dos países",
+   "link": "https://www.infobae.com/peru/deportes/2026/11/28/definidos-los-13-posibles-rivales-de-peru-en-las-qualifiers-de-la-copa-davis-2027-bicolor-asegura-localia-solo-ante-dos-paises/",
+   "summary": "Luego que Italia y España sacaran boleto a la final de la ‘ensaladera’ en Bolonia, el conjunto conducido por Luis Horna está a la espera del sorteo para conocer a su contrincante en la primera ronda",
+   "image": "https://www.infobae.com/resizer/v2/4BBX76UTIBEG5IUA3BSULQW52I.png?auth=6279190deeebc1b6b9e0c61ae8fc24650ee288296757fc71acc924d0ba5db436&smart=true&width=1920&height=1080",
+   "date": "2026-11-28T21:39:25+00:00"
   },
   {
    "source": "infobae",
-   "title": "¿Esperabas ver a Isaac del Toro en México? Aplazan el Mex Tour y la Clásica de la República",
-   "link": "https://www.infobae.com/mexico/deportes/2026/11/28/esperabas-ver-a-isaac-del-toro-en-mexico-aplazan-el-mex-tour-y-la-clasica-de-la-republica/",
-   "summary": "El Mex Tour y la Clásica de la República fueron aplazados y ya no se disputarán en enero de 2027, como estaba previsto, sino durante el segundo semestre del año.",
-   "image": "https://www.infobae.com/resizer/v2/TLQZDMGK5JFFNMS2U7FUOFTANI.jpg?auth=13bf4444d66cca466a0caa06fb87c2aa39510263e0446d8f1a6b5466b9ca5d79&smart=true&width=2048&height=1365",
-   "date": "2026-11-28T20:40:11+00:00"
+   "title": "México vs Haití En VIVO: sigue el minuto a minuto del partido por el boletó al Mundial Femenil 2027",
+   "link": "https://www.infobae.com/mexico/deportes/2026/11/27/mexico-vs-haiti-cuando-a-que-hora-y-donde-ver-en-vivo-el-partido-clasificatorio-para-el-mundial-femenil-brasil-2027/",
+   "summary": "El conjunto azteca está preparado para obtener su pase mundialista durante este partido, pero las caribeñas quieren sorprender en una jornada que promete un partido de alto nivel",
+   "image": "https://www.infobae.com/resizer/v2/LILTVKHXHRGWHMLM6MIJHX4BFY.jpg?auth=34094a11c8ecfb02964f595522d4045fd9c5a5ff5b7c4c3b80be1b153658ded2&smart=true&width=1920&height=1080",
+   "date": "2026-11-28T21:39:16+00:00"
   },
   {
    "source": "infobae",
-   "title": "Santa Fe vs. Atlético Nacional - EN VIVO cuadrangulares Liga BetPlay: siga aquí el minuto a minuto del partido en El Campín",
-   "link": "https://www.infobae.com/colombia/deportes/2026/11/28/santa-fe-vs-atletico-nacional-en-vivo-cuadrangulares-liga-betplay-siga-aqui-el-minuto-a-minuto-del-partido-en-el-campin/",
-   "summary": "Los “Leones” y el “Verdolaga” vienen de golear en la fecha anterior y una nueva conquista podría fortalecer sus opciones de avanzar desde el grupo A",
-   "image": "https://www.infobae.com/resizer/v2/YPCUWPHRCVE5XIPD5VYPU2RDEA.jpg?auth=1cedf4f30465c1bad77ed3268ee81a74a124cd15a4cc0e485609500f85f087fc&smart=true&width=900&height=601",
-   "date": "2026-11-28T20:40:09+00:00"
+   "title": "Las mejores fotos de la edición número 100 del desfile de Acción de Gracias de Macy’s",
+   "link": "https://www.infobae.com/fotos/2026/11/28/las-mejores-fotos-de-la-edicion-numero-100-del-desfile-de-accion-de-gracias-de-macys/",
+   "summary": "Tras una suspensión inédita en su historia por el mal tiempo, la tradicional celebración recorrió Manhattan con sus globos, bandas, carrozas, artistas y espectáculos de Broadway",
+   "image": "https://www.infobae.com/resizer/v2/ZMKIQRPWIFHBVL6C7X7AQXYSUY.JPG?auth=09cfd614b8d031e051b5ad2007e94d3b571d5ea7932983b4883bec0d0b14fb42&smart=true&width=5473&height=3649",
+   "date": "2026-11-28T21:39:04+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "EN VIVO Quindío vs. Boca Juniors de Cali, final Primera B: minuto a minuto de la vuelta por el ganador del segundo semestre",
+   "link": "https://www.infobae.com/colombia/deportes/2026/11/28/deportes-quindio-vs-boca-juniors-de-cali-en-vivo-final-primera-b-2026-minuto-a-minuto-de-la-vuelta-por-el-ganador-del-segundo-semestre/",
+   "summary": "El cuyabro necesita una victoria para lograr uno de los dos ascensos a la Liga BetPlay 2027, mientras que los vallecaucanos deben remontar la serie para seguir con vida en la pelea por la “A”",
+   "image": "https://www.infobae.com/resizer/v2/GVJKRZOZRRHWNM7YEZEX3M4K44.jpg?auth=13af4b8a66c5a248e588a4154a133be3d15a11391c363f129387f8a887717020&smart=true&width=2400&height=1509",
+   "date": "2026-11-28T21:36:29+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Derek Maltz, exjefe de la DEA, insiste en que Rocha Moya y “El Chapo Isidro” deben ser extraditados a EEUU",
+   "link": "https://www.infobae.com/mexico/2026/11/28/derek-maltz-exjefe-de-la-dea-insiste-en-que-rocha-moya-y-el-chapo-isidro-deben-ser-extraditados-a-eeuu/",
+   "summary": "El exfuncionario estadounidense difundió en X una fotografía elaborada con inteligencia artificial que simuló el traslado del gobernador con licencia de Sinaloa y del líder del Cártel de Guasave",
+   "image": "https://www.infobae.com/resizer/v2/Y6LQ3IP6AVFIBG3VFOH4L6KCAI.jpg?auth=ccdd663b9ee2ff801faed06438b003a07e0edb80ad498d6cd2f8050d2b4ce87d&smart=true&width=1920&height=1080",
+   "date": "2026-11-28T21:35:00+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Cómo cuidar tus plantas de interior durante el invierno: dónde colocarlas antes de diciembre para protegerlas del frío",
+   "link": "https://www.infobae.com/mexico/2026/11/28/como-cuidar-tus-plantas-de-interior-durante-el-invierno-donde-colocarlas-antes-de-diciembre-para-protegerlas-del-frio/",
+   "summary": "Las plantas de interior en invierno pueden deteriorarse antes de que llegue el frío más intenso si siguen en el mismo lugar que ocupaban durante el verano",
+   "image": "https://www.infobae.com/resizer/v2/IJRCGGK5GJDR3GL5R2EXF3SUGY.png?auth=ba9044a65212c52921e2f1f31cdddaa4431428075f3f41219abdd5aee75fa876&smart=true&width=2752&height=1536",
+   "date": "2026-11-28T21:34:29+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Diputados alistan cierre de sesiones con debate de tres reformas: IMSS-Bienestar, seguros médicos y regulación del cabildeo",
+   "link": "https://www.infobae.com/mexico/2026/11/28/diputados-alistan-cierre-de-sesiones-con-debate-de-tres-reformas-imss-bienestar-seguros-medicos-y-regulacion-del-cabildeo/",
+   "summary": "El 15 de diciembre terminará el periodo de sesiones ordinario en el Congreso de la Unión",
+   "image": "https://www.infobae.com/resizer/v2/GM2FB6AZERHIJONLAT5EIAAOWQ.jpeg?auth=8a3e18b63622c335fb9107c0a3b2f443c00a5ecc98717096e4d4aa9a5bf95288&smart=true&width=1474&height=909",
+   "date": "2026-11-28T21:34:18+00:00"
   }
  ]
 }
