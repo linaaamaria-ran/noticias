@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:52:56.591748+00:00",
+ "generated_at": "2026-11-29T03:55:53.314749+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "Ejército incauta más de dos toneladas de marihuana en Funza y confirma la captura de un sospechoso",
+   "link": "https://www.semana.com/nacion/articulo/ejercito-incauta-mas-de-dos-toneladas-de-marihuana-en-funza-y-confirma-la-captura-de-un-sospechoso/202629/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OYPX7M472BDO3M6J5DKLT5PPPE.jpg?auth=fb48976068f0a89d8e5b06f18153b259d6648996accf5cb30c28b09a4ece0a72&smart=true&width=1280&height=960",
+   "date": "2026-11-29T02:59:29+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Orquídea con hojas amarillas y secas: el truco de los 10 minutos para que vuelva a florecer abundante y colorida",
+   "link": "https://www.semana.com/sostenible/medio-ambiente/articulo/orquidea-con-hojas-amarillas-y-secas-el-truco-de-los-10-minutos-para-que-vuelva-a-florecer-abundante-y-colorida/202650/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SXICXATMLJGEBEDSK32UA7X2RI.jpg?auth=e9948ae6ad16a37c5c4c5efad915d88c3122bb3740b09c4d7fd183b88d8b9f79&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T02:55:50+00:00"
+  },
+  {
+   "source": "semana",
    "title": "¿Será su día de suerte? El mensaje de Walter Mercado para cerrar noviembre desde este domingo 29",
    "link": "https://www.semana.com/gente/articulo/sera-su-dia-de-suerte-el-mensaje-de-walter-mercado-para-cerrar-noviembre-desde-este-domingo-29/202643/",
    "summary": "",
@@ -129,20 +145,12 @@
    "date": "2026-11-29T01:50:03+00:00"
   },
   {
-   "source": "semana",
-   "title": "La historia del misterioso lobista de la oficina 210 de la Casa de Nariño que desata un nuevo escándalo en el Gobierno Petro",
-   "link": "https://www.semana.com/politica/articulo/la-historia-del-misterioso-lobista-de-la-oficina-210-de-la-casa-de-narino-que-desata-un-nuevo-escandalo-en-el-gobierno-petro/202619/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NZE2ZAQZ7FGOHK7IVX2MZU5B5Y.png?auth=3cfe76e8efbc1facd982bb915d80e6443ecec1c7df373c7365327d1378a91abf&smart=true&width=4608&height=2592",
-   "date": "2026-11-29T01:45:19+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Los dos equipos que disputarán el otro ascenso a la Liga Betplay: el ganador se unirá a Quindío",
-   "link": "https://www.semana.com/deportes/articulo/los-dos-equipos-que-disputaran-el-otro-ascenso-a-la-liga-betplay-el-ganador-se-unira-a-quindio/202638/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/Q5JZ6WK33JDG5KVZK5U4DMWXIA.jpeg?auth=15911e735db9409cd0426670fe1e5de33851ad043add4a0b7c6ed883e710c4ec&smart=true&width=1920&height=1280",
-   "date": "2026-11-29T01:44:38+00:00"
+   "source": "eltiempo",
+   "title": "Video: así fue el momento exacto del grave accidente en la vía Tuluá-Andalucía, Valle del Cauca, que dejó tres personas atrapadas",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/video-asi-fue-el-momento-exacto-del-grave-accidente-en-la-via-tulua-andalucia-valle-del-cauca-que-dejo-tres-personas-atrapadas-3605282",
+   "summary": "Las imágenes registran el choque entre varios vehículos, incluidos automotores de carga pesada.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/28/6b0b92595460c.png",
+   "date": "2026-11-29T03:25:21+00:00"
   },
   {
    "source": "eltiempo",
@@ -159,14 +167,6 @@
    "summary": "Una mujer de la Policía fue clave en la negociación con los hombres armados que duraron 17 horas en el establecimiento.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06d45758a60.r_d.1150-166-0.png",
    "date": "2026-11-28T22:52:50+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Familia de colombiana detenida por el ICE recauda fondos para pagar millonaria multa: está en juego su expulsión de Estados Unidos",
-   "link": "https://www.eltiempo.com/colombia/familia-de-colombiana-detenida-por-el-ice-recauda-fondos-para-pagar-millonaria-multa-esta-en-juego-su-expulsion-de-estados-unidos-3605164",
-   "summary": "Un juez de Estados Unidos fijó una fianza de 25.000 dólares para que la joven pueda salir libre.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0af9a99766f.r_d.728-1381-0.jpeg",
-   "date": "2026-11-28T21:48:05+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "La lupa en las polémicas del partido Instituto-River: la patada que sacó del partido a Driussi y la mano en su penal fallado",
-   "link": "https://www.infobae.com/deportes/2026/11/29/la-lupa-en-las-polemicas-del-partido-instituto-river-la-patada-que-saco-del-partido-a-driussi-y-la-mano-en-su-penal-fallado/",
-   "summary": "El Millonario se puso en ventaja y luego dilapidó otra chance clara a través de una pena máxima que erró su número 9",
-   "image": "https://www.infobae.com/resizer/v2/O7FYCRFSGJBMPPZ3O5CON7XFYE.jpg?auth=ee67306026570988024a8e106aed083107d040f7e75371df608ab96d25ae4898&smart=true&width=1920&height=1080",
-   "date": "2026-11-29T02:49:08+00:00"
+   "title": "Mulino aclara que la consulta pública sobre la mina de cobre en Panamá no será un referéndum",
+   "link": "https://www.infobae.com/panama/2026/11/29/mulino-aclara-que-la-consulta-publica-sobre-la-mina-de-cobre-en-panama-no-sera-un-referendum/",
+   "summary": "El Ejecutivo conservará la facultad de decidir sobre una eventual reactivación del proyecto, mientras surgen cuestionamientos sobre el papel de la consultora australiana contratada para dirigir el proceso.",
+   "image": "https://www.infobae.com/resizer/v2/3SL3KQPFTST3IVA2XJ6LKNXAGY.jpg?auth=e410faf82acb9bf270254e89122c8c2292702721de7c32f015eb461de3b2ea5a&smart=true&width=800&height=533",
+   "date": "2026-11-29T03:53:41+00:00"
   },
   {
    "source": "infobae",
-   "title": "Autoridades aseguran más de 5 millones de pesos y capturan a mujer vinculada a “La Línea” en Chihuahua",
-   "link": "https://www.infobae.com/mexico/2026/11/29/con-mas-de-5-millones-de-pesos-capturan-a-mujer-vinculada-a-la-linea-en-chihuahua/",
-   "summary": "La detenida formaría parte de la estructura criminal afín al Nuevo Cártel de Juárez",
-   "image": "https://www.infobae.com/resizer/v2/MLTRQ6GRHZGKVPAVNIDXC3RZWY.jpg?auth=6293aef0f1a0527395ce245f25217e2f4dd80265b66d9e6e1f24fdfeb5b4730f&smart=true&width=1920&height=1080",
-   "date": "2026-11-29T02:48:44+00:00"
+   "title": "Alito Moreno cuestiona evasión fiscal de Noroña y se lanza contra Morena: “Desprecian a quienes les pagan”",
+   "link": "https://www.infobae.com/mexico/2026/11/29/alito-moreno-cuestiona-evasion-fiscal-de-norona-y-se-lanza-contra-morena-desprecian-a-quienes-les-pagan/",
+   "summary": "El senador de Morena admitió evadir el pago de impuestos por “resistencia civil”",
+   "image": "https://www.infobae.com/resizer/v2/6G5TEMUVWNBJXADU3RCHKWPINQ.jpg?auth=ad01be8001e065e4d6607b88e59779a57500debffc0fad1a6fc3e1025322876c&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T03:53:31+00:00"
   },
   {
    "source": "infobae",
-   "title": "Atlas vs Toluca EN VIVO: los Diablos Rojos pusieron el 2-1 con un penal de Alexis Vega y de momento están en semifinales",
-   "link": "https://www.infobae.com/mexico/2026/11/28/atlas-vs-toluca-en-vivo-los-rojinegros-buscan-el-pase-a-la-semifinal-del-apertura-2026-en-casa/",
-   "summary": "Los Zorros reciben a los Diablos Rojos en el Estadio Jalisco en cuartos de Liguilla, obligados a imponerse por dos tantos para avanzar",
-   "image": "https://www.infobae.com/resizer/v2/OK5LXXTY4JAXBDX6WVQ3KUL4UI.JPG?auth=7f7e37a6dd9d3ecc0172d9a83870159da5cc6c11a6938bc3f5a4a1a99726e7c8&smart=true&width=3806&height=2573",
-   "date": "2026-11-29T02:48:36+00:00"
+   "title": "Relatora de la ONU llegó a México después de que Costa Rica le negara el ingreso: “Volveré, lo prometo”",
+   "link": "https://www.infobae.com/costa-rica/2026/11/29/relatora-de-la-onu-llego-a-mexico-despues-de-que-costa-rica-le-negara-el-ingreso-volvere-lo-prometo/",
+   "summary": "La abogada italiana permaneció cerca de un día y medio en la terminal de San José, donde había viajado para actividades académicas, antes de continuar su desplazamiento tras la negativa migratoria",
+   "image": "https://www.infobae.com/resizer/v2/7NYWINALA5HFBIZKPGFCEPKF3A.jpg?auth=1889eba425da08e4166a7f36a872bf1faae327528d64746ca98562fbfbe67a60&smart=true&width=3290&height=2194",
+   "date": "2026-11-29T03:53:28+00:00"
   },
   {
    "source": "infobae",
-   "title": "Actualización 3.0 de Infinity Nikki ya disponible en PS5",
-   "link": "https://www.infobae.com/tecno/2026/11/29/actualizacion-30-de-infinity-nikki-ya-disponible-en-ps5/",
-   "summary": "Aproximadamente 10 horas de narración cinemática, mecánicas inéditas y mejoras de accesibilidad integran la versión",
-   "image": "https://www.infobae.com/resizer/v2/6D6RTCNVGNGHXE43WV6V43D6CI.png?auth=afdedea6e3f0aff05e6ef69669bcb6c5c613ba88793193590ce1ef627d1fd858&smart=true&width=1088&height=612",
-   "date": "2026-11-29T02:48:35+00:00"
+   "title": "América vs Rayados EN VIVO: las Águilas acaban de perdonar a Monterrey al filo de media hora",
+   "link": "https://www.infobae.com/mexico/deportes/2026/11/27/america-vs-rayados-en-vivo-donde-y-a-que-hora-ver-el-partido-de-vuelta-de-los-cuartos-de-final-del-apertura-2026/",
+   "summary": "El Estadio Banorte será el escenario donde ambos equipos disputarán su pase a la siguiente ronda",
+   "image": "https://www.infobae.com/resizer/v2/O4Q466IQMBHIVM5PNHNHQSSI3I.png?auth=dff316599dbf58e5300c910b54b06755c713800cd85c4ebe373b4b98ca54c882&smart=true&width=2752&height=1536",
+   "date": "2026-11-29T03:53:16+00:00"
   },
   {
    "source": "infobae",
-   "title": "Adriana Figueroa presenta El intercambio fallido, una comedia navideña inmersiva en Cazafrán Condesa",
-   "link": "https://www.infobae.com/mexico/2026/11/29/adriana-figueroa-presenta-el-intercambio-fallido-una-comedia-navidena-inmersiva-en-cazafran-condesa/",
-   "summary": "En entrevista con Infobae México, la actriz y dramaturga nos habló de la nueva temporada de la puesta en escena",
-   "image": "https://www.infobae.com/resizer/v2/3O2YMRQNVVALHF43RWNPNMJE3Q.JPG?auth=7c57635e36c61364909884da2a3922251b107cf84d5db92c4b4c051197a6af91&smart=true&width=1498&height=1050",
-   "date": "2026-11-29T02:48:14+00:00"
+   "title": "Autoridades erradican cultivo de más de 3,000 plantas de presunta marihuana en Dominicana",
+   "link": "https://www.infobae.com/republica-dominicana/2026/11/29/autoridades-erradican-cultivo-de-mas-de-3000-plantas-de-presunta-marihuana-en-dominicana/",
+   "summary": "Un operativo aéreo y terrestre con la participación de más de 150 efectivos terminó con la erradicación de 3,750 plantas de presunta marihuana en San José de Ocoa, donde las autoridades también encontraron equipos para procesar y empacar la sustancia",
+   "image": "https://www.infobae.com/resizer/v2/JH7IS2FHTNAANIFNJAKOZAFDGI.png?auth=43704113688f9ec3ec2449a3eed8b6a8b2a1967ffbb3d49f4aa27fa4c3c8e677&smart=true&width=1906&height=995",
+   "date": "2026-11-29T03:50:21+00:00"
   },
   {
    "source": "infobae",
-   "title": "Aseguradoras solicitan a Ricardo Monreal negociar reforma que busca evitar abusos en el cobro de las primas por cobertura médica",
-   "link": "https://www.infobae.com/mexico/2026/11/29/aseguradoras-solicitan-a-ricardo-monreal-negociar-reforma-que-busca-evitar-abusos-en-el-cobro-de-las-primas-por-cobertura-medica/",
-   "summary": "La Asociación Mexicana de Instituciones de Seguros (AMIS) consideró que la iniciativa debe tomar en cuenta diferentes puntos de vista",
-   "image": "https://www.infobae.com/resizer/v2/U4F34VRR7NE7ZLXRVL2MWKBTPE.jpg?auth=98f3e0e50965a3630d2e8214f939e172db8848b4d7afa0bbc0ea90ac7049e461&smart=true&width=1920&height=1080",
-   "date": "2026-11-29T02:48:06+00:00"
+   "title": "Betina González: “Hay un momento de la intimidad en la que ya no importa de qué clase social sos, qué estudiaste o qué edad tenés”",
+   "link": "https://www.infobae.com/cultura/2026/11/29/betina-gonzalez-hay-un-momento-de-la-intimidad-en-la-que-ya-no-importa-de-que-clase-social-sos-que-estudiaste-o-que-edad-tenes/",
+   "summary": "Entrevista con la escritora argentina, autora de la novela 'Un amor sin futuro', que narra el romance entre una docente universitaria y uno de sus alumnos, a la vez que aborda el presente pospandemia de los más jóvenes",
+   "image": "https://www.infobae.com/resizer/v2/YO5JKR7TXRGZJLEPSAQRIKZT6A.jpg?auth=fc3aeb1b48099084d7b9471aa1b487676a0316989c437784b042d88719f6d99b&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T03:50:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Felipe Calderón cuestiona los intereses cupulares del PAN rumbo al 2027 y Morena le recuerda su salida del partido",
-   "link": "https://www.infobae.com/mexico/2026/11/29/felipe-calderon-cuestiona-los-intereses-cupulares-del-pan-rumbo-al-2027-y-morena-le-recuerda-su-salida-del-partido/",
-   "summary": "El expresidente de México advirtió al blanquiazul sobre los efectos de las postulaciones rumbo a los comicios del próximo año",
-   "image": "https://www.infobae.com/resizer/v2/FXIZDGMDRVE3JJKP2KIHGR57FU.png?auth=13a77e4724b91552224f3b09795b25c42899e01f06ceb0c05c9381b922c8cd84&smart=true&width=1920&height=1080",
-   "date": "2026-11-29T02:47:56+00:00"
+   "title": "PAN y Somos acusan al INE de “engañar” con los criterios de sobrerrepresentación que aprobó en comisiones",
+   "link": "https://www.infobae.com/mexico/2026/11/29/pan-y-somos-acusan-al-ine-de-enganar-con-los-criterios-de-sobrerrepresentacion-que-aprobo-en-comisiones/",
+   "summary": "Representantes de ambos partidos de oposición expresaron su desacuerdo con el reparto de plurinominales que busca mantener vigente el árbitro electoral",
+   "image": "https://www.infobae.com/resizer/v2/ZKA54QJS5RDF3FKHVS3PYCXSBI.jpg?auth=0678f7fb47fbbc2e6965c3310b4a46ce3a80f584d12029155bd14807fada38ce&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T03:49:55+00:00"
   },
   {
    "source": "infobae",
-   "title": "River Plate vence a Instituto en Alta Córdoba por los cuartos de final del Torneo Clausura: el Millonario falló dos penales",
-   "link": "https://www.infobae.com/deportes/2026/11/28/river-plate-buscara-pisar-fuerte-ante-instituto-en-cordoba-para-meterse-en-las-semifinales-del-clausura-hora-tv-y-posibles-formaciones/",
-   "summary": "El Millonario quiere dar otro paso en el certamen. El vencedor de la llave se medirá a Independiente, que eliminó a Vélez. Televisa ESPN Premium",
-   "image": "https://www.infobae.com/resizer/v2/EORSSKXYGFALNJ2FHCE6W5LHUM.JPG?auth=0fb32905ad51a4b570437f948f2a091f0ceda6ec3a0820dc60ee05a9ce2a9f9a&smart=true&width=2766&height=1556",
-   "date": "2026-11-29T02:46:56+00:00"
+   "title": "Más de 30,000 personas viven sin electricidad en Costa Rica: la estrategia del Gobierno para cerrar esta brecha",
+   "link": "https://www.infobae.com/costa-rica/2026/11/29/mas-de-30000-personas-viven-sin-electricidad-en-costa-rica-la-estrategia-del-gobierno-para-cerrar-esta-brecha/",
+   "summary": "Pese a que el país cuenta con una cobertura eléctrica del 99,4%, miles de habitantes todavía carecen de este servicio básico. Laura Fernández solicitó al ICE elaborar un plan de inversión con metas y plazos definidos para atender a estas poblaciones",
+   "image": "https://www.infobae.com/resizer/v2/OF3B2JKQNVHPZNOEFOQX5IFTOQ.png?auth=c8c75592ba84e3dbcaf1cc47b077480bfb38c40f4720f474f89393bdcacf46b5&smart=true&width=1536&height=1024",
+   "date": "2026-11-29T03:49:24+00:00"
   }
  ]
 }
