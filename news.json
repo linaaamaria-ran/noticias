@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:49:06.091850+00:00",
+ "generated_at": "2026-11-29T19:53:02.097764+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,46 @@
  "items": [
   {
    "source": "semana",
+   "title": "🔴 EN VIVO | Elecciones en España: el PP y Vox obtendrían la mayor representación en el Congreso, según encuesta para RTVE y FORTA",
+   "link": "https://www.semana.com/mundo/articulo/en-vivo-elecciones-en-espana-este-29n-siga-en-tiempo-real-el-avance-de-la-jornada-en-una-votacion-decisiva-para-el-pais/202606/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VCJLLGBDPVC2NFYDYTY7GHOVCY.jpg?auth=403270d75e2ca43abfdec62efd0a9f3a2a923641173726ccebaf92e8592a5180&smart=true&width=3000&height=2000",
+   "date": "2026-11-29T19:42:55+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Ministro de Vivienda: “Con la implosión del edificio Invico, seguimos abriéndole paso a la reconstrucción”",
+   "link": "https://www.semana.com/confidenciales/articulo/ministro-de-vivienda-con-la-implosion-del-edificio-invico-seguimos-abriendole-paso-a-la-reconstruccion/202607/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BM5XN7YTMFFPPI3MQYNIO4K3VU.JPG?auth=45caecee5044dadee6f80e8ba93955504c54379c0c8aa03be4e3dfd4a1af3f9f&smart=true&width=4528&height=3016",
+   "date": "2026-11-29T19:26:07+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "“Se volvió una moda… una vagabundería”: Abelardo De La Espriella quitará escoltas a quienes “no los necesitan”",
+   "link": "https://www.semana.com/politica/articulo/se-volvio-una-moda-una-vagabunderia-abelardo-de-la-espriella-quitara-escoltas-a-quienes-no-lo-necesitan/202602/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/AFAKUG654JHTXL5T4QXGICE634.png?auth=370a9f65205717a7945b8b71c1026ab6bb5c93fd692f89c0113dfaf8d615eb7b&smart=true&width=1280&height=720",
+   "date": "2026-11-29T19:09:22+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Lotería Antioqueñita: resultado de este domingo, 29 de noviembre de 2026",
+   "link": "https://www.semana.com/loterias/articulo/loteria-antioquenita-resultado-de-este-domingo-29-de-noviembre-de-2026/202657/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ANAITNRJKRHTXM6OSIY2QZTDS4.jpg?auth=ec257125488fc528d73afd6a00610ab00a528cb12d8cd37065f3d515b0228fb9&smart=true&width=1280&height=720",
+   "date": "2026-11-29T19:07:57+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "“Te quitaron una pierna, pero no la voz”: Pipe Bueno conmovió a Poncho Zuleta desde el escenario, tras la tragedia de Kbeto",
+   "link": "https://www.semana.com/gente/articulo/te-quitaron-una-pierna-pero-no-la-voz-pipe-bueno-conmovio-a-poncho-zuleta-desde-el-escenario-tras-la-tragedia-de-kbeto/202624/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KYQM7YPWQNB5NFD5MLEUL5GQYM.png?auth=a4ac819be67568fb5d74457bd2b19df32f47c01628f2267d728dfc9a9b5474b2&smart=true&width=1362&height=594",
+   "date": "2026-11-29T18:52:24+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Tabla de posiciones de la Premier League tras la lluvia de goles en el Arsenal vs. Manchester City",
    "link": "https://www.semana.com/deportes/articulo/tabla-de-posiciones-de-la-premier-league-tras-la-lluvia-de-goles-en-el-arsenal-vs-manchester-city/202631/",
    "summary": "",
@@ -105,44 +145,20 @@
    "date": "2026-11-29T18:13:27+00:00"
   },
   {
-   "source": "semana",
-   "title": "Así reaccionó Andrea Petro tras el retiro del cuadro de Gustavo Petro en la Casa de Nariño",
-   "link": "https://www.semana.com/confidenciales/articulo/asi-reacciono-andrea-petro-tras-el-retiro-del-cuadro-de-gustavo-petro-en-la-casa-de-narino/202639/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GKGBCQLTEZAQJHHU2TJLTJKLXM.jpg?auth=3e2eadafa9a6b931e02dff2b84057b2fef128e2ae7839bc7ed97b21a79fb6b0a&smart=true&width=1280&height=720",
-   "date": "2026-11-29T17:54:39+00:00"
+   "source": "eltiempo",
+   "title": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
+   "link": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
+   "summary": "Así resistieron las familias, los hospitales y los comerciantes de Nariño, Putumayo, Caquetá, Cauca y Huila con plantas de diésel e incertidumbre.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06beca12979.r_d.751-208-1.png",
+   "date": "2026-11-29T19:26:19+00:00"
   },
   {
-   "source": "semana",
-   "title": "En medio de su enfermedad, Bruce Willis protagoniza una emotiva foto con su hija: así luce el actor",
-   "link": "https://www.semana.com/gente/articulo/en-medio-de-su-enfermedad-bruce-willis-protagoniza-una-emotiva-foto-con-su-hija-asi-luce-el-actor/202601/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SU2NRYC5PZANHATHTKCRTJDKKI.jpeg?auth=95626792436b731024f7a71918efacc211d899adf415d9833ba4a826d763550d&smart=true&width=1220&height=700",
-   "date": "2026-11-29T17:40:01+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Presidencia informó que Ecopetrol emitió bonos por 2.000 millones de dólares y recibió ofertas por casi 7.000",
-   "link": "https://www.semana.com/politica/articulo/presidencia-informo-que-ecopetrol-emitio-bonos-por-2000-millones-de-dolares-y-recibio-ofertas-por-casi-7000/202652/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SEJ72DQJ7FARLMKHMUFSFM3QJ4.jpg?auth=bd86caa24ca42a812a3df3bfdab23dbd042317dd5c5218af34c4f23de0395c2e&smart=true&width=1170&height=644",
-   "date": "2026-11-29T17:33:52+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Polymarket predice que los partidos de derecha obtendrían la mayoría en las elecciones en España",
-   "link": "https://www.semana.com/confidenciales/articulo/polymarket-predice-que-los-partidos-de-derecha-obtendrian-la-mayoria-en-las-elecciones-en-espana/202624/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/A4P4HYOWLJBCZMCIGST7OGVA2M.jpg?auth=39ce06224d3e14a860497a39e60e1c1574f1e85874d5e17c7bb2c1daf282e823&smart=true&width=1024&height=682",
-   "date": "2026-11-29T17:25:24+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Hugo Rodallega respondió a la declaración de Lucas González: “Nos vemos allá”",
-   "link": "https://www.semana.com/deportes/articulo/hugo-rodallega-le-respondio-a-la-declaracion-de-lucas-gonzalez-nos-vemos-alla/202615/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4TLYKSLGV5DDNAT6JCTSG6DM4E.jpg?auth=1365f8aa3dc09cb03e702280219cfc59c39f8eb7ab73fa6785e31410c81913d8&smart=true&width=1955&height=1013",
-   "date": "2026-11-29T17:18:15+00:00"
+   "source": "eltiempo",
+   "title": "Entre lágrimas y reclamos de justicia, Jericó despidió al empresario mexicano Juan Pablo Olivares, asesinado en Antioquia",
+   "link": "https://www.eltiempo.com/colombia/medellin/entre-lagrimas-y-reclamos-de-justicia-jerico-despidio-al-empresario-mexicano-juan-pablo-olivares-asesinado-en-antioquia-3605360",
+   "summary": "Habitantes del Suroeste antioqueño acompañaron las exequias del inversionista gastronómico y hotelero tras el ataque armado ocurrido en su finca.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c735fd3e99.jpeg",
+   "date": "2026-11-29T18:52:21+00:00"
   },
   {
    "source": "eltiempo",
@@ -178,14 +194,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
-   "link": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
-   "summary": "Así resistieron las familias, los hospitales y los comerciantes de Nariño, Putumayo, Caquetá, Cauca y Huila con plantas de diésel e incertidumbre.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06beca12979.r_d.751-208-1.png",
-   "date": "2026-11-29T17:01:32+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Así cayó el edificio Invico de Pereira, primer gran infraestructura implosionada tras el terremoto del 10 de agosto",
    "link": "https://www.eltiempo.com/colombia/asi-cayo-el-edificio-invico-de-pereira-primer-gran-infraestructura-implosionada-tras-el-terremoto-del-10-de-agosto-3605336",
    "summary": "Menos de 2 segundos tardó en derrumbarse el emblemático edificio Invico de Pereira, el primero en implosionarse después del terremoto.",
@@ -201,76 +209,68 @@
    "date": "2026-11-29T15:32:55+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Operaban en la sombra, con nombres falsos y dejaron una familia marcada por el duelo: así cayó la pareja de falsos médicos en Medellín",
-   "link": "https://www.eltiempo.com/colombia/medellin/operaban-en-la-sombra-con-nombres-falsos-y-dejaron-una-familia-marcada-por-el-duelo-asi-cayo-la-pareja-de-falsos-medicos-en-medellin-3605322",
-   "summary": "Falsos médicos operaban en spas clandestinos de Medellín y Bello; el CTI los capturó y les dictaron cárcel por la muerte de una paciente de 54 años.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c3f98b9c89.jpeg",
-   "date": "2026-11-29T15:17:06+00:00"
-  },
-  {
    "source": "infobae",
-   "title": "Los operarios ultiman el balcón de Génova en el que el PP celebra las victorias e incorporan una pantalla gigante",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/29/los-operarios-ultiman-el-balcon-de-genova-en-el-que-el-pp-celebra-las-victorias-e-incorporan-una-pantalla-gigante/",
+   "title": "El PP y el PSOE se repartirían los 4 escaños en La Rioja, según una encuesta de Sigma 2 para RTVE y Forta",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/29/el-pp-y-el-psoe-se-repartirian-los-4-escanos-en-la-rioja-segun-una-encuesta-de-sigma-2-para-rtve-y-forta/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/WF46F4JEVZGUNDRPXFUSAYC43Q.jpg?auth=505f4cbaa0809a1c66b28d4e0ee31c241175b712ad3eb32252f8a2e8fc39136a&smart=true&width=1600&height=1200",
-   "date": "2026-11-29T18:46:10+00:00"
+   "image": "https://www.infobae.com/resizer/v2/MRBD7I7QZNEP5KSNRBVSVBU7DQ.jpg?auth=fa289565de5a905f32cf86c2ef189d8ae989836ae2f03ebfff946ac3ff287276&smart=true&width=1600&height=900",
+   "date": "2026-11-29T19:48:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "Hidalgo: \"En la primera parte fuimos capaces de competirles durante muchos momentos\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/29/hidalgo-en-la-primera-parte-fuimos-capaces-de-competirles-durante-muchos-momentos/",
+   "title": "Temblor hoy en México 29 de noviembre de 2026: Se registra sismo de magnitud 4.2 en Río Grande, Oaxaca",
+   "link": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
    "summary": "",
-   "image": null,
-   "date": "2026-11-29T18:46:09+00:00"
+   "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T19:47:59+00:00"
   },
   {
    "source": "infobae",
-   "title": "Elecciones generales en España 29-N y cómo avanza la participación, en directo | Las largas colas en los colegios marcan la jornada electoral",
-   "link": "https://www.infobae.com/espana/2026/11/29/elecciones-generales-en-espana-29-n-en-directo-apertura-de-las-mesas-electorales-y-ultima-hora-de-los-candidatos/",
-   "summary": "Seguimos esta jornada histórica en la que 38 millones de ciudadanos deciden un cambio de rumbo con Feijóo a la cabeza o si Sánchez merece cuatro años más",
-   "image": "https://www.infobae.com/resizer/v2/UZB6AERXBFA2DEFKG2VIPREP4Y.JPG?auth=89a1f438029c64924cd6d452576ffe6715ea0b8cfaf23b8ce5c83704bb83c3a1&smart=true&width=5500&height=3094",
-   "date": "2026-11-29T18:46:08+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Bukele advierte a las pandillas de Haití: \"Lo que viene después no será bonito\"",
-   "link": "https://www.infobae.com/america/agencias/2026/11/29/bukele-advierte-a-las-pandillas-de-haiti-lo-que-viene-despues-no-sera-bonito/",
+   "title": "El PP ganaría en Madrid con 16-17 diputados, con Vox en tercer lugar empatado con Frente Amplio, según Sigma Dos",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/29/el-pp-ganaria-en-madrid-con-16-17-diputados-con-vox-en-tercer-lugar-empatado-con-frente-amplio-segun-sigma-dos/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/46BZDR44HVBQ5J6ARYE36UGEIM.jpg?auth=6ceed5a9d9bdc65341ac0a5f7d94d6851e47a10abadf31f4f29937ccec02dedc&smart=true&width=1920&height=1281",
-   "date": "2026-11-29T18:45:52+00:00"
+   "image": "https://www.infobae.com/resizer/v2/HEKH7FKOBRH5VA7BPL3HJVQPZE.jpg?auth=e2a171203a3b5287e7255b9a8d0985776606d5de825883c5de45e80c2a95a1d6&smart=true&width=1600&height=1067",
+   "date": "2026-11-29T19:47:55+00:00"
   },
   {
    "source": "infobae",
-   "title": "George Russell: \"Me sorprende que no haya habido un coche de seguridad virtual\"",
-   "link": "https://www.infobae.com/america/agencias/2026/11/29/george-russell-me-sorprende-que-no-haya-habido-un-coche-de-seguridad-virtual/",
+   "title": "Sheinbaum entrega más de 70 viviendas del Bienestar en Villahermosa: INSUS regularizará propiedades",
+   "link": "https://www.infobae.com/mexico/2026/11/29/sheinbaum-entrega-mas-de-70-viviendas-del-bienestar-en-villahermosa-insus-regularizara-propiedades/",
+   "summary": "La estrategia federal contempla miles de acciones habitacionales en la entidad, entre construcción de inmuebles, mejoramiento de hogares y regularización de propiedades",
+   "image": "https://www.infobae.com/resizer/v2/YSJT273HX5DY7HBICHX5VYH3E4.jpg?auth=70be3fe0e9bd8707568943fd4797a7862c7817b746b7480b38e2ba71bec6f8f2&smart=true&width=1920&height=1080",
+   "date": "2026-11-29T19:47:50+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Junts celebra los datos de participación en \"unas elecciones muy polarizadas\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/29/junts-celebra-los-datos-de-participacion-en-unas-elecciones-muy-polarizadas/",
    "summary": "",
    "image": null,
-   "date": "2026-11-29T18:45:50+00:00"
+   "date": "2026-11-29T19:47:46+00:00"
   },
   {
    "source": "infobae",
-   "title": "Cayetano Rivera evita reabrir viejas heridas tras las palabras de Blanca Romero sobre Eva González",
-   "link": "https://www.infobae.com/america/agencias/2026/11/29/cayetano-rivera-evita-reabrir-viejas-heridas-tras-las-palabras-de-blanca-romero-sobre-eva-gonzalez/",
+   "title": "San Martín vs ADA Jaén EN VIVO HOY: minuto a minuto del partido por final ida de Liga 2 2026",
+   "link": "https://www.infobae.com/peru/deportes/2026/11/29/san-martin-vs-ada-jaen-en-vivo-hoy-minuto-a-minuto-partido-final-ida-liga-2-2026-goles-resumen-resultado/",
+   "summary": "El primer duelo por el ascenso directo a la Primera División el próximo año se jugará en Cajamarca. La definición de la serie tendrá lugar el 6 de diciembre en Lima",
+   "image": "https://www.infobae.com/resizer/v2/MRO5LCD3YZA2ZOULXRWLR2ZL5Y.jpg?auth=7cd2052d31c45d06734ebae1571e653e3d6e6be2ea0b877e6d7cbe751bff0cb3&smart=true&width=1920&height=1020",
+   "date": "2026-11-29T19:47:43+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Un apoderado del BNG, herido tras una discusión en un colegio electoral de Mondariz-Balneario (Pontevedra)",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/29/un-apoderado-del-bng-herido-tras-una-discusion-en-un-colegio-electoral-de-mondariz-balneario-pontevedra/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/ABR4AGM6CVHHPKFYQUL5EC6RVU.jpg?auth=c65650e0b5e86326f67e4f3bf8955fad46c99d7874980470139feda65bceaea8&smart=true&width=640&height=480",
-   "date": "2026-11-29T18:45:33+00:00"
+   "image": "https://www.infobae.com/resizer/v2/EAMAKGVVNJEP5I44TIXE2ZG5ZM.jpg?auth=9e203e1d9308cadf8f3637a90d0e869f6cebfabd0c0ee6d722a927fe8b626105&smart=true&width=1600&height=1067",
+   "date": "2026-11-29T19:47:38+00:00"
   },
   {
    "source": "infobae",
-   "title": "2-2. Donnarumma falla y el Arsenal respira",
-   "link": "https://www.infobae.com/america/agencias/2026/11/29/2-2-donnarumma-falla-y-el-arsenal-respira/",
+   "title": "ERC loa la alta participación: La democracia es más fuerte cuando la gente toma la palabra",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/29/erc-loa-la-alta-participacion-la-democracia-es-mas-fuerte-cuando-la-gente-toma-la-palabra/",
    "summary": "",
    "image": null,
-   "date": "2026-11-29T18:45:29+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Abelardo de la Espriella ordenó evaluar obligaciones de antiguos líderes de las Farc-EP frente a la reparación de víctimas: “No acepto esa posición”",
-   "link": "https://www.infobae.com/colombia/2026/11/29/abelardo-de-la-espriella-ordeno-evaluar-obligaciones-de-antiguos-lideres-de-las-farc-ep-frente-a-la-reparacion-de-victimas-no-acepto-esa-posicion/",
-   "summary": "El presidente de Colombia dijo en Barranquilla que evaluará los compromisos pendientes de antiguos comandantes de la guerrilla relacionados con la reparación del conflicto armado",
-   "image": "https://www.infobae.com/resizer/v2/GQWOLLWEPJAZXANEQ4FVH6AQFU.jpg?auth=a4c0c27e26f2e65b172562efb0e0f1afedbb484fb5758c08902b642f02ff7708&smart=true&width=900&height=600",
-   "date": "2026-11-29T18:45:25+00:00"
+   "date": "2026-11-29T19:47:30+00:00"
   }
  ]
 }
