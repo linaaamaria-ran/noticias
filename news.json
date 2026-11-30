@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:20:35.443566+00:00",
+ "generated_at": "2026-11-30T15:02:26.931117+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -21,7 +21,7 @@
    "ok": false,
    "count": 0,
    "feed": null,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "semana",
@@ -82,195 +82,195 @@
  "items": [
   {
    "source": "semana",
-   "title": "Vicepresidente del Senado, Alejandro Ocampo, propone que el salario mínimo de 2027 aumente al menos un 12 %",
-   "link": "https://www.semana.com/politica/articulo/vicepresidente-del-senado-alejandro-ocampo-propone-que-el-salario-minimo-de-2027-aumente-al-menos-un-12/202606/",
+   "title": "Amaranto Perea, técnico del DIM, regañó públicamente a Agustín Martegani: “No me gustó”",
+   "link": "https://www.semana.com/deportes/articulo/amaranto-perea-tecnico-del-dim-regano-publicamente-a-agustin-martegani-no-me-gusto/202609/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KMKMGYAGIZB2ZATV5YJICQJ6XQ.jpg?auth=0e3ba85f5cb3a2ed70c6b1aeb62eda6d2be5c4e7fb4f78a94572e86397d70806&smart=true&width=3963&height=2642",
-   "date": "2026-11-30T13:15:06+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/D4J34QRJ3BFHXJMSSZDDOLVU6I.jpg?auth=dca76cd6d7975b2d5be316adf50bf3fcba14ecdf44ef29ec65c96a85e1f40ce2&smart=true&width=1280&height=720",
+   "date": "2026-11-30T15:01:09+00:00"
   },
   {
    "source": "semana",
-   "title": "Se acerca la fecha límite: Afinia podría dejar sin luz a miles de usuarios desde el 7 de diciembre",
-   "link": "https://www.semana.com/nacion/articulo/se-acerca-la-fecha-limite-afinia-podria-dejar-sin-luz-a-miles-de-usuarios-desde-el-7-de-diciembre/202630/",
+   "title": "La Alborada marca la llegada de diciembre en Medellín: lo que no debe olvidar antes de comenzar la celebración",
+   "link": "https://www.semana.com/nacion/medellin/articulo/la-alborada-marca-la-llegada-de-diciembre-en-medellin-lo-que-no-debe-olvidar-antes-de-comenzar-la-celebracion/202643/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7JV5KUW3HVF7XNUKDE3Z4N5KLI.jpg?auth=c4d10676153aaafdc074e6020d6b2c01e6d0bc24b2c73f0e878dd26067a87970&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T13:11:30+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/EAFYS7LMXNBF5OBOFIA2PUA4SE.jpg?auth=7f12c64525fc630cb7beb8145477b6d7eb290278f47ba046f75814448beb9152&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T15:00:13+00:00"
   },
   {
    "source": "semana",
-   "title": "Presidente de Israel compartió la historia de un colombiano que murió en operación militar en Gaza",
-   "link": "https://www.semana.com/confidenciales/articulo/presidente-de-israel-compartio-la-historia-de-un-colombiano-que-murio-en-operacion-militar-en-gaza/202623/",
+   "title": "La nevera no siempre debería estar en la cocina: esta es la razón por la que recomiendan cambiarla de lugar",
+   "link": "https://www.semana.com/tecnologia/articulo/la-nevera-no-siempre-deberia-estar-en-la-cocina-esta-es-la-razon-por-la-que-recomiendan-cambiarla-de-lugar/202634/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/LSNICGH34JCDZG5W4KSTR55ZJA.jpg?auth=93383177c71ed877515afae90c77cdb24ca7d7fdce6560b1241e5790cf106c43&smart=true&width=1292&height=677",
-   "date": "2026-11-30T13:09:23+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5MDBCPYSNBENLK5VVETKYNVBTQ.jpg?auth=5ba791c3bfdab995efc483fb866b78ff2855563d7aea35b193fdb69ddf44ed22&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:52:34+00:00"
   },
   {
    "source": "semana",
-   "title": "Redada contra el crimen en Atlántico ordenada por De La Espriella: Policía lidera operativos y habría objetivos de alto valor",
-   "link": "https://www.semana.com/nacion/barranquilla/articulo/redada-contra-el-crimen-en-atlantico-ordenada-por-de-la-espriella-policia-lidera-operativos-y-habria-objetivos-de-alto-valor/202600/",
+   "title": "“Le lancé una cruceta”: Isabella Santo Domingo recordó difícil experiencia en el amor que afectó su salud emocional",
+   "link": "https://www.semana.com/gente/articulo/le-lance-una-cruceta-isabella-santo-domingo-recordo-dificil-experiencia-en-el-amor-que-afecto-su-salud-emocional/202607/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UCVHGFYQBVDA7LL7OVKT4LHZQA.jpeg?auth=c54360308465f43e27bf5f966172ef5c4d8d512606dc0ecef09e8ee3afd82af4&smart=true&width=1280&height=720",
-   "date": "2026-11-30T13:00:00+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/PONZHIUNSVBN3IMX4DQCJCFPXI.jpg?auth=3e90c60f1926dd0343b8c161f8539c572fa0ad9a94befd70efb82182dcc8ea1a&smart=true&width=1640&height=924",
+   "date": "2026-11-30T14:46:07+00:00"
   },
   {
    "source": "semana",
-   "title": "Asesinan a líder social en Chocó: hombres armados lo sacaron de su vivienda y luego fue hallado muerto",
-   "link": "https://www.semana.com/nacion/articulo/asesinan-a-lider-social-en-choco-hombres-armados-lo-sacaron-de-su-vivienda-y-luego-aparecio-muerto/202642/",
+   "title": "Condenan a 5 años de prisión al expresidente francés Nicolas Sarkozy",
+   "link": "https://www.semana.com/mundo/articulo/condenan-a-5-anos-de-prision-al-expresidente-frances-nicolas-sarkozy/202614/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RRH7TMPOEBHFBIPLAIZNFTF7QE.jpg?auth=f88b6d7670406420e8f5beb8f533e904067c983af8f19702dd5e4a1191804a91&smart=true&width=1280&height=720",
-   "date": "2026-11-30T12:53:42+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6ZNPF75QLNCHLNGNB4YFOAXF54.jpg?auth=22036fea341bc60588c618ffaa676527bfc67dce41f8fffe33fff1ac5a6f2ce0&smart=true&width=1200&height=801",
+   "date": "2026-11-30T14:44:14+00:00"
   },
   {
    "source": "semana",
-   "title": "Juanfer Quintero se refirió a la venta del Medellín: esto respondió sobre los compradores",
-   "link": "https://www.semana.com/deportes/articulo/juanfer-quintero-se-refirio-a-la-venta-del-medellin-esto-respondio-sobre-los-compradores/202619/",
+   "title": "ELN sería el responsable del ataque con drones y explosivos en el sur de Bolívar, donde fue asesinado un cabo del Ejército",
+   "link": "https://www.semana.com/nacion/articulo/eln-seria-el-responsable-del-ataque-con-drones-y-explosivos-en-el-sur-de-bolivar-donde-fue-asesinado-un-cabo-del-ejercito/202620/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VWCN55AWMFGRDGJ2FN2M3WZB3U.jpg?auth=b61dbd4ce5fa1a264e8666e34cd9672281c694021e9e4bf99e8b7c9b05257fa8&smart=true&width=1280&height=720",
-   "date": "2026-11-30T12:45:19+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VYYXWURUNVHFFJDBMLORQJBRZU.jpeg?auth=5a346a5ed0589e00f7fad67d2602643bd8f3a67cd5eb463bed6a2afc95ad7b46&smart=true&width=1600&height=1600",
+   "date": "2026-11-30T14:37:20+00:00"
   },
   {
    "source": "semana",
-   "title": "MinDefensa, Jorge Mora, contó qué dijo Abelardo De La Espriella tras enterarse de toma de rehenes en Éxito de Cartagena",
-   "link": "https://www.semana.com/nacion/cartagena/articulo/mindefensa-jorge-mora-conto-que-dijo-abelardo-de-la-espriella-tras-enterarse-de-toma-de-rehenes-en-exito-de-cartagena/202654/",
+   "title": "Odebrecht: Luis Fernando Andrade, expresidente de la ANI, fue absuelto",
+   "link": "https://www.semana.com/nacion/articulo/odebrecht-luis-fernando-andrade-expresidente-de-la-ani-fue-absuelto/202657/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WICUCV3LA5CPXGWVMVQMIFNRTE.jpg?auth=a2c558f5dc73e20f31e7bca25d901f901379aabe5676766957678c19d53b0469&smart=true&width=1280&height=720",
-   "date": "2026-11-30T12:40:54+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OEANV4OMCVFTNPUNR4ARX4IJIA.jpg?auth=e4d7c556f2020ecfe2116befb6a1ab0950d614e7d6b79f6ff399fbc6db303432&smart=true&width=1000&height=530",
+   "date": "2026-11-30T14:31:57+00:00"
   },
   {
    "source": "semana",
-   "title": "Golpe policial en el sur de Bogotá: así fue el operativo que desarticuló a Los Usurpadores, una banda señalada de sembrar temor",
-   "link": "https://www.semana.com/nacion/bogota/articulo/golpe-policial-en-el-sur-de-bogota-asi-fue-el-operativo-que-desarticulo-a-los-usurpadores-una-banda-senalada-de-sembrar-temor/202606/",
+   "title": "Pronóstico de la IA del Egipto vs. Colombia del Mundial Sub-17: marcador y quién clasifica a octavos",
+   "link": "https://www.semana.com/deportes/articulo/pronostico-de-la-ia-del-egipto-vs-colombia-del-mundial-sub-17-marcador-y-quien-clasifica-a-octavos/202619/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/522B4HGXLFFGVEKUPI7PH5BP3U.jpg?auth=aecea44412e3719283970f7f7660318163603e167f88314457a963364cc22854&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T12:32:06+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4MUYOFKHHNFPTPD344SN364IUA.png?auth=2a583c3a76b4640af4e651bbbf1a72abe38b336735d5645bc2f270249761f597&smart=true&width=1280&height=720",
+   "date": "2026-11-30T14:30:19+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Atlántico: Tránsito de Soledad atribuye a una maniobra del motociclista el choque en el que murió y niega que intentara evadir un retén",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/atlantico-transito-de-soledad-atribuye-a-una-maniobra-del-motociclista-el-choque-en-el-que-murio-y-niega-que-intentara-evadir-un-reten-3605481",
-   "summary": "Fabián José Meriño Serrano, domiciliario, murió en el hospital. Después del accidente, un grupo atacó a los agentes y quemó una moto oficial.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d6f4f4190d.png",
-   "date": "2026-11-30T12:48:15+00:00"
+   "title": "Un cabo muerto y seis militares heridos deja nuevo ataque con drones contra la base de San Lucas, el segundo mortal en el sur de Bolívar en noviembre",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/un-cabo-muerto-y-seis-militares-heridos-deja-nuevo-ataque-con-drones-contra-la-base-de-san-lucas-el-segundo-mortal-en-el-sur-de-bolivar-en-noviembre-3605527",
+   "summary": "El cabo primero José Cristóbal Quemba Benavides murió en la guarnición de Montecristo, que ya había sido atacada dos veces en febrero.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/02/6abfb0cd60cdd.jpeg",
+   "date": "2026-11-30T14:45:49+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Balacera en Montelíbano: comerciante enfrenta a tres asaltantes que se colaron por el portón eléctrico de su casa",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/balacera-en-montelibano-comerciante-enfrenta-a-tres-asaltantes-que-se-colaron-por-el-porton-electrico-de-su-casa-3605431",
-   "summary": "El hecho dejó dos presuntos delincuentes heridos y bajo custodia de la Policía. El propietario de la vivienda también resultó lesionado.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0cdea22135f.jpeg",
-   "date": "2026-11-30T12:45:00+00:00"
+   "title": "Del Buen Pastor a Valle del Lili: el preocupante patrón de evasiones de menores que pone contra las cuerdas la custodia en Cali",
+   "link": "https://www.eltiempo.com/colombia/cali/del-buen-pastor-a-valle-del-lili-el-preocupante-patron-de-evasiones-de-menores-que-pone-contra-las-cuerdas-la-custodia-en-cali-3605521",
+   "summary": "En la reciente fuga, algunos menores fueron captados en video. Personería pide reforzar protocolos de seguridad.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d8727e10dc.jpeg",
+   "date": "2026-11-30T14:37:28+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Video | Taxi navideño se roba las miradas en Medellín con luces, renos, un pesebre y un conductor vestido de Papá Noel: 'Eso es trabajar con ganas'",
-   "link": "https://www.eltiempo.com/colombia/medellin/video-taxi-navideno-se-roba-las-miradas-en-medellin-con-luces-renos-un-pesebre-y-un-conductor-vestido-de-papa-noel-eso-es-trabajar-con-ganas-3605475",
-   "summary": "El vehículo de servicio público se ha hecho viral en redes sociales por su particular decoración para celebrar las fiestas de fin de año.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d6bbfee371.png",
-   "date": "2026-11-30T12:33:40+00:00"
+   "title": "La disputa por el Corredor Universitario sube de tono: Estefanel Gutiérrez y Plinio Cedeño siguen cruzando acusaciones tras el choque en la audiencia",
+   "link": "https://www.eltiempo.com/colombia/barranquilla/la-disputa-por-el-corredor-universitario-sube-de-tono-estefanel-gutierrez-y-plinio-cedeno-siguen-cruzando-acusaciones-tras-el-choque-en-la-audiencia-3605506",
+   "summary": "El representante insiste en que al alcalde le interesan los impuestos de la zona. Cedeño dice que con esa plata paga 2.300 becas universitarias.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d830ed5f75.png",
+   "date": "2026-11-30T14:18:35+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Gobernador de Antioquia, Andrés Julián Rendón, se pronuncia tras el rechazo al Área Metropolitana del Valle de San Nicolás: ‘Un no inapelable’",
-   "link": "https://www.eltiempo.com/colombia/medellin/gobernador-de-antioquia-andres-julian-rendon-se-pronuncia-tras-el-rechazo-al-area-metropolitana-del-valle-de-san-nicolas-un-no-inapelable-3605473",
-   "summary": "El mandatario aseguró que seguirá defendiendo la figura asociativa y advirtió que persisten los problemas de movilidad y ordenamiento territorial.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d68a9adbec.png",
-   "date": "2026-11-30T12:22:37+00:00"
+   "title": "Mujer fue asesinada a tiros en plena vía pública de Medellín: la víctima sería una modelo y empresaria venezolana",
+   "link": "https://www.eltiempo.com/colombia/medellin/mujer-fue-asesinada-a-tiros-en-plena-via-publica-de-medellin-la-victima-seria-una-modelo-y-empresaria-venezolana-3605517",
+   "summary": "La mujer fue atacada por sicarios en la madrugada de este domingo 29 de noviembre, en el barrio Bomboná N.º 1, en el centro de la ciudad.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2021/07/28/61013dcfd4f3a.r_d.1500-1000-0.jpeg",
+   "date": "2026-11-30T14:15:03+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Ejército destruyó 16 cilindros bomba y una rampa de lanzamiento en zona rural de Florencia, Caquetá: serían usados contra la población",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/ejercito-destruyo-16-cilindros-bomba-y-una-rampa-de-lanzamiento-en-zona-rural-de-florencia-caqueta-serian-usados-contra-la-poblacion-3605452",
-   "summary": "El material explosivo fue ubicado por tropas de la Décima Segunda Brigada en el corregimiento de Orteguaza.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d3676b3c26.jpeg",
-   "date": "2026-11-30T11:02:27+00:00"
+   "title": "Triple homicidio en Bucaramanga | Las víctimas serían de la misma familia y fueron asesinadas en una fiesta; esto se sabe del crimen",
+   "link": "https://www.eltiempo.com/colombia/santander/triple-homicidio-en-bucaramanga-las-victimas-serian-de-la-misma-familia-y-fueron-asesinadas-en-una-fiesta-esto-se-sabe-del-crimen-3605505",
+   "summary": "Cuatro personas más resultaron heridas. Dos agresores habrían llegado en moto, interrumpieron la fiesta y comenzaron a disparar.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2023/01/20/63ca821184bd7.r_d.475-237-0.jpeg",
+   "date": "2026-11-30T14:02:07+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió esperando un medicamento para la hemofilia: 'Sentí que todo mi mundo se derrumbaba'",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443",
-   "summary": "Catherine Pico recuerda a su hijo de 7 años, quien murió cinco días después de caerse de su bicicleta.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/30/6abd0c68e169c.r_d.209-288-0.webp",
-   "date": "2026-11-30T10:34:31+00:00"
+   "title": "Antioquia: cayó en el aeropuerto de Rionegro pastor dominicano buscado por abuso sexual a una joven de 23 años en una iglesia de Panamá",
+   "link": "https://www.eltiempo.com/colombia/medellin/antioquia-cayo-en-el-aeropuerto-de-rionegro-pastor-dominicano-buscado-por-abuso-sexual-a-una-joven-de-23-anos-en-una-iglesia-de-panama-3605501",
+   "summary": "Policía Nacional y Migración Colombia interceptaron al hombre cuando ingresaba en un vuelo desde Santo Domingo con la intención de entrar a Medellín.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d7d799c7e7.r_d.747-845-0.jpeg",
+   "date": "2026-11-30T13:47:50+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Pico y placa en Bucaramanga para el lunes 30 de noviembre de 2026: conozca las placas que tienen restricción y los horarios",
-   "link": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-lunes-30-de-noviembre-de-2026-conozca-las-placas-que-tienen-restriccion-y-los-horarios-3604914",
-   "summary": "Los vehículos con matrículas terminadas en 5 y 6 no podrán circular durante 14 horas, según la programación del último trimestre del año.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/03/27/67e54afbb0f94.png",
-   "date": "2026-11-30T07:30:00+00:00"
+   "title": "Tragedia en la vía al Suroeste de Antioquia: volqueta sin frenos desata choque múltiple y hay cierre total en Amagá",
+   "link": "https://www.eltiempo.com/colombia/medellin/tragedia-en-la-via-al-suroeste-de-antioquia-volqueta-sin-frenos-desata-choque-multiple-y-hay-cierre-total-en-amaga-3605497",
+   "summary": "Cinco vehículos chocaron en el kilómetro 85+900. La información preliminar habla de víctimas mortales y heridos. Esto se sabe de la emergencia.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d7a60f4124.jpeg",
+   "date": "2026-11-30T13:34:16+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Pico y placa en Pereira para el lunes 30 de noviembre de 2026: estos carros y motos no pueden circular durante 14 horas",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-lunes-30-de-noviembre-de-2026-estos-carros-y-motos-no-pueden-circular-durante-14-horas-3604910",
-   "summary": "La medida estará vigente entre las 6:00 a. m. y las 8:00 p. m. Consulte las terminaciones de placas y las condiciones de circulación.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/02/13/67ae9f4e6cbec.png",
-   "date": "2026-11-30T07:30:00+00:00"
+   "title": "La última pasarela del modelo Felipe Agron: el sueño que nació en Suárez, conquistó México y se quebró con su asesinato en Cali",
+   "link": "https://www.eltiempo.com/colombia/cali/la-ultima-pasarela-del-modelo-felipe-agron-el-sueno-que-nacio-en-suarez-conquisto-mexico-y-se-quebro-con-su-asesinato-en-cali-3605490",
+   "summary": "El joven caucano fue atacado en la madrugada del domingo en el sector de Alto Nápoles, comuna 18.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d760725a30.r_d.532-283-0.jpeg",
+   "date": "2026-11-30T13:24:06+00:00"
   },
   {
    "source": "infobae",
-   "title": "Precio del euro hoy en México: cotización de apertura del 30 de noviembre",
-   "link": "https://www.infobae.com/mexico/2026/11/30/precio-del-euro-hoy-en-mexico-cotizacion-de-apertura-del-30-de-noviembre/",
-   "summary": "La moneda europea ha experimentado una caída respecto a la jornada anterior",
-   "image": "https://www.infobae.com/resizer/v2/SECPEQ3UEBEPTO5YTGXHZONXVI.jpg?auth=a60350129f91e378d96790852b7884fc2c37d962671cef376b5cbfad9b031a16&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T13:16:35+00:00"
+   "title": "Sicarios asesinaron en Medellín a empresaria e influencer venezolana: era señalada de lavado de activos, trata de personas y de haber estafado a un grupo de narcos mexicanos",
+   "link": "https://www.infobae.com/colombia/2026/11/30/sicarios-asesinaron-en-medellin-a-empresaria-e-influencer-venezolana-era-senalada-de-lavado-de-activos-trata-de-personas-y-de-haber-estafado-a-un-grupo-de-narcos-mexicanos/",
+   "summary": "La víctima, de 40 años, recibió tres impactos de bala en el sector Bomboná, mientras las autoridades buscan establecer las razones del crimen",
+   "image": "https://www.infobae.com/resizer/v2/S3ILJL6XC5EITL3WJTM65FUDCA.jpg?auth=6b887ea3034f223043cf3bb177e6e22b7767549591980a5e21e78c2eace2d672&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:57:31+00:00"
   },
   {
    "source": "infobae",
-   "title": "Álvaro Núñez: \"Hay que dar el 110 % porque con lo que estamos dando no nos llega\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/alvaro-nunez-hay-que-dar-el-110-porque-con-lo-que-estamos-dando-no-nos-llega/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T13:16:33+00:00"
+   "title": "Caso Melissa Medina: la influencer dominicana murió intoxicada por múltiples drogas sin recibir atención médica",
+   "link": "https://www.infobae.com/republica-dominicana/2026/11/30/caso-melissa-medina-la-influencer-dominicana-murio-intoxicada-por-multiples-drogas-sin-recibir-atencion-medica/",
+   "summary": "La investigación del Ministerio Público sostiene que la joven de 22 años sufrió convulsiones durante varias horas en un apartamento de Piantini. Su pareja, Eliezer Salvador, está detenido e imputado por violación sexual mediante anulación química de la voluntad y feminicidio agravado",
+   "image": "https://www.infobae.com/resizer/v2/U6CC3M7NPJAORIAKQJ6KAAE6TI.png?auth=b1d0240cb77a5215a80643b2f532cc1bbcb587e0baac767a44720a7673de9d47&smart=true&width=968&height=635",
+   "date": "2026-11-30T14:57:27+00:00"
   },
   {
    "source": "infobae",
-   "title": "Detenido un menor de edad por una agresión homófoba a dos personas en Palma",
-   "link": "https://www.infobae.com/america/agencias/2026/11/30/detenido-un-menor-de-edad-por-una-agresion-homofoba-a-dos-personas-en-palma/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/DEM3ARCTW5BXJOTXRQSTZATJPQ.jpg?auth=7ba14562c6a841b74cca844490a714431abbbb65ad45ce25700e570e42b5d9ac&smart=true&width=1521&height=1068",
-   "date": "2026-11-30T13:16:21+00:00"
+   "title": "Kylie Jenner recuerda la inseguridad que sentía por sus labios antes de recurrir al relleno",
+   "link": "https://www.infobae.com/entretenimiento/2026/11/30/kylie-jenner-recuerda-la-inseguridad-que-sentia-por-sus-labios-antes-de-recurrir-al-relleno/",
+   "summary": "La empresaria contó que usuarios en internet la comparaban con un personaje de dibujos animados por la forma de su cara",
+   "image": "https://www.infobae.com/resizer/v2/5XARKPZVOJCP3B6UE2SQDZDLDE.jpg?auth=f556c17652db03ef9625731c5e49c91d315041cb2599826772392c8be8fe3210&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:57:01+00:00"
   },
   {
    "source": "infobae",
-   "title": "Dólar hoy en Colombia: cotización de apertura del 30 de noviembre",
-   "link": "https://www.infobae.com/colombia/2026/11/30/dolar-hoy-en-colombia-cotizacion-de-apertura-del-30-de-noviembre/",
-   "summary": "Este fue el comportamiento de la divisa estadounidense durante los primeros minutos de la jornada",
-   "image": "https://www.infobae.com/resizer/v2/ZJCMJV5ZMNA2HHZ22JEMTV5DBU.jpg?auth=442e6365c1c0d05e91b6e11012753cbbf45894b4cdfdfa46d7309a2646ff7808&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T13:16:18+00:00"
+   "title": "‘Path of Exile 2′ quiere llegar a Switch 2, pero Nintendo debe resolver un bloqueo técnico",
+   "link": "https://www.infobae.com/malditos-nerds/2026/11/30/path-of-exile-2-quiere-llegar-a-switch-2-pero-nintendo-debe-resolver-un-bloqueo-tecnico/",
+   "summary": "Su port para la consola de Nintendo todavía no está en desarrollo",
+   "image": "https://www.infobae.com/resizer/v2/RRRA26B4ZFBVND2TXHJNEHIVVY.jpg?auth=22b4d394bfbad0a0998a96da5af5b18d69e663d2d566c1209d14a1928c389a92&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:57:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Sabadell, sin margen de error en Hannover; el Barceloneta, a un paso del liderato",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/el-sabadell-sin-margen-de-error-en-hannover-el-barceloneta-a-un-paso-del-liderato/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T13:16:17+00:00"
+   "title": "Liga Peruana de Vóley tendrá una jornada atípica: conoce los duelos programados para este miércoles 2 de diciembre",
+   "link": "https://www.infobae.com/peru/deportes/2026/11/30/liga-peruana-de-voley-tendra-una-jornada-atipica-conoce-los-duelos-programados-para-este-miercoles-2-de-diciembre/",
+   "summary": "La competencia continuará con dos encuentros correspondientes a la novena jornada, que se jugarán antes de que se dispute la fecha 8 durante el fin de semana",
+   "image": "https://www.infobae.com/resizer/v2/PL742OORJVH3DFAOQU5DHRVHIM.png?auth=0517c21d2568da7fa21c846cb5a2ff6c389617269b7cc0990bd3683e0dd7e42e&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:56:20+00:00"
   },
   {
    "source": "infobae",
-   "title": "Movilidad en Bogotá en VIVO hoy, 30 de noviembre: accidente de tránsito en una de las salidas de la ciudad afecta el tránsito",
-   "link": "https://www.infobae.com/colombia/2026/11/30/movilidad-en-bogota-en-vivo-hoy-30-de-noviembre-accidente-de-transito-en-una-de-las-salidas-de-la-ciudad-afecta-el-transito/",
-   "summary": "Siga los detalles del estado de las calles principales en la capital del país, de acuerdo con las autoridades viales",
-   "image": "https://www.infobae.com/resizer/v2/XJJDZM2LJFAS3KMZ4BZI6B766M.jpg?auth=245af6d161e2daa3620acad9de8031eb33dcfe3192970c99163930a251fc4780&smart=true&width=1280&height=720",
-   "date": "2026-11-30T13:16:14+00:00"
+   "title": "El riesgo país se afirma luego de una baja inicial que lo dejó al borde de los 900 puntos",
+   "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-en-las-primeras-operaciones-del-dia/",
+   "summary": "El indicador tocó un mínimo de 904 unidades en el día, pero luego moderó la caída y quedó 14 puntos por debajo del cierre del viernes",
+   "image": "https://www.infobae.com/resizer/v2/35N2SV6OGZB3RK5VYCWHFZQXK4.JPG?auth=ee31ef4c189d9f132ca04bb285fbf661b096590ab0be9dd1d040596484d96aca&smart=true&width=6000&height=4000",
+   "date": "2026-11-30T14:56:16+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Estatuto Marco y la ley del medicamento, reformas sanitarias pendientes para el próximo Gobierno",
-   "link": "https://www.infobae.com/america/agencias/2026/11/30/el-estatuto-marco-y-la-ley-del-medicamento-reformas-sanitarias-pendientes-para-el-proximo-gobierno/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/45K2L6MOHBA57LRRT6DKUPJ3SI.jpg?auth=6799be9dacc085d31143e17a0cf82537b47ee62cd8531b83a8d12014d4fb530b&smart=true&width=1920&height=1280",
-   "date": "2026-11-30T13:16:04+00:00"
+   "title": "Juicio Hotesur - Los Sauces, en vivo: “Máximo Kirchner vendió tierras fiscales a más de 40 veces su valor original”, acusó la fiscalía",
+   "link": "https://www.infobae.com/judiciales/2026/11/30/juicio-hotesur-los-sauces-en-vivo-cristina-y-maximo-kirchner-escuchan-la-acusacion-por-lavado-de-dinero/",
+   "summary": "El TOF N° 5 concluyó con el tramo Los Sauces y ahora avanza con Hotesur. Los acusados siguen la audiencia de forma virtual, y están convocados a comparecer en Comodoro Py para sus indagatorias",
+   "image": "https://www.infobae.com/resizer/v2/FHV24ZZ44NFGFGGG7NA7IXYAEA.jpg?auth=bd428ca8329d0bcb3fbeee856cd226365a50e5437248c58d4876fb7905eef1b5&smart=true&width=2048&height=1152",
+   "date": "2026-11-30T14:55:41+00:00"
   },
   {
    "source": "infobae",
-   "title": "Dólar hoy en Perú: cotización de apertura del 30 de noviembre",
-   "link": "https://www.infobae.com/peru/2026/11/30/dolar-hoy-en-peru-cotizacion-de-apertura-del-30-de-noviembre/",
-   "summary": "Este es el comportamiento de la divisa estadounidense durante los primeros minutos de la jornada",
-   "image": "https://www.infobae.com/resizer/v2/EINX25VSKJDDXKKYCEUZGYZU3M.jpg?auth=a56de4fc6a3f0d321ad13cc9339afc6027fa4ee6b356f2207e89de32692d896f&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T13:16:02+00:00"
+   "title": "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy lunes 30 de noviembre: “No habrá represión” contra el EZLN, afirma la mandataria",
+   "link": "https://www.infobae.com/mexico/2026/11/30/la-mananera-de-la-presidenta-claudia-sheinbaum-hoy-lunes-30-de-noviembre/",
+   "summary": "La mandataria mexicana informa sobre temas de relevancia nacional e internacional y responde a preguntas de la prensa en su conferencia",
+   "image": "https://www.infobae.com/resizer/v2/TIGICDGHOZHTNNFTNBEA6BRDMI.jpg?auth=75fd90e2e2a543b3d37ac1adfa53a3c80651a146d1b5a8a63f8af1221d14501c&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T14:55:38+00:00"
   }
  ]
 }
