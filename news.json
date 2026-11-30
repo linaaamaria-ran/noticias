@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:03:36.907251+00:00",
+ "generated_at": "2026-11-30T21:55:10.850909+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,67 +82,83 @@
  "items": [
   {
    "source": "semana",
-   "title": "WhatsApp pide estar atentos si reciben este mensaje: advierte por qué no deben responderlo",
-   "link": "https://www.semana.com/tecnologia/articulo/whatsapp-pide-estar-atentos-si-reciben-este-mensaje-advierte-por-que-no-deben-responderlo/202634/",
+   "title": "Nueva polémica: congresista presentado como abogado no tiene el título profesional",
+   "link": "https://www.semana.com/politica/articulo/nueva-polemica-congresista-presentado-como-abogado-no-tiene-el-titulo-profesional/202618/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DNKACNFYDVDMPDZEF7ZKL4FTDY.jpg?auth=56224c603cf1f003a1929dce0974068c522b6b55186bcee0219336c14d6301c1&smart=true&width=1280&height=720",
-   "date": "2026-11-30T19:55:34+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GQ3X6QUO4ZERFAF5OFD6M5AKQI.png?auth=b1452b9124144845d14ea53c10310a09bc68070469e532c533c730c7c848fd3f&smart=true&width=950&height=530",
+   "date": "2026-11-30T21:49:18+00:00"
   },
   {
    "source": "semana",
-   "title": "Cristiano Ronaldo y su hijo todavía no pueden jugar juntos: prensa de Arabia explicó la razón",
-   "link": "https://www.semana.com/deportes/articulo/cristiano-ronaldo-y-su-hijo-todavia-no-pueden-jugar-juntos-prensa-de-arabia-explico-la-razon/202620/",
+   "title": "Murió James Russell: Científico detrás de la tecnología que hizo posibles los CD y DVD",
+   "link": "https://www.semana.com/tecnologia/articulo/murio-james-russell-cientifico-detras-de-la-tecnologia-que-hizo-posibles-los-cd-y-dvd/202631/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FOBD5LMQNZHD7ANQG7FEGZY5WU.jpg?auth=6f6debede14ca81b36210e85c6ee09432738c082bd860e05612368c84b24e39c&smart=true&width=1280&height=720",
-   "date": "2026-11-30T19:52:20+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TSF2IG5I2BGB5EQQG3I4KM2LMU.png?auth=26eaf2d3618a9ac94f8457518f003d784f42b430aff067485ff3f1967615e4b4&smart=true&width=3264&height=1832",
+   "date": "2026-11-30T21:48:31+00:00"
   },
   {
    "source": "semana",
-   "title": "Se eleva a tres el número de militares asesinados tras ataque con drones a base del Ejército en el sur de Bolívar",
-   "link": "https://www.semana.com/nacion/articulo/se-eleva-a-tres-el-numero-de-militares-asesinados-tras-ataque-con-drones-a-base-del-ejercito-en-el-sur-de-bolivar/202617/",
+   "title": "Estados Unidos sigue reaccionando a la victoria de Núñez Feijóo en España: Marco Rubio envió mensaje",
+   "link": "https://www.semana.com/mundo/articulo/estados-unidos-sigue-reaccionando-a-la-victoria-de-nunez-feijoo-en-espana-marco-rubio-envio-mensaje/202615/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OLK5WTPKKNAATESVDWDDPEUWCU.jpg?auth=c48d60599af0726eacd4a4c5e83ab9abb7e21d19c851b14dd6f340402aa9ecad&smart=true&width=1000&height=530",
-   "date": "2026-11-30T19:49:17+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/EMC7WDJLJFHRZOKVWB3QUAJJMA.jpg?auth=f593cde087c1d5e577ddd6c6b57a363e40f4b2ec4620c6d5afb4d87fa13781ad&smart=true&width=1280&height=720",
+   "date": "2026-11-30T21:48:15+00:00"
   },
   {
    "source": "semana",
-   "title": "Alcalde de Cali advirtió por la ‘alborada’ y pidió frenar el uso de pólvora",
-   "link": "https://www.semana.com/nacion/cali/articulo/alcalde-de-cali-advirtio-por-la-alborada-y-pidio-frenar-el-uso-de-polvora/202653/",
+   "title": "Cali certificó a 130 jóvenes como agentes de transformación: estas son las comunas beneficiadas",
+   "link": "https://www.semana.com/nacion/cali/articulo/cali-certifico-a-130-jovenes-como-agentes-de-transformacion-estas-son-las-comunas-beneficiadas/202611/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SE46EQW7KFEHPINNZ6F34TLGNA.jpeg?auth=a87503c36f223ae48545fb98753795d9742e3e207f8af494970913e8350ffe4e&smart=true&width=8192&height=5464",
-   "date": "2026-11-30T19:47:53+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UE66RQ4S2BEBHMZH4LHWZ57OA4.jpg?auth=d14268b5b9b6c13eb4ffba5f09b09ba4cdc944f6f5119e435f99882ad1a1c354&smart=true&width=1000&height=530",
+   "date": "2026-11-30T21:40:11+00:00"
   },
   {
    "source": "semana",
-   "title": "Las cuentas de Juan de Acosta, Atlántico, que motivaron un fallo judicial contra la Alcaldía",
-   "link": "https://www.semana.com/nacion/barranquilla/articulo/las-cuentas-de-juan-de-acosta-atlantico-que-motivaron-un-fallo-judicial-contra-la-alcaldia/202640/",
+   "title": "Pico y Placa para Cali: así va a funcionar del 30 de noviembre al 4 de diciembre",
+   "link": "https://www.semana.com/vehiculos/articulo/pico-y-placa-para-cali-asi-va-a-funcionar-del-30-de-noviembre-al-4-de-diciembre/202647/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/PT4GUVKPFFEILIXHDFPDPYJOAA.jpg?auth=13e397d746681f1529a386199443c5f0e8caa8e5b2ae6a3d84efdd483ccbc6a4&smart=true&width=1200&height=801",
-   "date": "2026-11-30T19:47:40+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/P3N6IAYMVNBWHFVXI54HAF2SPQ.webp?auth=9d44244fab62778f7ad84f6f433d080168908a558fb5365128ea0a6c91b8e443&smart=true&width=660&height=400",
+   "date": "2026-11-30T21:36:47+00:00"
   },
   {
    "source": "semana",
-   "title": "Ponencia de Ley de Rescate se conocerá luego de la reunión de congresistas con Abelardo De La Espriella. Hay nuevas fechas",
-   "link": "https://www.semana.com/confidenciales/articulo/ponencia-de-ley-de-rescate-se-conocera-luego-de-la-reunion-de-congresistas-con-abelardo-de-la-espriella-hay-nuevas-fechas/202620/",
+   "title": "“Se logró algo que no se había logrado en 4 años”: José Manuel Restrepo sobre el cierre financiero de La Dorada–Chiriguaná",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/se-logro-algo-que-no-se-habia-logrado-en-4-anos-jose-manuel-restrepo-sobre-el-cierre-financiero-de-la-doradachiriguana/202608/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GBSZMKA4OVBKLEOOA7ZA74DABA.JPEG?auth=ecca80168982ea33d2a72a51fab3f945e556f423c0c60f82ecee0246a9f55c66&smart=true&width=6720&height=4480",
-   "date": "2026-11-30T19:45:30+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/2EBB4HCK3FEZ5GOKPJ73HBIPCU.png?auth=55619bb2901081cac56f95b21d7e3b25358037d33fcbaf6843a8a1795b8f1c89&smart=true&width=1280&height=720",
+   "date": "2026-11-30T21:35:08+00:00"
   },
   {
    "source": "semana",
-   "title": "Decir «estoy bien» no siempre es suficiente: Cali abre la conversación sobre salud mental",
-   "link": "https://www.semana.com/foros-semana/eventos/articulo/decir-estoy-bien-no-siempre-es-suficiente-cali-abre-la-conversacion-sobre-salud-mental/202620/",
+   "title": "“Terminé materias, no me gradué; fue mi decisión”: Isabel Cristina Zuleta reconoce que no terminó maestría en Historia",
+   "link": "https://www.semana.com/politica/articulo/termine-materias-no-me-gradue-fue-mi-decision-isabel-cristina-zuleta-reconoce-que-no-termino-maestria-en-historia/202624/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/2OYGPBGZIREJHIV4HHCCUA6LGE.jpg?auth=ccf5cb72432d2b96a28fa7bd6eca955e4baffca27fe8854bf054bb0ce6854542&smart=true&width=1693&height=2070",
-   "date": "2026-11-30T19:45:20+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XHI6YHUPSNGIFKJFAXWCW7VFZ4.jpeg?auth=c179e532ddecf30e3adddd7e92c57c2877687674eae6a1297955da3c80a16a78&smart=true&width=4451&height=2967",
+   "date": "2026-11-30T21:27:24+00:00"
   },
   {
    "source": "semana",
-   "title": "Sinuano Día y Noche: los resultados que dejó el sorteo de este lunes 30 de noviembre",
-   "link": "https://www.semana.com/loterias/articulo/sinuano-dia-y-noche-los-resultados-que-dejo-el-sorteo-de-este-lunes-30-de-noviembre/202631/",
+   "title": "Super Astro Sol: estos son los números ganadores del 30 de noviembre de 2026",
+   "link": "https://www.semana.com/loterias/articulo/super-astro-sol-estos-son-los-numeros-ganadores-del-30-de-noviembre-de-2026/202635/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/63JFL3RR4JDS7FLF4NKDOIJHTI.jpg?auth=7be7c98490c9fc514c4e5fedee42f9f4b1a4a367a68c3862c07ded86e82ae366&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T19:42:31+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IEBQDN2HMFFTJCLMAG765OMZME.png?auth=2caea21b1164bab4bc1cd2ddccfc3a49151dad701fc8534eab13a2bbc30dd715&smart=true&width=1280&height=720",
+   "date": "2026-11-30T21:23:35+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Asesinato de María Virginia Jiménez, empresaria y reconocida influencer venezolana, en Medellín: las hipótesis que investigan las autoridades",
+   "link": "https://www.eltiempo.com/colombia/medellin/asesinato-de-maria-virginia-jimenez-empresaria-y-reconocida-influencer-venezolana-en-medellin-las-hipotesis-que-investigan-las-autoridades-3605672",
+   "summary": "La mujer estaría vinculada con un salón de belleza ubicado en Zulia, Venezuela.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0de3e6d8c47.r_d.323-140-0.png",
+   "date": "2026-11-30T21:24:26+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Cinco años de planeación, un posible cómplice afuera y otros implicados: las claves que dejó la audiencia por la toma del Éxito Cartagena",
+   "link": "https://www.eltiempo.com/colombia/barranquilla/cinco-anos-de-planeacion-un-posible-complice-afuera-y-otros-implicados-las-claves-que-dejo-la-audiencia-por-la-toma-del-exito-cartagena-3605628",
+   "summary": "La jueza resolvió que existen pruebas suficientes para detención preventiva intramural en una cárcel y puso a los capturados a disposición del Inpec.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0dd2141f630.png",
+   "date": "2026-11-30T21:04:45+00:00"
   },
   {
    "source": "eltiempo",
@@ -150,127 +166,111 @@
    "link": "https://www.eltiempo.com/colombia/cali/tragedia-en-el-pacifico-narinense-al-menos-cinco-muertos-y-15-heridos-tras-explosion-de-embarcacion-con-cilindros-de-gas-3605623",
    "summary": "El alcalde Breiner Paredes solicitó el pronto traslado a Tumaco de los heridos.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0dc9e723e71.r_d.486-532-0.jpeg",
-   "date": "2026-11-30T19:20:58+00:00"
+   "date": "2026-11-30T20:48:00+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Minvivienda abre convocatoria para postular viviendas nuevas en cinco departamentos y avanzar en la reconstrucción tras el terremoto en Colombia",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/minvivienda-abre-convocatoria-para-postular-viviendas-nuevas-en-cinco-departamentos-y-avanzar-en-la-reconstruccion-tras-el-terremoto-en-colombia-3605557",
-   "summary": "Para participar en el proceso, los proyectos ofertados deben estar ubicados en Chocó, Caldas, Quindío, Risaralda o Valle del Cauca.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0da8df59941.png",
-   "date": "2026-11-30T18:51:02+00:00"
+   "title": "Atlántico: abren en Repelón un laboratorio que usará microalgas para recuperar la ciénaga de Luruaco",
+   "link": "https://www.eltiempo.com/colombia/barranquilla/atlantico-abren-en-repelon-un-laboratorio-que-usara-microalgas-para-recuperar-la-cienaga-de-luruaco-3605656",
+   "summary": "La CRA puso en marcha una planta de cultivo de microalgas. Analizará la calidad del agua y reducirá el exceso de nutrientes en la ciénaga.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0dde2607d61.jpeg",
+   "date": "2026-11-30T20:42:03+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "El presupuesto más alto en la historia de Cali llega a plenaria con nuevas reglas fiscales y $ 35.852 millones para la emergencia por el terremoto",
-   "link": "https://www.eltiempo.com/colombia/cali/el-presupuesto-mas-alto-en-la-historia-de-cali-llega-a-plenaria-con-nuevas-reglas-fiscales-y-35-852-millones-para-la-emergencia-por-el-terremoto-3605609",
-   "summary": "El Concejo Distrital sesiona este lunes 30 de noviembre, plazo límite para votar el proyecto de acuerdo 105.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/10/09/6706e4aab0091.jpeg",
-   "date": "2026-11-30T18:18:55+00:00"
+   "title": "Trabajadores del Hospital San José en Popayán llevan sus reclamos a las calles por dos meses de salarios atrasados",
+   "link": "https://www.eltiempo.com/colombia/cali/trabajadores-del-hospital-san-jose-en-popayan-llevan-sus-reclamos-a-las-calles-por-dos-meses-de-salarios-atrasados-3605642",
+   "summary": "Médicos, enfermeros, auxiliares y personal administrativo se movilizaron hasta la Alcaldía y el Concejo para exigir el pago de sus remuneraciones.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0ddad805054.jpeg",
+   "date": "2026-11-30T20:40:27+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Graban a un jaguar mientras cruza las aguas del río Atrato, en Chocó, y sorprende en redes sociales",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/graban-a-un-jaguar-mientras-cruza-las-aguas-del-rio-atrato-en-choco-y-sorprende-en-redes-sociales-3605595",
-   "summary": "Parques Nacionales Naturales de Colombia compartió el registro de un monitoreo con cámaras trampa que identificó más de 30 especies de mamíferos.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0daee5af34f.r_d.1067-229-0.jpeg",
-   "date": "2026-11-30T17:46:19+00:00"
+   "title": "Alarma en el norte de Antioquia: cerca de 300 campesinos huyen de sus tierras en Yarumal tras amenazas de las disidencias",
+   "link": "https://www.eltiempo.com/colombia/medellin/alarma-en-el-norte-de-antioquia-cerca-de-300-campesinos-huyen-de-sus-tierras-en-yarumal-tras-amenazas-de-las-disidencias-3605653",
+   "summary": "Familias campesinas llegaron al casco urbano buscando refugio. Gobernación pide intervención militar urgente mientras la Alcaldía activa ayudas.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0ddc6abc318.png",
+   "date": "2026-11-30T20:31:51+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Mujer denunció brutal agresión de su expareja en un hotel de Medellín: la golpeó y le cubrió el rostro y el cabello con pegamento industrial",
-   "link": "https://www.eltiempo.com/colombia/medellin/mujer-denuncio-brutal-agresion-de-su-expareja-en-un-hotel-de-medellin-la-golpeo-y-le-cubrio-el-rostro-y-el-cabello-con-pegamento-industrial-3605589",
-   "summary": "Aunque el responsable fue condenado, la víctima asegura que sigue recibiendo amenazas mediante perfiles falsos y mensajes desde prisión.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0dabc1c2098.png",
-   "date": "2026-11-30T17:44:37+00:00"
+   "title": "Limitan el uso de celulares en colegios de Bucaramanga: así será la forma pedagógica en la que los estudiantes podrán usar esta tecnología",
+   "link": "https://www.eltiempo.com/colombia/santander/limitan-el-uso-de-celulares-en-colegios-de-bucaramanga-asi-sera-la-forma-pedagogica-en-la-que-los-estudiantes-podran-usar-esta-tecnologia-3605627",
+   "summary": "La restricción de esta tecnología se origina con el fin de evitar que haya distracciones y ciberacoso, y de que aprendan mejor.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/05/66382167bf59c.r_d.260-102-0.jpeg",
+   "date": "2026-11-30T20:23:33+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Homicidio de una mujer tras una discusión reaviva la alerta por la violencia de género en el Valle del Cauca",
-   "link": "https://www.eltiempo.com/colombia/cali/homicidio-de-una-mujer-tras-una-discusion-reaviva-la-alerta-por-la-violencia-de-genero-en-el-valle-del-cauca-3605586",
-   "summary": "La captura de un hombre de 48 años por el presunto asesinato de Viviana Ortiz Ulloa evidencia la urgencia de frenar la intolerancia.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0dae5960075.jpeg",
-   "date": "2026-11-30T17:24:27+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Ultimátum de distribuidores de gasolina en Nariño: atenderán solo con existencias disponibles por choque con el Ministerio de Minas",
-   "link": "https://www.eltiempo.com/colombia/cali/ultimatum-de-distribuidores-de-gasolina-en-narino-atenderan-solo-con-existencias-disponibles-por-choque-con-el-ministerio-de-minas-3605559",
-   "summary": "Desde la Alcaldía de Pasto se mostraron en contra de un probable incremento del precio.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d9d0910fb0.jpeg",
-   "date": "2026-11-30T16:07:08+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Más de 900 explosivos destruidos en 2026: nuevo golpe del Ejército a las trampas mortales de las disidencias en el Cauca",
-   "link": "https://www.eltiempo.com/colombia/cali/mas-de-900-explosivos-destruidos-en-2026-nuevo-golpe-del-ejercito-a-las-trampas-mortales-de-las-disidencias-en-el-cauca-3605544",
-   "summary": "Según cifras del Ejército Nacional, cerca de 150 familias estaban expuestas a posibles detonaciones.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d95bb228c6.r_d.351-524-0.jpeg",
-   "date": "2026-11-30T15:35:38+00:00"
+   "title": "Ni el apoyo de Uribe y Rendón bastó: las cinco claves que explican el histórico hundimiento del Área Metropolitana en el Oriente antioqueño",
+   "link": "https://www.eltiempo.com/colombia/medellin/ni-el-apoyo-de-uribe-y-rendon-basto-las-cinco-claves-que-explican-el-historico-hundimiento-del-area-metropolitana-en-el-oriente-antioqueno-3605625",
+   "summary": "Los ocho municipios del Valle de San Nicolás rechazaron en las urnas la figura asociativa. Expertos y analistas dan sus razones sobre esta votación.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0dc7a0f3ff2.r_d.206-158-0.jpeg",
+   "date": "2026-11-30T19:58:30+00:00"
   },
   {
    "source": "infobae",
-   "title": "Detienen al exalcalde de Tlaquilpa por el asesinato de una regidora y su esposo en Veracruz",
-   "link": "https://www.infobae.com/mexico/2026/11/30/detienen-al-exalcalde-de-tlaquilpa-por-el-asesinato-de-una-regidora-y-su-esposo-en-veracruz/",
-   "summary": "Luis Sánchez Salas es acusado como responsable del asesinato de Juana Tzanahua Gálvez y Gervancio Hernández Mellado, dirigente del PRI en Texhuacán",
-   "image": "https://www.infobae.com/resizer/v2/JJS3KDQLV5BE5KK5YIOSODM3GE.jpg?auth=5059ad3f367d38df6ae2a7e71f1d735af04210d037ca9d55d03080fa9135932f&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T19:57:46+00:00"
+   "title": "El discurso cargado de amargura de un un streamer mexicano tras la goleada de Argentina en el Mundial Sub 17: “No lo puedo asimilar”",
+   "link": "https://www.infobae.com/deportes/2026/11/30/el-discurso-cargado-de-amargura-de-un-un-streamer-mexicano-tras-la-goleada-de-argentina-en-el-mundial-sub-17-no-lo-puedo-asimilar/",
+   "summary": "El conocido creador de contenido Mike Máquina del Mal reaccionó en TikTok después de la eliminación del combinado azteca ante la Albiceleste",
+   "image": "https://www.infobae.com/resizer/v2/X2QEBZOGPVALDILYDFJG5WUR7A.jpg?auth=6b16c8536cfcb6879875e70c16faa04d1957aabcbda34008d2c1a50e3f85222d&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T21:51:03+00:00"
   },
   {
    "source": "infobae",
-   "title": "Programa Visionarias impulsa a 399 empresas de mujeres y sostiene 2.423 empleos en Guatemala",
-   "link": "https://www.infobae.com/guatemala/2026/11/30/programa-visionarias-impulsa-a-399-empresas-de-mujeres-y-sostiene-2423-empleos-en-guatemala/",
-   "summary": "El 95% de los recursos de Visionarias se destinó al capital de trabajo empresarial. Las beneficiarias emplearon los desembolsos para comprar insumos, ampliar inventarios y mejorar su liquidez, una asignación orientada a mantener las operaciones diarias y conservar las plazas laborales vinculadas…",
-   "image": "https://www.infobae.com/resizer/v2/OZ5VCSWZVVAP7JFAJF6SY37VDQ.png?auth=ac2b6e54f9d4138f401f2f3a18ac9b3d4fa2126c953a6b291b2d1323f536135f&smart=true&width=1536&height=1024",
-   "date": "2026-11-30T19:57:28+00:00"
+   "title": "Reúne al 89% de las especies y ninguna existe en otro lugar, por qué Madagascar es el paraíso de las abejas",
+   "link": "https://www.infobae.com/america/medio-ambiente/2026/11/30/reune-al-89-de-las-especies-y-ninguna-existe-en-otro-lugar-por-que-madagascar-es-el-paraiso-de-las-abejas/",
+   "summary": "El hallazgo forma parte de un estudio internacional que analizó 305 territorios insulares y documentó 663.000 registros georreferenciados, un trabajo que ubica a esa nación africana como el caso de mayor tasa de endemismo entre todas las regiones evaluadas",
+   "image": "https://www.infobae.com/resizer/v2/WWQFNF7OVNANJCJYM2Q4ZTUDDU.jpeg?auth=aacd8f78239adfc1da81b5d017ee2b9ce32a983cf4fe84a314e9065c295ce205&smart=true&width=740&height=414",
+   "date": "2026-11-30T21:51:03+00:00"
   },
   {
    "source": "infobae",
-   "title": "Jaime Vives salió oficialmente de Coljuegos: José Andrés Caballero fue nombrado como director encargado",
-   "link": "https://www.infobae.com/colombia/2026/11/30/jaime-vives-salio-oficialmente-de-coljuegos-jose-andres-caballero-fue-nombrado-como-director-encargado/",
-   "summary": "El relevo quedó formalizado mediante el decreto 1817 de 2026, expedido por el Gobierno nacional. El nuevo responsable de la entidad es uno de los fundadores del movimiento Defensores de la Patria",
-   "image": "https://www.infobae.com/resizer/v2/T6XZVXBRTZFQZK3KDTSNOG3SFA.png?auth=2e69591f0c68ea5b7c50702fe1d12bf87448ed60d8f1dd935fe6ba1ea127c753&smart=true&width=1536&height=1024",
-   "date": "2026-11-30T19:57:15+00:00"
+   "title": "Wall Street encadenó dos alzas con el rebote de Alphabet y Anthropic, pero el S&P 500 cerró noviembre con su peor mes desde marzo",
+   "link": "https://www.infobae.com/estados-unidos/2026/11/30/wall-street-encadeno-dos-alzas-con-el-rebote-de-alphabet-y-anthropic-pero-el-sp-500-cerro-noviembre-con-su-peor-mes-desde-marzo/",
+   "summary": "Las acciones de Anthropic superaron los 100 dólares el día de su ingreso en los índices de MSCI, mientras Nvidia cotiza a la espera de que Jensen Huang declare ante el Senado por los controles a la exportación de chips a China",
+   "image": "https://www.infobae.com/resizer/v2/EZ4I5VOQERAF7HC36OFWEEBMJY.JPG?auth=1f4ba4619e5e59b1c21597058d2571c7580c722c561824ba32a351044066e995&smart=true&width=5764&height=3842",
+   "date": "2026-11-30T21:50:49+00:00"
   },
   {
    "source": "infobae",
-   "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 30 de noviembre: cerrada la circulación en ambos sentidos de Calz. Legaria",
-   "link": "https://www.infobae.com/mexico/2026/11/30/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-30-de-noviembre/",
-   "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-   "image": "https://www.infobae.com/resizer/v2/FPVMDJV72NAEVJZDXNPPYFACPY.jpg?auth=e4d482be5d83c334a9189c58dc59d8a7659f223ed205f2a6c30c7daea10088ca&smart=true&width=1920&height=1280",
-   "date": "2026-11-30T19:54:46+00:00"
+   "title": "Pueblos indígenas de Guatemala llevan a la Corte de Constitucionalidad el presupuesto 2027: ONG sin fiscalización, recortes en salud y educación, y una campaña política camuflada",
+   "link": "https://www.infobae.com/guatemala/2026/11/30/pueblos-indigenas-de-guatemala-llevan-a-la-corte-de-constitucionalidad-el-presupuesto-2027-ong-sin-fiscalizacion-recortes-en-salud-y-educacion-y-una-campana-politica-camuflada/",
+   "summary": "Representantes comunitarios señalaron acuerdos partidarios orientados a la campaña electoral y advirtieron que municipios como San Cristóbal Totonicapán recibieron apenas 100 mil quetzales del erario nacional",
+   "image": "https://www.infobae.com/resizer/v2/BCQHJV6ZDRGWTGCZM32CBJBDYA.jpg?auth=228b10eb41f1339ec28afa58e70130f91e0d30d5dc9f27b00378d13d45ffdb1c&smart=true&width=1200&height=900",
+   "date": "2026-11-30T21:50:31+00:00"
   },
   {
    "source": "infobae",
-   "title": "El riesgo país revirtió una baja inicial para terminar la rueda en alza",
-   "link": "https://www.infobae.com/economia/2026/11/30/el-riesgo-pais-cae-y-se-acerca-a-los-900-puntos-en-las-primeras-operaciones-del-dia/",
-   "summary": "El indicador subió a 985 puntos básicos, 25 unidades por encima del cierre previo. Durante la rueda había caído hasta 904 puntos. Los Globales operaron mayormente en baja a las 16, con pérdidas de hasta 2,10%",
-   "image": "https://www.infobae.com/resizer/v2/35N2SV6OGZB3RK5VYCWHFZQXK4.JPG?auth=ee31ef4c189d9f132ca04bb285fbf661b096590ab0be9dd1d040596484d96aca&smart=true&width=6000&height=4000",
-   "date": "2026-11-30T19:54:45+00:00"
+   "title": "Video | Joven tiró al suelo a una adulta mayor en Risaralda, la pateó en la cara y salió a pedir perdón en un video en sus redes sociales",
+   "link": "https://www.infobae.com/colombia/2026/11/30/video-joven-tiro-al-suelo-a-una-adulta-mayor-en-risaralda-la-pateo-en-la-cara-y-salio-a-pedir-perdon-en-un-video-de-redes-sociales/",
+   "summary": "La mujer fue atendida en un centro asistencial luego del hecho, mientras el señalado habló de lo ocurrido en sus plataformas digitales",
+   "image": "https://www.infobae.com/resizer/v2/W2CZ5GFKTZGKRHLUXRLWHEW4QI.jpg?auth=0665d3b07753a67fece2589448dc6abfabe3889424cefd525a27a0927b9bc8fa&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T21:50:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Paneles solares sobre los viñedos: la apuesta alemana para salvar la calidad del vino ante el calor",
-   "link": "https://www.infobae.com/america/medio-ambiente/2026/11/30/paneles-solares-sobre-los-vinedos-la-apuesta-alemana-para-salvar-la-calidad-del-vino-ante-el-calor/",
-   "summary": "El ensayo de la Universidad de Geisenheim, realizado durante tres campañas, comprobó que la cobertura fotovoltaica retrasa la maduración de las bayas y limita las quemaduras solares y la podredumbre gris",
-   "image": "https://www.infobae.com/resizer/v2/AMSQP5YTHFFBFGXLSD6ST56PAE.png?auth=6b69f628cea1109074cd66780df03c214a8633cf8360a7ab4b59c2adc7771ada&smart=true&width=2752&height=1536",
-   "date": "2026-11-30T19:54:37+00:00"
+   "title": "El presidente de Guatemala viaja a República Dominicana a la Conferencia Anticorrupción",
+   "link": "https://www.infobae.com/america/agencias/2026/11/30/el-presidente-de-guatemala-viaja-a-republica-dominicana-a-la-conferencia-anticorrupcion/",
+   "summary": "",
+   "image": null,
+   "date": "2026-11-30T21:48:26+00:00"
   },
   {
    "source": "infobae",
-   "title": "‘The Botanist and the Translator’ mezclará plantas, animales y acertijos",
-   "link": "https://www.infobae.com/malditos-nerds/2026/11/30/the-botanist-and-the-translator-mezclara-plantas-animales-y-acertijos/",
-   "summary": "El juego llegará a PC mediante Steam y tendrá versiones para Windows, macOS y Linux",
-   "image": "https://www.infobae.com/resizer/v2/JVUDBVJQYVAZ7IDTG75AJTYPRU.jpg?auth=c86688c0016a50fd0f3c322a8d8c7321a93ce7aee7db35466b9bd018681c94f6&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T19:54:00+00:00"
+   "title": "Wall Street termina en verde un mes marcado por las tecnológicas y las elecciones de EEUU",
+   "link": "https://www.infobae.com/america/agencias/2026/11/30/wall-street-termina-en-verde-un-mes-marcado-por-las-tecnologicas-y-las-elecciones-de-eeuu/",
+   "summary": "",
+   "image": null,
+   "date": "2026-11-30T21:48:09+00:00"
   },
   {
    "source": "infobae",
-   "title": "GTA VI hace historia y su banda sonora alcanza el número uno del Billboard 200",
-   "link": "https://www.infobae.com/entretenimiento/2026/11/30/gta-vi-hace-historia-y-su-banda-sonora-alcanza-el-numero-uno-del-billboard-200/",
-   "summary": "Lana Del Rey, Dua Lipa y Travis Scott forman parte del disco que reunió 165.000 unidades equivalentes en su primera semana y se convirtió en la primera producción vinculada a un videojuego que logra liderar la clasificación",
-   "image": "https://www.infobae.com/resizer/v2/YIJPK77B7FBAXIM22NRM4MPWKQ.jpg?auth=53512b77866acf02b1a5d48942fac38cd2b6d59626f1153d04e548b9f4a8968e&smart=true&width=750&height=422",
-   "date": "2026-11-30T19:53:36+00:00"
+   "title": "Ministro de Energía: Propuesta de Yenifer Paredes de extender Reinfo hasta 2028 “da protección legal a la minería ilegal”",
+   "link": "https://www.infobae.com/peru/2026/11/30/ministro-de-energia-propuesta-de-yenifer-paredes-de-extender-reinfo-hasta-2028-da-proteccion-legal-a-la-mineria-ilegal/",
+   "summary": "El titular de la cartera, Guillermo Shinno, exhortó al Congreso a aprobar la nueva Ley MAPE antes de finalizar el año y advirtió sobre las consecuencias de no contar con un marco normativo desde enero de 2027",
+   "image": "https://www.infobae.com/resizer/v2/7ERTCCEFARAP7FKT7DNMBFALSQ.jpg?auth=83f6f94dea34b69087b3d21fb9975e578cfb4b1d4e39ac4a25aa250e031e9ea9&smart=true&width=1600&height=1066",
+   "date": "2026-11-30T21:48:01+00:00"
   }
  ]
 }
