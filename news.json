@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:57:47.006438+00:00",
+ "generated_at": "2026-11-30T04:13:48.866599+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "Líderes latinoamericanos felicitan a Alberto Núñez Feijóo por su victoria electoral en España y saludan el resultado de Vox",
+   "link": "https://www.semana.com/mundo/articulo/lideres-latinoamericanos-felicitan-a-alberto-nunez-feijoo-por-su-victoria-electoral-en-espana-y-saludan-el-resultado-de-vox/202630/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YNDBINUEKBEBHNPC27AZF4TAHA.jpg?auth=73a8e11b72e1c0da13ff5967c6f346455f20c9d9464a0c65e2fa9acbcd46b3c1&smart=true&width=8070&height=5380",
+   "date": "2026-11-30T03:00:30+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "¿Qué le depara a su signo el 29 de noviembre? Estas son las predicciones y números de la suerte de Walter Mercado",
+   "link": "https://www.semana.com/gente/articulo/que-le-depara-a-su-signo-el-29-de-noviembre-estas-son-las-predicciones-y-numeros-de-la-suerte-de-walter-mercado/202631/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QWN2TOZSWNGB7BHVB4AOV4MDMI.png?auth=b82ad13e018e457f7a97ff50ba1beaf530e0335f839e3570ebc1a9ebd04fafb9&smart=true&width=1200&height=754",
+   "date": "2026-11-30T02:53:31+00:00"
+  },
+  {
+   "source": "semana",
    "title": "¿Cuándo tendrá España nuevo presidente tras elecciones del 29 de noviembre? Así sería el proceso",
    "link": "https://www.semana.com/mundo/articulo/cuando-tendra-espana-nuevo-presidente-tras-elecciones-del-29-de-noviembre-asi-seria-el-proceso/202652/",
    "summary": "",
@@ -129,20 +145,12 @@
    "date": "2026-11-30T02:14:45+00:00"
   },
   {
-   "source": "semana",
-   "title": "El petrismo llora el fracaso de la izquierda en España: así lamentan la derrota de Pedro Sánchez",
-   "link": "https://www.semana.com/politica/articulo/el-petrismo-llora-el-fracaso-de-la-izquierda-en-espana-asi-lamentan-la-derrota-de-pedro-sanchez/202638/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HEDXBGWWNNGSDL3Z6C4XJBWV3U.jpg?auth=a7dd9b4e5f1d1825e13612d065c2d62ebabdf13f782a418e7ae489b5528f856f&smart=true&width=1280&height=720",
-   "date": "2026-11-30T02:08:38+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Experto reveló truco definitivo para limpiar la pantalla del televisor y dejarla como nueva, sin rayones",
-   "link": "https://www.semana.com/tecnologia/articulo/experto-revelo-truco-definitivo-para-limpiar-la-pantalla-del-televisor-y-dejarla-como-nueva-sin-rayones/202616/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HTPPBIB3WVHD7CRG26H3COISJ4.jpg?auth=9aa40f8cde8db7af4673c0fca85e857f02925d0a427207304446014665be5dbe&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T01:52:16+00:00"
+   "source": "eltiempo",
+   "title": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió sin sus medicamentos: 'Sentí que todo mi mundo se derrumbaba'",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443",
+   "summary": "Catherine Pico recuerda a su hijo de 7 años, quien murió cinco días después de caerse de su bicicleta.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/09/30/6abd0c68e169c.webp",
+   "date": "2026-11-30T03:52:22+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-11-29T20:11:57+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Entre lágrimas y reclamos de justicia, Jericó despidió al empresario mexicano Juan Pablo Olivares, asesinado en Antioquia",
-   "link": "https://www.eltiempo.com/colombia/medellin/entre-lagrimas-y-reclamos-de-justicia-jerico-despidio-al-empresario-mexicano-juan-pablo-olivares-asesinado-en-antioquia-3605360",
-   "summary": "Habitantes del Suroeste antioqueño acompañaron las exequias del inversionista gastronómico y hotelero tras el ataque armado ocurrido en su finca.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c735fd3e99.jpeg",
-   "date": "2026-11-29T18:52:21+00:00"
+   "source": "infobae",
+   "title": "Las postales del Valle de México con nieve tras la primera tormenta invernal de la temporada",
+   "link": "https://www.infobae.com/mexico/2026/11/30/las-postales-del-valle-de-mexico-con-nieve-tras-la-primera-tormenta-invernal-de-la-temporada/",
+   "summary": "Las autoridades de Protección Civil pidieron a la población resguardarse ante las bajas temperaturas y mantenerse informado del pronóstico del clima",
+   "image": "https://www.infobae.com/resizer/v2/2HU432S3QJE3LPCLTRL54N7YJM.jpg?auth=ce706e98e5006fd877c2f61ed326a43a0604339bad2e8fa3508b75a2df885e5d&smart=true&width=1920&height=1280",
+   "date": "2026-11-30T04:09:40+00:00"
   },
   {
    "source": "infobae",
-   "title": "Super Mario Bros 35 reaparece con gráficos en 4K y soporte para Steam Deck",
-   "link": "https://www.infobae.com/tecno/2026/11/30/super-mario-bros-35-reaparece-con-graficos-en-4k-y-soporte-para-steam-deck/",
-   "summary": "En materia de controles, el proyecto permite reasignar botones y muestra indicadores correspondientes a mandos de Xbox, PlayStation, Nintendo y teclado",
-   "image": "https://www.infobae.com/resizer/v2/C5KI2B653JBXLEPEDZMMOYHNWU.jpg?auth=a5ac22f29e2733145071ffe4ddb099a20737cec55eb3b42c7ec4f36d17baa424&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T02:52:47+00:00"
+   "title": "Amordazaron a una pareja de jubilados en Berisso para robarles: se llevaron más de USD 8 mil y hasta una Virgen de Luján",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/11/30/amordazaron-a-una-pareja-de-jubilados-en-berisso-para-robarles-se-llevaron-mas-de-usd-8-mil-y-hasta-una-virgen-de-lujan/",
+   "summary": "Las víctimas fueron sorprendidas mientras dormían en su casa de Berisso. Los delincuentes habrían ingresado por una ventana lateral. Investigan conocimientos previos de los movimientos y bienes de los damnificados",
+   "image": "https://www.infobae.com/resizer/v2/5U637LWPUFB2NGWDF6E34CRMGI.jpg?auth=de33743cb3e91820ac83d1faaccd44905fc7d2b08891dc9f7e7f53a80d2ec8ba&smart=true&width=1794&height=1024",
+   "date": "2026-11-30T04:08:51+00:00"
   },
   {
    "source": "infobae",
-   "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Sepúlveda anota para el Rebaño",
-   "link": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
-   "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
-   "image": "https://www.infobae.com/resizer/v2/LAKDBZ46LVB5HNLWMNRJNA73VM.JPG?auth=12f30a2de51f913993ff72b2c24d48d5883678a18172db2a254e68050cdbf348&smart=true&width=3266&height=2307",
-   "date": "2026-11-30T02:52:21+00:00"
+   "title": "Rusia lanzó un nuevo ataque masivo con drones en el sureste de Ucrania: al menos un muerto y cuatro heridos",
+   "link": "https://www.infobae.com/america/mundo/2026/11/30/rusia-lanzo-un-nuevo-ataque-masivo-con-drones-en-el-sureste-de-ucrania-al-menos-un-muerto-y-cuatro-heridos/",
+   "summary": "Las fuerzas rusas lanzaron durante la jornada más de 40 ataques con drones contra cuatro distritos de la provincia, según informó en Telegram Oleksandr Ganzha, jefe de la Administración Militar Regional de Dnipropetrovsk",
+   "image": "https://www.infobae.com/resizer/v2/2KAZZIJGTFH53GJBGBNHH6JEMA.jpg?auth=139ce8acb1a998b9d8b1797e8899819bb7fe12a8d4ce12f250f54f51b9a54468&smart=true&width=966&height=644",
+   "date": "2026-11-30T04:05:30+00:00"
   },
   {
    "source": "infobae",
-   "title": "Los Pulpos en Chile: Policía halla tres cadáveres y sacos con restos óseos en casa de tortura vinculada a la banda criminal",
-   "link": "https://www.infobae.com/peru/2026/11/30/los-pulpos-en-chile-policia-halla-tres-cadaveres-y-sacos-con-restos-oseos-en-casa-de-tortura-vinculada-a-la-banda-criminal/",
-   "summary": "Las pericias forenses determinaron que los cuerpos fueron descuartizados y tratados con químicos antes de ser enterrados. Las excavaciones continúan en el inmueble y no se descartan nuevos hallazgos",
-   "image": "https://www.infobae.com/resizer/v2/4VXW67HQS5FPFBTDLV7XEVWCXI.png?auth=5d473671012e998df878ebc03eb49fb192967e0707b62cfce7309990d64cdf25&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T02:50:55+00:00"
+   "title": "Andrés Julián Rendón reaccionó al resultado de la consulta del área metropolitana del Oriente antioqueño: “Un NO inapelable”",
+   "link": "https://www.infobae.com/colombia/2026/11/30/andres-julian-rendon-reacciono-al-resultado-de-la-consulta-del-area-metropolitana-del-oriente-antioqueno-un-no-inapelable/",
+   "summary": "El gobernador de Antioquia reconoció que sus argumentos no convencieron a la mayoría de los habitantes del Valle de San Nicolás. Sin embargo, reiteró que considera necesaria una figura de integración regional para atender problemas de transporte, movilidad y planificación territorial",
+   "image": "https://www.infobae.com/resizer/v2/LB2RXFUNYFGEVNL7MO3GMPF3W4.png?auth=eb37fecc3d7d5f556244d675298ebf193ecebd643cd98b7fc0888fd0e8fc7406&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T04:04:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Revelan que Pedro Castillo usó un celular desde Barbadillo para llamar a sus simpatizantes con ayuda de Catherine Palomino",
-   "link": "https://www.infobae.com/peru/2026/11/30/revelan-que-pedro-castillo-uso-un-celular-desde-barbadillo-para-llamar-a-sus-simpatizantes-con-ayuda-de-catherine-palomino/",
-   "summary": "Cuarto Poder difundió una grabación de siete minutos en la que el exmandatario conversa con seguidores de Huancavelica y promueve la candidatura de Roberto Sánchez",
-   "image": "https://www.infobae.com/resizer/v2/PFPBPU5ZJNFEBCPDQUQ2BL3C7Q.jpg?auth=ec6e426c9239e91583a0a2c03ff88a5ad2dd9d242afd30da43c6ddfc32cbde10&smart=true&width=1920&height=1304",
-   "date": "2026-11-30T02:46:16+00:00"
+   "title": "Ni Vigo ni Madrid: el pueblo cordobés de 30.000 habitantes que es la capital mundial de las luces de Navidad",
+   "link": "https://www.infobae.com/espana/viajes/2026/11/30/ni-vigo-ni-madrid-el-pueblo-cordobes-de-30000-habitantes-que-es-la-capital-mundial-de-las-luces-de-navidad/",
+   "summary": "No sólo ilumina sus calles con miles de luces led, también engalana ciudades como Nueva York o Dubai",
+   "image": "https://www.infobae.com/resizer/v2/ICIEE3AX7NG7XPP6BR25I7GC4U.jpg?auth=fea14517371326d341f652ca2c5512cabc0e222eeec9ce865ae8795ae3c879b7&smart=true&width=1920&height=1280",
+   "date": "2026-11-30T04:00:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "La actividad en la industria manufacturera china retrocede por segundo mes consecutivo",
-   "link": "https://www.infobae.com/america/agencias/2026/11/30/la-actividad-en-la-industria-manufacturera-china-retrocede-por-segundo-mes-consecutivo/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T02:45:57+00:00"
+   "title": "La historia de Lucía, la mujer de 100 años que ha cumplido su sueño de nadar con Ona Carbonell: “Siempre hay que pensar que todavía tienes una vida por delante”",
+   "link": "https://www.infobae.com/espana/deportes/2026/11/30/la-historia-de-lucia-la-mujer-de-100-anos-que-ha-cumplido-su-sueno-de-nadar-con-ona-carbonell-siempre-hay-que-pensar-que-todavia-tienes-una-vida-por-delante/",
+   "summary": "La medallista olímpica le regaló una sesión privada de gimnasia artística y el gorro de la selección",
+   "image": "https://www.infobae.com/resizer/v2/W25BPLK3PRAZLABTFYWKQDOSJI.jpg?auth=27e2ab19ca413766db9237d29217c3c9d3e07333fc7d5871e5cf21c771377f26&smart=true&width=3024&height=2016",
+   "date": "2026-11-30T04:00:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "El presidente de Panamá felicita a Núñez Feijóo por su triunfo en las elecciones de España",
-   "link": "https://www.infobae.com/america/agencias/2026/11/30/el-presidente-de-panama-felicita-a-nunez-feijoo-por-su-triunfo-en-las-elecciones-de-espana/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T02:45:40+00:00"
+   "title": "Ricard Camarena, chef con dos estrellas Michelin: “Me siento más cómodo haciendo bares porque les veo más recorrido, no son solo un complemento”",
+   "link": "https://www.infobae.com/espana/2026/11/30/ricard-camarena-chef-con-dos-estrellas-michelin-me-siento-mas-comodo-haciendo-bares-porque-les-veo-mas-recorrido-no-son-solo-un-complemento/",
+   "summary": "El chef acaba de inaugurar la ampliación de Central Bar, un restaurante informal en el interior del Mercado Central de Valencia que triplica su espacio, incluyendo los restos de una antigua reja de 14 metros",
+   "image": "https://www.infobae.com/resizer/v2/ESYBDJMCVBH43COSVXPOLDZBRU.jpg?auth=034e0313365e36b168e3632412ae0b257937c0119b75cd8af2945d7b2addee5d&smart=true&width=2560&height=1707",
+   "date": "2026-11-30T04:00:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Kim Jong Un viajará próximamente a China invitado por Xi Jinping",
-   "link": "https://www.infobae.com/america/agencias/2026/11/30/kim-jong-un-viajara-proximamente-a-china-invitado-por-xi-jinping/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/2V7OC657ZVAGNACAA4N7BXKFHY.jpg?auth=9aeffd18f44ff895aee0f6653f727a2ef891bdde4ffccc9150a4f49ade2d6c3f&smart=true&width=1920&height=1304",
-   "date": "2026-11-30T02:45:34+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Boca avanza a semifinales con otro gol decisivo de Enner Valencia",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/boca-avanza-a-semifinales-con-otro-gol-decisivo-de-enner-valencia/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T02:45:23+00:00"
+   "title": "El refugio de Anne Igartiburu en el Pirineo aragonés: paisajes únicos, rutas de senderismo y lagos de origen glaciar",
+   "link": "https://www.infobae.com/espana/viajes/2026/11/30/el-refugio-de-anne-igartiburu-en-el-pirineo-aragones-paisajes-unicos-rutas-de-senderismo-y-lagos-de-origen-glaciar/",
+   "summary": "La presentadora de ‘D Corazón’ confesó a ‘Infobae’ que uno de los rincones que guardan un espacio especial en sus recuerdos es la zona de Benasque y Ordesa",
+   "image": "https://www.infobae.com/resizer/v2/ZV5OJGCDC5GMZCLZHHVDJDMGVY.jpg?auth=292d8757c14f8d317acb57f19a4f5a8c10703fdf978796fe4f6027c345bf2cb1&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T04:00:00+00:00"
   }
  ]
 }
