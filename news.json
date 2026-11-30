@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:59:09.600126+00:00",
+ "generated_at": "2026-11-30T13:20:35.443566+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -21,7 +21,7 @@
    "ok": false,
    "count": 0,
    "feed": null,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "id": "semana",
@@ -82,67 +82,75 @@
  "items": [
   {
    "source": "semana",
-   "title": "Tania Gilinski presentó sus credenciales como embajadora de Colombia en Israel",
-   "link": "https://www.semana.com/mundo/articulo/tania-gilinski-presento-sus-credenciales-como-embajadora-de-colombia-en-israel/202612/",
+   "title": "Vicepresidente del Senado, Alejandro Ocampo, propone que el salario mínimo de 2027 aumente al menos un 12 %",
+   "link": "https://www.semana.com/politica/articulo/vicepresidente-del-senado-alejandro-ocampo-propone-que-el-salario-minimo-de-2027-aumente-al-menos-un-12/202606/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/S6OEJ3NBLZHHPFMBXYT5ISCYNY.jpg?auth=234ebef492c1b0bc91c08ad129b4a593823ed4949e979c0aefb17a5b4226daf4&smart=true&width=1280&height=720",
-   "date": "2026-11-30T11:52:12+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KMKMGYAGIZB2ZATV5YJICQJ6XQ.jpg?auth=0e3ba85f5cb3a2ed70c6b1aeb62eda6d2be5c4e7fb4f78a94572e86397d70806&smart=true&width=3963&height=2642",
+   "date": "2026-11-30T13:15:06+00:00"
   },
   {
    "source": "semana",
-   "title": "Kompany destapa su plan con Luis Díaz y hace anuncio oficial que celebran en el Bayern",
-   "link": "https://www.semana.com/deportes/articulo/kompany-destapa-su-plan-con-luis-diaz-y-hace-anuncio-oficial-que-celebran-en-el-bayern/202610/",
+   "title": "Se acerca la fecha límite: Afinia podría dejar sin luz a miles de usuarios desde el 7 de diciembre",
+   "link": "https://www.semana.com/nacion/articulo/se-acerca-la-fecha-limite-afinia-podria-dejar-sin-luz-a-miles-de-usuarios-desde-el-7-de-diciembre/202630/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BIXPFWUUNFHF5AGTOIF4QV6EQU.jpg?auth=d036a6f7c367c9105db1eca16680e87ca031629c2197f8a34f8a16503624fc63&smart=true&width=1280&height=720",
-   "date": "2026-11-30T11:52:10+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7JV5KUW3HVF7XNUKDE3Z4N5KLI.jpg?auth=c4d10676153aaafdc074e6020d6b2c01e6d0bc24b2c73f0e878dd26067a87970&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T13:11:30+00:00"
   },
   {
    "source": "semana",
-   "title": "¿Qué viene para Colombia, tras el triunfo del PP y Vox en España? “La izquierda vive un momento de frenazo en seco”, Abel Veiga",
-   "link": "https://www.semana.com/mundo/articulo/que-viene-para-colombia-tras-el-triunfo-del-pp-y-vox-en-espana-la-izquierda-vive-un-momento-de-frenazo-en-seco-abel-veiga/202601/",
+   "title": "Presidente de Israel compartió la historia de un colombiano que murió en operación militar en Gaza",
+   "link": "https://www.semana.com/confidenciales/articulo/presidente-de-israel-compartio-la-historia-de-un-colombiano-que-murio-en-operacion-militar-en-gaza/202623/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RAW426TWCVAX5N25E4ZQ5WHDEA.jpg?auth=36260e9bf02ec8bcd6766e99033dada9c41d5f83c81f58da96ea7e94c6a13805&smart=true&width=1280&height=720",
-   "date": "2026-11-30T11:45:01+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/LSNICGH34JCDZG5W4KSTR55ZJA.jpg?auth=93383177c71ed877515afae90c77cdb24ca7d7fdce6560b1241e5790cf106c43&smart=true&width=1292&height=677",
+   "date": "2026-11-30T13:09:23+00:00"
   },
   {
    "source": "semana",
-   "title": "Tabla de posiciones con el resultado de Medellín vs. Once Caldas: nuevo líder en el grupo A",
-   "link": "https://www.semana.com/deportes/articulo/tabla-de-posiciones-con-el-resultado-de-medellin-vs-once-caldas-nuevo-lider-en-el-grupo-a/202621/",
+   "title": "Redada contra el crimen en Atlántico ordenada por De La Espriella: Policía lidera operativos y habría objetivos de alto valor",
+   "link": "https://www.semana.com/nacion/barranquilla/articulo/redada-contra-el-crimen-en-atlantico-ordenada-por-de-la-espriella-policia-lidera-operativos-y-habria-objetivos-de-alto-valor/202600/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YFGV5ZXGEJB3XEJBM63FT5EJAM.jpeg?auth=bef384bf5085c39f24f9253d3819b131704b4d1337f71e6dc280b69838ccbfc5&smart=true&width=1280&height=854",
-   "date": "2026-11-30T11:36:21+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UCVHGFYQBVDA7LL7OVKT4LHZQA.jpeg?auth=c54360308465f43e27bf5f966172ef5c4d8d512606dc0ecef09e8ee3afd82af4&smart=true&width=1280&height=720",
+   "date": "2026-11-30T13:00:00+00:00"
   },
   {
    "source": "semana",
-   "title": "Horóscopo diario: Nana Calistar destapa qué le depara a cada signo del zodiaco este lunes, 30 de noviembre de 2026",
-   "link": "https://www.semana.com/gente/articulo/horoscopo-diario-nana-calistar-destapa-que-le-depara-a-cada-signo-del-zodiaco-este-lunes-30-de-noviembre-de-2026/202644/",
+   "title": "Asesinan a líder social en Chocó: hombres armados lo sacaron de su vivienda y luego fue hallado muerto",
+   "link": "https://www.semana.com/nacion/articulo/asesinan-a-lider-social-en-choco-hombres-armados-lo-sacaron-de-su-vivienda-y-luego-aparecio-muerto/202642/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UYV46YG3CNCCRPITFCQAEDBQIY.png?auth=5cc97cca767fc3cfd1210a9a744ec6b56b7fa3d37476f1e8050492f7d55dc1d1&smart=true&width=1280&height=720",
-   "date": "2026-11-30T11:35:44+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RRH7TMPOEBHFBIPLAIZNFTF7QE.jpg?auth=f88b6d7670406420e8f5beb8f533e904067c983af8f19702dd5e4a1191804a91&smart=true&width=1280&height=720",
+   "date": "2026-11-30T12:53:42+00:00"
   },
   {
    "source": "semana",
-   "title": "Noviembre termina con lluvias: se vienen fuertes precipitaciones en varias regiones de Colombia, según el Ideam",
-   "link": "https://www.semana.com/nacion/articulo/noviembre-termina-con-lluvias-se-vienen-fuertes-precipitaciones-en-varias-regiones-de-colombia-segun-el-ideam/202623/",
+   "title": "Juanfer Quintero se refirió a la venta del Medellín: esto respondió sobre los compradores",
+   "link": "https://www.semana.com/deportes/articulo/juanfer-quintero-se-refirio-a-la-venta-del-medellin-esto-respondio-sobre-los-compradores/202619/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GG7LM66AC5A35EI5ASBUBGWRNA.jpg?auth=73c52af698334c57b2b1a2a14bacb2addbf1b4302331817de3b963990718b307&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T11:34:23+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VWCN55AWMFGRDGJ2FN2M3WZB3U.jpg?auth=b61dbd4ce5fa1a264e8666e34cd9672281c694021e9e4bf99e8b7c9b05257fa8&smart=true&width=1280&height=720",
+   "date": "2026-11-30T12:45:19+00:00"
   },
   {
    "source": "semana",
-   "title": "Este es el video viral sobre La Silla Vacía en medio de las controversias recientes",
-   "link": "https://www.semana.com/nacion/articulo/este-es-el-video-viral-sobre-la-silla-vacia-en-medio-de-las-controversias-recientes/202602/",
+   "title": "MinDefensa, Jorge Mora, contó qué dijo Abelardo De La Espriella tras enterarse de toma de rehenes en Éxito de Cartagena",
+   "link": "https://www.semana.com/nacion/cartagena/articulo/mindefensa-jorge-mora-conto-que-dijo-abelardo-de-la-espriella-tras-enterarse-de-toma-de-rehenes-en-exito-de-cartagena/202654/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7HAS75TXVJDP5DYJDJNYQKM2ZU.png?auth=ae74c18a95ca2279af41044d7474a1f915b8c933c7402ecb80aef7b463df56fb&smart=true&width=1913&height=854",
-   "date": "2026-11-30T11:32:09+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WICUCV3LA5CPXGWVMVQMIFNRTE.jpg?auth=a2c558f5dc73e20f31e7bca25d901f901379aabe5676766957678c19d53b0469&smart=true&width=1280&height=720",
+   "date": "2026-11-30T12:40:54+00:00"
   },
   {
    "source": "semana",
-   "title": "La estrepitosa derrota de Pedro Sánchez y la izquierda en España",
-   "link": "https://www.semana.com/mundo/articulo/la-estrepitosa-derrota-de-pedro-sanchez-y-la-izquierda-en-espana/202619/",
+   "title": "Golpe policial en el sur de Bogotá: así fue el operativo que desarticuló a Los Usurpadores, una banda señalada de sembrar temor",
+   "link": "https://www.semana.com/nacion/bogota/articulo/golpe-policial-en-el-sur-de-bogota-asi-fue-el-operativo-que-desarticulo-a-los-usurpadores-una-banda-senalada-de-sembrar-temor/202606/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/2C7I376XGVDKBNK6PRLLDMWK7E.jpg?auth=4b83f69e7ca2568300adf8cacfa8e2a930fd430680e6e9db0030193f59806eb2&smart=true&width=1024&height=683",
-   "date": "2026-11-30T11:31:27+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/522B4HGXLFFGVEKUPI7PH5BP3U.jpg?auth=aecea44412e3719283970f7f7660318163603e167f88314457a963364cc22854&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T12:32:06+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Atlántico: Tránsito de Soledad atribuye a una maniobra del motociclista el choque en el que murió y niega que intentara evadir un retén",
+   "link": "https://www.eltiempo.com/colombia/barranquilla/atlantico-transito-de-soledad-atribuye-a-una-maniobra-del-motociclista-el-choque-en-el-que-murio-y-niega-que-intentara-evadir-un-reten-3605481",
+   "summary": "Fabián José Meriño Serrano, domiciliario, murió en el hospital. Después del accidente, un grupo atacó a los agentes y quemó una moto oficial.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d6f4f4190d.png",
+   "date": "2026-11-30T12:48:15+00:00"
   },
   {
    "source": "eltiempo",
@@ -150,7 +158,23 @@
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/balacera-en-montelibano-comerciante-enfrenta-a-tres-asaltantes-que-se-colaron-por-el-porton-electrico-de-su-casa-3605431",
    "summary": "El hecho dejó dos presuntos delincuentes heridos y bajo custodia de la Policía. El propietario de la vivienda también resultó lesionado.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0cdea22135f.jpeg",
-   "date": "2026-11-30T11:11:43+00:00"
+   "date": "2026-11-30T12:45:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Video | Taxi navideño se roba las miradas en Medellín con luces, renos, un pesebre y un conductor vestido de Papá Noel: 'Eso es trabajar con ganas'",
+   "link": "https://www.eltiempo.com/colombia/medellin/video-taxi-navideno-se-roba-las-miradas-en-medellin-con-luces-renos-un-pesebre-y-un-conductor-vestido-de-papa-noel-eso-es-trabajar-con-ganas-3605475",
+   "summary": "El vehículo de servicio público se ha hecho viral en redes sociales por su particular decoración para celebrar las fiestas de fin de año.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d6bbfee371.png",
+   "date": "2026-11-30T12:33:40+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Gobernador de Antioquia, Andrés Julián Rendón, se pronuncia tras el rechazo al Área Metropolitana del Valle de San Nicolás: ‘Un no inapelable’",
+   "link": "https://www.eltiempo.com/colombia/medellin/gobernador-de-antioquia-andres-julian-rendon-se-pronuncia-tras-el-rechazo-al-area-metropolitana-del-valle-de-san-nicolas-un-no-inapelable-3605473",
+   "summary": "El mandatario aseguró que seguirá defendiendo la figura asociativa y advirtió que persisten los problemas de movilidad y ordenamiento territorial.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0d68a9adbec.png",
+   "date": "2026-11-30T12:22:37+00:00"
   },
   {
    "source": "eltiempo",
@@ -185,92 +209,68 @@
    "date": "2026-11-30T07:30:00+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "¡Evite multas! Pico y placa en Cali para el lunes 30 de noviembre de 2026: consulte qué carros no pueden circular",
-   "link": "https://www.eltiempo.com/colombia/cali/evite-multas-pico-y-placa-en-cali-para-el-lunes-30-de-noviembre-de-2026-consulte-que-carros-no-pueden-circular-3604891",
-   "summary": "La restricción estará vigente durante 13 horas. Conozca las terminaciones de placas, los horarios y las excepciones establecidas para esta jornada.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/31/6659de57180ec.r_d.475-237-0.png",
-   "date": "2026-11-30T07:30:00+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Pico y placa en Medellín para el lunes 30 de noviembre de 2026: conozca las restricciones y los horarios para carros, motos y taxis",
-   "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-30-de-noviembre-de-2026-conozca-las-restricciones-y-los-horarios-para-carros-motos-y-taxis-3604885",
-   "summary": "La medida estará vigente durante 15 horas para vehículos particulares y motocicletas. El servicio público individual tendrá una rotación diferente.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/09/19/650997ec903fb.png",
-   "date": "2026-11-30T07:30:00+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Nuevos detalles sobre la doble vida de Jailer Muñetón, señalado secuestrador y abatido en la toma de rehenes en el Éxito de Cartagena: $18 millones",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/nuevos-detalles-sobre-la-doble-vida-de-jailer-muneton-senalado-secuestrador-y-abatido-en-la-toma-de-rehenes-en-el-exito-de-cartagena-18-millones-3605404",
-   "summary": "El alcalde, Dumek Turbay, aseguró que, durante las horas de la toma se hicieron millonarias transferencias.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b076f50254e9.r_d.600-267-0.png",
-   "date": "2026-11-30T04:36:24+00:00"
+   "source": "infobae",
+   "title": "Precio del euro hoy en México: cotización de apertura del 30 de noviembre",
+   "link": "https://www.infobae.com/mexico/2026/11/30/precio-del-euro-hoy-en-mexico-cotizacion-de-apertura-del-30-de-noviembre/",
+   "summary": "La moneda europea ha experimentado una caída respecto a la jornada anterior",
+   "image": "https://www.infobae.com/resizer/v2/SECPEQ3UEBEPTO5YTGXHZONXVI.jpg?auth=a60350129f91e378d96790852b7884fc2c37d962671cef376b5cbfad9b031a16&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T13:16:35+00:00"
   },
   {
    "source": "infobae",
-   "title": "Última hora de las elecciones generales España 2026, en directo | Las reacciones a la dimisión de Pedro Sánchez como secretario general del PSOE",
-   "link": "https://www.infobae.com/espana/2026/11/30/elecciones-generales-espana-2026-en-directo-ultima-hora-resultados-mapas-graficos-y-reacciones-nacionales-e-internacionales-a-la-victoria-de-feijoo/",
-   "summary": "Contamos el día 1 después de Pedro Sánchez. PP y Vox gobernarán España con una incontestable mayoría absoluta",
-   "image": "https://www.infobae.com/resizer/v2/EAOVAGEDLZBJDKLWDUPENJVYXM.JPG?auth=ac0da782ad02b4c537be7d8994d294027302fd23984602ae5be025b5b368dfc3&smart=true&width=5665&height=3534",
-   "date": "2026-11-30T11:51:52+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "La polémica maniobra de Leclerc contra Hamilton durante el GP de Qatar en medio de la crisis interna que vive Ferrari en la F1",
-   "link": "https://www.infobae.com/deportes/2026/11/30/la-polemica-maniobra-de-leclerc-contra-hamilton-durante-el-gp-de-qatar-en-medio-de-la-crisis-interna-que-vive-ferrari-en-la-f1/",
-   "summary": "A falta de dos vueltas para el final de la carrera, el monegasco hizo unos zigzags en plena recta detrás del británico",
-   "image": "https://www.infobae.com/resizer/v2/FDHNNVGLE5FTRD5ZXITMWAX27M.jpg?auth=9fb05e8dd686adc30bb143a50087719250a7d9eba3a18cbc9c09d9d86af7252b&smart=true&width=1920&height=1080",
-   "date": "2026-11-30T11:49:30+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Un ataque a easyDNS, proveedor de dominios de internet, expuso datos de clientes y claves de Amazon Web Services",
-   "link": "https://www.infobae.com/tecno/2026/11/30/un-ataque-a-easydns-proveedor-de-dominios-de-internet-expuso-datos-de-clientes-y-claves-de-amazon-web-services/",
-   "summary": "Los buzones de correo tenían contraseñas protegidas sin el refuerzo habitual, y la empresa canadiense obligará a todos a cambiar la del panel de control",
-   "image": "https://www.infobae.com/resizer/v2/IJFN5ZAFAREETMUOD7HYWGC4NQ.png?auth=2fc97ec23e30655c267a91bb91d9daccafeee67b0727ab07ad97f3467927115d&smart=true&width=2752&height=1536",
-   "date": "2026-11-30T11:49:27+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Frente Amplio desea \"toda la suerte del mundo\" a Sánchez tras su dimisión",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/frente-amplio-desea-toda-la-suerte-del-mundo-a-sanchez-tras-su-dimision/",
+   "title": "Álvaro Núñez: \"Hay que dar el 110 % porque con lo que estamos dando no nos llega\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/30/alvaro-nunez-hay-que-dar-el-110-porque-con-lo-que-estamos-dando-no-nos-llega/",
    "summary": "",
    "image": null,
-   "date": "2026-11-30T11:48:48+00:00"
+   "date": "2026-11-30T13:16:33+00:00"
   },
   {
    "source": "infobae",
-   "title": "La naviera del Med Emre dice que la decisión sobre traslado a Cartagena fue del Gobierno",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/la-naviera-del-med-emre-dice-que-la-decision-sobre-traslado-a-cartagena-fue-del-gobierno/",
+   "title": "Detenido un menor de edad por una agresión homófoba a dos personas en Palma",
+   "link": "https://www.infobae.com/america/agencias/2026/11/30/detenido-un-menor-de-edad-por-una-agresion-homofoba-a-dos-personas-en-palma/",
    "summary": "",
-   "image": null,
-   "date": "2026-11-30T11:48:32+00:00"
+   "image": "https://www.infobae.com/resizer/v2/DEM3ARCTW5BXJOTXRQSTZATJPQ.jpg?auth=7ba14562c6a841b74cca844490a714431abbbb65ad45ce25700e570e42b5d9ac&smart=true&width=1521&height=1068",
+   "date": "2026-11-30T13:16:21+00:00"
   },
   {
    "source": "infobae",
-   "title": "SCC pide al futuro Gobierno que \"ponga punto y final a las concesiones\" al independentismo",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/scc-pide-al-futuro-gobierno-que-ponga-punto-y-final-a-las-concesiones-al-independentismo/",
-   "summary": "",
-   "image": null,
-   "date": "2026-11-30T11:48:15+00:00"
+   "title": "Dólar hoy en Colombia: cotización de apertura del 30 de noviembre",
+   "link": "https://www.infobae.com/colombia/2026/11/30/dolar-hoy-en-colombia-cotizacion-de-apertura-del-30-de-noviembre/",
+   "summary": "Este fue el comportamiento de la divisa estadounidense durante los primeros minutos de la jornada",
+   "image": "https://www.infobae.com/resizer/v2/ZJCMJV5ZMNA2HHZ22JEMTV5DBU.jpg?auth=442e6365c1c0d05e91b6e11012753cbbf45894b4cdfdfa46d7309a2646ff7808&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T13:16:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "PSOE estudia reunir al Comité el sábado para nombrar una gestora tras la salida de Sánchez",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/psoe-estudia-reunir-al-comite-el-sabado-para-nombrar-una-gestora-tras-la-salida-de-sanchez/",
+   "title": "El Sabadell, sin margen de error en Hannover; el Barceloneta, a un paso del liderato",
+   "link": "https://www.infobae.com/espana/agencias/2026/11/30/el-sabadell-sin-margen-de-error-en-hannover-el-barceloneta-a-un-paso-del-liderato/",
    "summary": "",
    "image": null,
-   "date": "2026-11-30T11:47:59+00:00"
+   "date": "2026-11-30T13:16:17+00:00"
   },
   {
    "source": "infobae",
-   "title": "El campo pide al nuevo Gobierno una defensa de la futura PAC y un pacto nacional de agua",
-   "link": "https://www.infobae.com/espana/agencias/2026/11/30/el-campo-pide-al-nuevo-gobierno-una-defensa-de-la-futura-pac-y-un-pacto-nacional-de-agua/",
+   "title": "Movilidad en Bogotá en VIVO hoy, 30 de noviembre: accidente de tránsito en una de las salidas de la ciudad afecta el tránsito",
+   "link": "https://www.infobae.com/colombia/2026/11/30/movilidad-en-bogota-en-vivo-hoy-30-de-noviembre-accidente-de-transito-en-una-de-las-salidas-de-la-ciudad-afecta-el-transito/",
+   "summary": "Siga los detalles del estado de las calles principales en la capital del país, de acuerdo con las autoridades viales",
+   "image": "https://www.infobae.com/resizer/v2/XJJDZM2LJFAS3KMZ4BZI6B766M.jpg?auth=245af6d161e2daa3620acad9de8031eb33dcfe3192970c99163930a251fc4780&smart=true&width=1280&height=720",
+   "date": "2026-11-30T13:16:14+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El Estatuto Marco y la ley del medicamento, reformas sanitarias pendientes para el próximo Gobierno",
+   "link": "https://www.infobae.com/america/agencias/2026/11/30/el-estatuto-marco-y-la-ley-del-medicamento-reformas-sanitarias-pendientes-para-el-proximo-gobierno/",
    "summary": "",
-   "image": null,
-   "date": "2026-11-30T11:47:43+00:00"
+   "image": "https://www.infobae.com/resizer/v2/45K2L6MOHBA57LRRT6DKUPJ3SI.jpg?auth=6799be9dacc085d31143e17a0cf82537b47ee62cd8531b83a8d12014d4fb530b&smart=true&width=1920&height=1280",
+   "date": "2026-11-30T13:16:04+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Dólar hoy en Perú: cotización de apertura del 30 de noviembre",
+   "link": "https://www.infobae.com/peru/2026/11/30/dolar-hoy-en-peru-cotizacion-de-apertura-del-30-de-noviembre/",
+   "summary": "Este es el comportamiento de la divisa estadounidense durante los primeros minutos de la jornada",
+   "image": "https://www.infobae.com/resizer/v2/EINX25VSKJDDXKKYCEUZGYZU3M.jpg?auth=a56de4fc6a3f0d321ad13cc9339afc6027fa4ee6b356f2207e89de32692d896f&smart=true&width=1920&height=1080",
+   "date": "2026-11-30T13:16:02+00:00"
   }
  ]
 }
