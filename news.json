@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:06:06.364656+00:00",
+ "generated_at": "2026-12-04T10:57:47.620287+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "En la madrugada del 4 de diciembre, Ley de Rescate Económico fue aprobada y pasa a último debate. Abecé de lo que quedó",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/en-la-madrugada-del-4-de-diciembre-ley-de-rescate-economico-fue-aprobada-y-pasa-a-ultimo-debate-abece-de-lo-que-quedo/202644/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/EYSFEBRHLNGL7MJ5MSJJBWFW4Y.png?auth=45fdf311e9892112dc20e532ef05a6d8d7a6aa37343c27bb930276fc0aaf8114&smart=true&width=1672&height=941",
+   "date": "2026-12-04T10:05:44+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Crisis energética en Colombia: aumenta la preocupación ciudadana frente a un eventual apagón",
+   "link": "https://www.semana.com/economia/capsulas/articulo/crisis-energetica-en-colombia-aumenta-la-preocupacion-ciudadana-frente-a-un-eventual-apagon/202606/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7Z6WHQSJDBCEDIFGLMTCZNIPEI.jpg?auth=6e9a63732d03a5a972c1432146667968ea9fb083921116910280a014ac79f740&smart=true&width=1000&height=530",
+   "date": "2026-12-04T09:53:06+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Primicia: Procuraduría pide absolver al cantante Nelson Velásquez por violar derechos de autor",
+   "link": "https://www.semana.com/nacion/articulo/primicia-procuraduria-pide-absolver-al-cantante-nelson-velasquez-por-violar-derechos-de-autor/202611/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/B3LTSCJ7HBHGJLS6KVI7ATS3XY.jpg?auth=57e5be5cbf4c8b9788b7d33a63788d514a42583e2c8fa73e596a292749981428&smart=true&width=6000&height=3688",
+   "date": "2026-12-04T09:47:11+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Delcy Rodríguez habló luego de la llegada de Edmundo González a Venezuela y mencionó un plan de 4 fases",
    "link": "https://www.semana.com/mundo/articulo/delcy-rodriguez-hablo-luego-de-la-llegada-de-edmundo-gonzalez-a-venezuela-y-menciono-un-plan-de-4-fases/202640/",
    "summary": "",
@@ -121,28 +145,12 @@
    "date": "2026-12-04T03:45:00+00:00"
   },
   {
-   "source": "semana",
-   "title": "¿Es uno de los ganadores?: número y serie ganadora de la Lotería del Quindío de este jueves 3 de diciembre",
-   "link": "https://www.semana.com/loterias/articulo/es-uno-de-los-ganadores-numero-y-serie-ganadora-de-la-loteria-del-quindio-de-este-jueves-3-de-diciembre/202637/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VMISXABKQRBAPA6NWSAWU6A6WU.png?auth=b43ec734992ac8dd793e78a90830ccb991b2bd448fa12ba34efc4a09f7113450&smart=true&width=1280&height=720",
-   "date": "2026-12-04T03:37:37+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Conozca los números ganadores de la Lotería Sinuano Día y Noche de este jueves, 3 de diciembre",
-   "link": "https://www.semana.com/loterias/articulo/conozca-los-numeros-ganadores-de-la-loteria-sinuano-dia-y-noche-de-este-jueves-3-de-diciembre/202618/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FXHRYKLXVNC4LKDTOIT4DKJ2XU.jpg?auth=8509372a44302a62a584960050422a8512f0b701ad39cd3c3ac8ff80374a4054&smart=true&width=2120&height=1414",
-   "date": "2026-12-04T03:35:36+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "¿Qué le depara su signo para el 4 de diciembre? Walter Mercado revela quién tendrá suerte en el dinero y el amor",
-   "link": "https://www.semana.com/gente/articulo/que-le-depara-su-signo-para-el-4-de-diciembre-walter-mercado-revela-quien-tendra-suerte-en-el-dinero-y-el-amor/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RFMMYI7ZNREVPEEWJJ5EKHU7WE.png?auth=bb8bb9eb837307887243fdc5f52146bb393eca76a5c355701b73523e4f33c96c&smart=true&width=1280&height=720",
-   "date": "2026-12-04T03:34:20+00:00"
+   "source": "eltiempo",
+   "title": "Temblor hoy en Colombia | Reportan sismo de magnitud 3 en la madrugada de este viernes 4 de diciembre: epicentro y profundidad",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-3-en-la-madrugada-de-este-viernes-4-de-diciembre-epicentro-y-profundidad-3606870",
+   "summary": "El Servicio Geológico Colombiano entregó detalles del movimiento telúrico.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12947661878.r_d.132-308-0.png",
+   "date": "2026-12-04T10:24:40+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-03T22:35:00+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "'Que no nos vean como pobres pescadores': la reacción sobre el reconocimiento de la Unesco al declarar patrimonio de la humanidad la pesca artesanal",
-   "link": "https://www.eltiempo.com/colombia/santander/que-no-nos-vean-como-pobres-pescadores-la-reaccion-sobre-el-reconocimiento-de-la-unesco-al-declarar-patrimonio-de-la-humanidad-la-pesca-artesanal-3606769",
-   "summary": "Son 11 departamentos atravesados por el río Magdalena y se encuentran vinculados al sustento y a la vida cotidiana de cerca de 40.000 familias.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2022/01/14/61e23a6fa3ef1.jpeg",
-   "date": "2026-12-03T22:31:15+00:00"
+   "source": "infobae",
+   "title": "Receta de portokalópita, el pastel griego superjugoso con almíbar y naranja dulce",
+   "link": "https://www.infobae.com/espana/2026/12/04/receta-de-portokalopita-el-pastel-griego-superjugoso-con-almibar-y-naranja-dulce/",
+   "summary": "Si te has cansado de los postres tradicionales que ya todos conocemos, este pastel puede ser una opción ideal para sorprender a tus invitados",
+   "image": "https://www.infobae.com/resizer/v2/GKBGDVMKQZGZFAEQ5JBLEDI4SI.jpg?auth=c96d8493642bfe58e730de6b96eefb6a10f6f6e975144301bd8509120d27d1b1&smart=true&width=5327&height=3552",
+   "date": "2026-12-04T10:56:48+00:00"
   },
   {
    "source": "infobae",
-   "title": "El precio de la vivienda sube un 13 % en noviembre, el nivel más bajo desde agosto de 2025",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/04/el-precio-de-la-vivienda-sube-un-13-en-noviembre-el-nivel-mas-bajo-desde-agosto-de-2025/",
+   "title": "El PSOE define la gestora que presidirá Armengol tras la dimisión de Sánchez, con 22 representantes de todas las federaciones y Torró como coordinadora",
+   "link": "https://www.infobae.com/espana/2026/12/04/el-psoe-define-la-gestora-que-presidira-armengol-tras-la-dimision-de-sanchez-con-22-representantes-de-todas-las-federaciones-y-torro-como-coordinadora/",
+   "summary": "El partido confirmó este viernes el reparto territorial del órgano encargado de pilotar la etapa de transición, con un equilibrio pactado por unanimidad entre regiones y pendiente ahora del visto bueno final",
+   "image": "https://www.infobae.com/resizer/v2/T745N3FVFFBYBCRALEJM4HJNBE.jpg?auth=98c130da8fb2b5237052f1c25e29458faf2800f2b11d832ec30d04ae827ed0a6&smart=true&width=1600&height=1067",
+   "date": "2026-12-04T10:55:23+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Franco Colapinto terminó 15° en la primera práctica libre del GP de Abu Dhabi: Max Verstappen fue el más veloz",
+   "link": "https://www.infobae.com/deportes/2026/12/04/franco-colapinto-afrontara-la-primera-practica-libres-del-gp-de-abu-dhabi-hora-tv-y-todo-lo-que-hay-que-saber/",
+   "summary": "El piloto argentino de Alpine busca cerrar la temporada lo más arriba posible en Yas Marina",
+   "image": "https://www.infobae.com/resizer/v2/3VWWNLJLUJEIDKITB5PSUKOXQI.JPG?auth=342e0f505791f11657e5606b166bcec6d87f91e1a240aa1a5daa21c0ebe26db5&smart=true&width=4116&height=2744",
+   "date": "2026-12-04T10:55:03+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Woolworths, el mayor supermercado de Australia, sufrió un hackeo con datos de hasta 14 millones de clientes",
+   "link": "https://www.infobae.com/tecno/2026/12/04/woolworths-el-mayor-supermercado-de-australia-sufrio-un-hackeo-con-datos-de-hasta-14-millones-de-clientes/",
+   "summary": "Los atacantes accedieron a nombres, direcciones y teléfonos, pero no a claves ni datos bancarios; la empresa aún no sabe cuántas personas resultaron perjudicadas, pero estiman que podría ser el ataque más grande de la historia",
+   "image": "https://www.infobae.com/resizer/v2/IB3L7RXST5EN7PZQ4CGH7MDBFA.JPG?auth=4c349713b8914309c04d6aceae65ee6ec97032d599533389ebe3cd672a355718&smart=true&width=4582&height=2577",
+   "date": "2026-12-04T10:54:57+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Tragedia en Villa Pueyrredón: un hombre de 62 años murió tras un incendio en un edificio",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/04/tragedia-en-villa-pueyrredon-un-hombre-de-62-anos-murio-tras-un-incendio-en-un-edificio/",
+   "summary": "Tres dotaciones de bomberos combatieron las llamas durante la noche en un edificio de la calle Gabriela Mistral. El fuego inició en un quincho. También se asistieron a dos personas en el lugar",
+   "image": "https://www.infobae.com/resizer/v2/EEEKJXYCG5GBLBR3RNIKPMJY3U.png?auth=42962ffcb073370f5a13e180418c6f8d99510ea62291ea2286b9bc6c1580f8a3&smart=true&width=931&height=531",
+   "date": "2026-12-04T10:54:38+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Cumbre del MERCOSUR: Milei asume la presidencia del bloque en un contexto de máxima tensión con Brasil",
+   "link": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+   "summary": "La 69ª cumbre de jefes de Estado se desarrolla en Montevideo, donde se dará el primer cara a cara entre el presidente argentino y Lula da Silva tras su reelección. Ayer fue el ecuentro de los cancilleres y hubo posiciones cruzadas por la autonomía comercial",
+   "image": "https://www.infobae.com/resizer/v2/5DBG3MBOY5DIFLPOZWZ7GCAADA.jpg?auth=0bb89be3aed1608a9824d242b7cc67f44eea259bd3fe23559b07d3279d2315af&smart=true&width=3479&height=2320",
+   "date": "2026-12-04T10:50:17+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Amancio Ortega se convierte en el hombre más rico de Europa: el empresario gallego amasa una fortuna de 125.000 millones de euros",
+   "link": "https://www.infobae.com/espana/2026/12/04/amancio-ortega-se-convierte-en-el-hombre-mas-rico-de-europa-el-empresario-gallego-amasa-una-fortuna-de-125000-millones-de-euros/",
+   "summary": "El fundador de Inditex supera al francés Bernard Arnault, dueño de LVMH, golpeado por el desplome bursátil del sector del lujo, mientras Inditex continúa anotando cifras récord en beneficios y dividendos",
+   "image": "https://www.infobae.com/resizer/v2/SUVVVOM2L5AHLCY62B6TCWSH5A.jpg?auth=3eebe4da0d2edf820417f2bdd69cd83873c2bbdc12ef6431d8b1260cfaf20900&smart=true&width=3420&height=2280",
+   "date": "2026-12-04T10:49:10+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "FundéuRAE: “a bordo” y “abordo” no significan lo mismo",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/04/fundeurae-a-bordo-y-abordo-no-significan-lo-mismo/",
    "summary": "",
    "image": null,
-   "date": "2026-12-04T09:02:24+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Dos cayucos llegan a El Hierro y Tenerife con 221 personas a bordo, entre ellos 6 menores",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/04/dos-cayucos-llegan-a-el-hierro-y-tenerife-con-221-personas-a-bordo-entre-ellos-6-menores/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-04T09:02:08+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Otegi comparte la decisión de San Sebastián de renunciar al Mundial y ve \"cierto nivel de descontrol\" entre territorios",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/04/otegi-comparte-la-decision-de-san-sebastian-de-renunciar-al-mundial-y-ve-cierto-nivel-de-descontrol-entre-territorios/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/DPT2A6DLVZB6PNDWGDO67TS2OA.jpg?auth=66ea8c2ce63cf20fc3b0c68709a9992bd74dc9ef6205d6e89d9534a381972b0c&smart=true&width=1600&height=1066",
-   "date": "2026-12-04T09:02:02+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Catalina Nosiglia y la nueva licenciatura de la UBA: “Hay que guardar las mejores tradiciones y sobre eso innovar”",
-   "link": "https://www.infobae.com/educacion/2026/12/04/catalina-nosiglia-y-la-nueva-licenciatura-de-la-uba-hay-que-guardar-las-mejores-tradiciones-y-sobre-eso-innovar/",
-   "summary": "En el podcast de la edtech TICMAS, la secretaria de Asuntos Académicos de la Universidad de Buenos Aires presentó la Licenciatura en Sistemas Complejos",
-   "image": "https://www.infobae.com/resizer/v2/BF7VCG7YNFAUNL3WPA75UWCTFI.JPG?auth=a772b95971a2e4f5b03d6fc0932a2707d63c55fd738927b28fa1db4e74e31cf0&smart=true&width=1920&height=1080",
-   "date": "2026-12-04T09:02:01+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Hong Kong alerta de intentos de desestabilización desde fuera en su Día de la Constitución",
-   "link": "https://www.infobae.com/america/agencias/2026/12/04/hong-kong-alerta-de-intentos-de-desestabilizacion-desde-fuera-en-su-dia-de-la-constitucion/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-04T09:01:50+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Irán denuncia que el bloqueo naval de EEUU equivale a \"un castigo colectivo\" que \"no puede ser justificado\"",
-   "link": "https://www.infobae.com/america/agencias/2026/12/04/iran-denuncia-que-el-bloqueo-naval-de-eeuu-equivale-a-un-castigo-colectivo-que-no-puede-ser-justificado/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/JRHGRAK36VCKVMRMQIDAACVOLA.jpg?auth=314ad38197711f0c39a4e591b65278d315c28bc1c761265c65dcfd6db789cef5&smart=true&width=1920&height=1280",
-   "date": "2026-12-04T09:01:44+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Detenidos en Madrid doce miembros de la banda juvenil Ñeta por narcotráfico",
-   "link": "https://www.infobae.com/america/agencias/2026/12/04/detenidos-en-madrid-doce-miembros-de-la-banda-juvenil-neta-por-narcotrafico/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-04T09:01:33+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "India sube los tipos 50 puntos básicos tras sobrepasar la inflación el umbral de tolerancia",
-   "link": "https://www.infobae.com/america/agencias/2026/12/04/india-sube-los-tipos-50-puntos-basicos-tras-sobrepasar-la-inflacion-el-umbral-de-tolerancia/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/FV55GWOX6JHFVIXLJ4SBZR6QJM.jpg?auth=5e87e5d8ce7f90793ab2999ee13ed82031d9f42d51c69f545c2882845be814a1&smart=true&width=1920&height=1280",
-   "date": "2026-12-04T09:01:26+00:00"
+   "date": "2026-12-04T10:48:47+00:00"
   }
  ]
 }
