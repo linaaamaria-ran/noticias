@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:44:42.566271+00:00",
+ "generated_at": "2026-12-05T16:48:10.360662+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,7 +82,23 @@
  "items": [
   {
    "source": "semana",
-   "title": "Murió Juan Cubillos, profesor que resultó herido durante tiroteo frente a centro comercial en Bogotá",
+   "title": "Nuevo apodo de Samuel Martínez: hinchas y medios en Liverpool lo comparan con un mítico brasileño",
+   "link": "https://www.semana.com/deportes/articulo/nuevo-apodo-de-samuel-martinez-hinchas-y-medios-en-liverpool-lo-comparan-con-un-mitico-brasileno/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NHH365N5CVGJDNJ5AGCU26YBYU.jpg?auth=cf075e80a6a64b9a89cbab4b50ecc101d8830f37413fe0a9e184a77a0cd0740e&smart=true&width=1280&height=721",
+   "date": "2026-12-05T16:39:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Fiscalía archiva investigación contra Ana Lucía Pineda y De La Espriella Lawyers por supuesto uso de la figura de “Primera Dama”",
+   "link": "https://www.semana.com/nacion/articulo/fiscalia-archiva-investigacion-contra-ana-lucia-pineda-y-de-la-espriella-lawyers-por-supuesto-uso-de-la-figura-de-primera-dama/202647/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/JISTOGAODVHWZCHZY6342DK7ZE.jpeg?auth=636b8bf2dfeeb16b70fb5077a76a5a428bfbefb6254384ac37e450ff162eec9c&smart=true&width=5045&height=3363",
+   "date": "2026-12-05T16:22:47+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Murió Juan Cubillos, profesor que había resultado herido durante tiroteo frente a centro comercial en Bogotá",
    "link": "https://www.semana.com/nacion/bogota/articulo/murio-juan-cubillos-profesor-que-resulto-herido-durante-tiroteo-frente-a-centro-comercial-en-bogota/202629/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/2YRT4JJG6JAJDDVHJDM72HMWT4.jpg?auth=0e582837ffa875f7217aff83aabf793ee0f0b4295bda0320ba6693746f10e75a&smart=true&width=980&height=551",
@@ -98,7 +114,7 @@
   },
   {
    "source": "semana",
-   "title": "Facatativá asegura nuevo suministro de agua tras exitosa prueba de bombeo en el Pozo La Guapucha",
+   "title": "Facatativá asegura nuevo suministro de agua tras exitosa prueba de bombeo en el pozo La Guapucha",
    "link": "https://www.semana.com/nacion/articulo/facatativa-asegura-nuevo-suministro-de-agua-tras-exitosa-prueba-de-bombeo-en-el-pozo-la-guapucha/202646/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6J2MSGKKF5GTBI42T64AB6FZJI.jpg?auth=77130b87715fe0a086e7bf97c66f2a4a4f5391ef498daef3de0862ff318a9bd6&smart=true&width=1200&height=727",
@@ -129,20 +145,20 @@
    "date": "2026-12-05T15:00:00+00:00"
   },
   {
-   "source": "semana",
-   "title": "María Fernanda Cabal revive su famosa frase “¡Estudien, vagos!”. ¿A quién se la dijo?",
-   "link": "https://www.semana.com/confidenciales/articulo/maria-fernanda-cabal-revive-su-famosa-frase-estudien-vagos-a-quien-se-lo-dijo/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/Q7VSNOSHNZFGVGE63KRW5VBV54.jpeg?auth=764a0646ff9de53e02a3057925025f04fa8fa6dfcaac3ad2b38061312920aad3&smart=true&width=8192&height=5464",
-   "date": "2026-12-05T14:54:00+00:00"
+   "source": "eltiempo",
+   "title": "La reconstrucción del Aeropuerto Internacional Matecaña ya supera los 20 mil millones de pesos",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/la-reconstruccion-del-aeropuerto-internacional-matecana-ya-supera-los-20-mil-millones-de-pesos-3607256",
+   "summary": "El terminal aéreo realizó la Audiencia Pública de Rendición de Cuentas y presentó los resultados de su gestión.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/05/6b143210ac956.jpeg",
+   "date": "2026-12-05T15:59:28+00:00"
   },
   {
-   "source": "semana",
-   "title": "Protesta de hinchas del Manchester United retrasa el partido contra el Coventry City: la crisis aumenta",
-   "link": "https://www.semana.com/deportes/articulo/protesta-de-hinchas-del-manchester-united-retrasan-el-partido-contra-el-coventry-city-la-crisis-aumenta/202618/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GA4BHSTSBNHX3DEB2ZQR6CP7MA.jpg?auth=fa3b489df6a7a3586c8e570d4a04306e22f53908ea47b575f91244453d2f461c&smart=true&width=5507&height=3261",
-   "date": "2026-12-05T14:34:18+00:00"
+   "source": "eltiempo",
+   "title": "Bus de Transipiales cayó a un abismo entre Pasto y Mocoa: autoridades reportan que hubo muertos y varios heridos",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/bus-de-transipiales-cayo-a-un-abismo-entre-pasto-y-mocoa-autoridades-reportan-que-hubo-muertos-y-varios-heridos-3607240",
+   "summary": "Los organismos de socorro intentan llegar hasta el lugar en el que cayó el bus para rescatar a las personas.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b142024c78a5.r_d.321-328-0.jpeg",
+   "date": "2026-12-05T15:27:36+00:00"
   },
   {
    "source": "eltiempo",
@@ -151,14 +167,6 @@
    "summary": "La Secretaría de Transparencia advirtió posibles inconsistencias en la concesión por 30 años del alumbrado público y pidió frenar el proceso.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/05/21/6a0ef966efb17.jpeg",
    "date": "2026-12-05T15:01:00+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Bus de Transipiales cayó a un abismo entre Pasto y Mocoa: autoridades reportan que hubo muertos y varios heridos",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/bus-de-transipiales-cayo-a-un-abismo-entre-pasto-y-mocoa-autoridades-reportan-que-hubo-muertos-y-varios-heridos-3607240",
-   "summary": "Los organismos de socorro intentan llegar hasta el lugar en el que cayó el bus para rescatar a las personas.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b142024c78a5.r_d.321-328-0.jpeg",
-   "date": "2026-12-05T14:35:33+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-05T00:50:08+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Falso servicio de transporte terminó en secuestro: rescatan a padre e hija en Villavicencio",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/falso-servicio-de-transporte-termino-en-secuestro-rescatan-a-padre-e-hija-en-villavicencio-3607192",
-   "summary": "Los delincuentes los engañaron pidiendo un falso servicio de transporte y le exigían a la familia dinero para dejarlos en libertad.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/04/6b13547a23336.jpeg",
-   "date": "2026-12-05T00:13:13+00:00"
+   "source": "infobae",
+   "title": "Mouriño y Moleiro regresan en el Villarreal ante una Real con cinco cambios",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/05/mourino-y-moleiro-regresan-en-el-villarreal-ante-una-real-con-cinco-cambios/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-05T16:45:44+00:00"
   },
   {
    "source": "infobae",
-   "title": "Escándalo en Manchester United: aficionados bloquearon la salida del bus durante varias horas y demoraron el partido contra Coventry City",
+   "title": "Primera jornada de la campaña de invierno en el Hipódromo de Dos Hermanas",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/05/primera-jornada-de-la-campana-de-invierno-en-el-hipodromo-de-dos-hermanas/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-05T16:45:28+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Capturan en Acuña, Coahuila, a estadounidense buscado en EEUU por tráfico de fentanilo y cocaína: es deportado",
+   "link": "https://www.infobae.com/mexico/2026/12/05/capturan-en-acuna-coahuila-a-estadounidense-buscado-en-eeuu-por-trafico-de-fentanilo-y-cocaina-es-deportado/",
+   "summary": "Elementos de la Agencia de Investigación Criminal ubicaron a Mark “N”, de 67 años, tras labores de inteligencia en el municipio fronterizo",
+   "image": "https://www.infobae.com/resizer/v2/LDHPITRYWZBIFHGZGBR322HKEY.jpg?auth=dba88ae71b17321929ec02343653221709f816d4b38b83d6db4d25f41fce740d&smart=true&width=1281&height=713",
+   "date": "2026-12-05T16:45:18+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "La rutina para cuidar pisos de madera correctamente y prevenir daños",
+   "link": "https://www.infobae.com/tendencias/2026/12/05/la-rutina-para-cuidar-pisos-de-madera-correctamente-y-prevenir-danos/",
+   "summary": "Una serie de hábitos domésticos puede contribuir a conservar el aspecto y la estabilidad de los revestimientos naturales a largo plazo",
+   "image": "https://www.infobae.com/resizer/v2/G4PJFD6I5NG6FCKMS76R7KFNTQ.png?auth=f285897ced7461696779f69ff0de9a44dab62aaef303fca8651c5083fb1a1e58&smart=true&width=2752&height=1536",
+   "date": "2026-12-05T16:44:50+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Magaly Medina se conmueve por el retiro temporal de Walter Yaipén y recuerda el gesto que tuvo con ella tras salir de prisión",
+   "link": "https://www.infobae.com/peru/2026/12/05/magaly-medina-se-conmueve-por-el-retiro-temporal-de-walter-yaipen-y-recuerda-el-gesto-que-tuvo-con-ella-tras-salir-de-prision/",
+   "summary": "La periodista recordó que la agrupación estuvo presente cuando retomó sus labores frente a cámaras, luego de atravesar uno de los periodos más complejos de su vida",
+   "image": "https://www.infobae.com/resizer/v2/DD3CB257BFECXBRKAKQ6R7AE7I.jpg?auth=abc4f1c836050f2d8b379d87140d9633a39062a25ffa83d0487afe2a507c8198&smart=true&width=1920&height=1080",
+   "date": "2026-12-05T16:44:04+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Cinco aviones, una ruta de rutina y una noche sin regreso: así desaparecieron 27 aviadores en el Triángulo de las Bermudas",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/05/cinco-aviones-una-ruta-de-rutina-y-una-noche-sin-regreso-asi-desaparecieron-27-aviadores-en-el-triangulo-de-las-bermudas/",
+   "summary": "El 5 de diciembre de 1945, 14 tripulantes del Vuelo 19 salieron a practicar sobre el Atlántico y nunca regresaron. Los 13 hombres que fueron a buscarlos tampoco",
+   "image": "https://www.infobae.com/resizer/v2/DFHW5MTP7ZDIPAQRQH43CBE5T4.jpg?auth=24be8c2a554d97a672f81b98ffbdf07edc4408d5e87e19bd9ca006fc401641c1&smart=true&width=1920&height=1080",
+   "date": "2026-12-05T16:42:56+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "La juventud karinista tendrá su primer acto con Javier Milei y buscan ganar poder rumbo a las elecciones del 2027",
+   "link": "https://www.infobae.com/politica/2026/12/05/la-juventud-karinista-tendra-su-primer-acto-con-javier-milei-y-buscan-ganar-poder-rumbo-a-las-elecciones-del-2027/",
+   "summary": "El Presidente cerrará el Congreso Nacional de los jóvenes estructurados en el partido de La Libertad Avanza en Rosario. Esperan más de 5.500 militantes y una foto que muestre estructura y alcance hacia el armado de las listas. Las Fuerzas del Cielo tuvieron su evento blue en el Gran Rex con La Misa…",
+   "image": "https://www.infobae.com/resizer/v2/76PGKEDCYVEPLMM2KENVOF7S24.jpg?auth=0be88adc0a9a0676180e42717fbfe60468d988aa034ad7618ced2642f8adeb88&smart=true&width=1920&height=1281",
+   "date": "2026-12-05T16:42:41+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Escándalo en Manchester United por una violenta protesta de los fanáticos contra el plantel que puso en riesgo el partido por Premier League",
    "link": "https://www.infobae.com/deportes/2026/12/05/escandalo-en-el-manchester-united-los-fanaticos-impidieron-la-salida-del-micro-a-3-horas-del-partido-y-mauricio-pochettino-intervino/",
-   "summary": "Una movilización frente al predio de Carrington bloqueó al plantel rumbo Old Trafford",
-   "image": "https://www.infobae.com/resizer/v2/22OM43EXLZGR7FYESSYIWVMCMA.jpg?auth=25b5f450ae8889ee1682f41a4890f5018fe682927c17c0703cc18d8424305e3b&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:43:08+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Mercurio anuncia su salida del 90’s Pop Tour y manda mensaje a Ari Borovoy y BOBO Producciones",
-   "link": "https://www.infobae.com/mexico/2026/12/05/mercurio-anuncia-su-salida-del-90s-pop-tour-y-manda-mensaje-a-ari-borovoy-y-bobo-producciones/",
-   "summary": "La agrupación se despide de la gira de nostalgia mediante un comunicado fechado este 4 de diciembre",
-   "image": "https://www.infobae.com/resizer/v2/AO4NMPBNH5BDTD6AB4AAJJXZJA.jpg?auth=628aee0ec2c1281762f0849d4d4a20da1b19f9507d6b991806609eace8b66b1f&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:43:00+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Ataque con artefacto explosivo dejó un muerto en bar de Mazatlán, Sinaloa",
-   "link": "https://www.infobae.com/mexico/2026/12/05/ataque-con-artefacto-explosivo-dejo-un-muerto-en-bar-de-mazatlan-sinaloa/",
-   "summary": "El hombre resultó herido pero murió minutos más tarde por la gravedad de sus heridas, tenía entre 45 y 50 años de edad",
-   "image": "https://www.infobae.com/resizer/v2/LMQ5TY5JTZG6PLTVAEYFZRIYTI.jpg?auth=1bcaa581d759cbd46a37a165aa4801f431c0ad5253efe188c7a14106279ecdcb&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:42:51+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Desde la CGT defendieron el paro de cuatro horas aunque admitieron su impacto real",
-   "link": "https://www.infobae.com/politica/2026/12/05/desde-la-cgt-defendieron-el-paro-de-cuatro-horas-aunque-admitieron-su-impacto-real/",
-   "summary": "Jorge Sola, cotitular de la central obrera, no descartó una medida de mayor intensidad para el año próximo. \"Ninguna solución gremial sucede si no hay una solución política\", dijo. Cruce con la UTA de Roberto Fernández",
-   "image": "https://www.infobae.com/resizer/v2/RLWR4KKXGJDVVHLSRAX35X4DRE.jpg?auth=37179f45b9f1df62922224ee0a9838fc4f7b5ebc186e66106f9e23260b1a99b3&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:42:46+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Santi Almarcha, el estudiante detenido por ICE en Estados Unidos, ya está de vuelta en España",
-   "link": "https://www.infobae.com/espana/2026/12/05/santi-almarcha-el-estudiante-detenido-por-ice-en-estados-unidos-ya-esta-de-vuelta-en-espana/",
-   "summary": "El joven de 22 años permaneció tres semanas bajo custodia migratoria en Georgia tras perder su permiso de estancia por su situación académica",
-   "image": "https://www.infobae.com/resizer/v2/LRNDUHFCKBCKRDPJHEQKVZXLFI.jpg?auth=8742c3eb16c7275ebf86698b41c87dbec32da06a3dfffc1d7a9d1b101be36fd7&smart=true&width=1920&height=1281",
-   "date": "2026-12-05T15:40:50+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Jéssica Tatiana González entró 191 veces en 2026 al despacho de Gustavo Petro, según director del Dapre: incluso habría estado en la noche anterior a la transmisión de mando",
-   "link": "https://www.infobae.com/colombia/2026/12/05/jessica-tatiana-gonzalez-entro-191-veces-en-2026-al-despacho-de-gustavo-petro-segun-director-del-dapre-incluso-estuvo-en-la-noche-anterior-a-la-transmision-de-mando/",
-   "summary": "De acuerdo con el titular del Departamento Administrativo de la Presidencia, Carlos Ríos, el registro de visitas permitiría inferir un vínculo que trascendería el plano laboral, aunque reiteró que serán las autoridades las encargadas de examinar estas conductas",
-   "image": "https://www.infobae.com/resizer/v2/L5MTAUM3HBHGJODEGFFO4AYOO4.png?auth=371fb903473c66921edda7bbe3d67ad7b2a6e9e5b82ab46502b5577625ad5442&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:39:16+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Video |Pelea entre un vendedor y un pasajero al interior de un Sitp se volvió viral en redes sociales",
-   "link": "https://www.infobae.com/colombia/2026/12/05/video-pelea-entre-un-vendedor-y-un-pasajero-al-interior-de-un-sitp-se-volvio-viral-en-redes-sociales/",
-   "summary": "Hasta ahora, las autoridades y la administración del Sistema Integrado de Transporte Público no se han pronunciado sobre lo ocurrido",
-   "image": "https://www.infobae.com/resizer/v2/YQEJPLBU4FEAVJ7IDB2HOZGWWE.jpg?auth=0c2fb3c53046bb39188590da2a74338ec2ca20a970dfd96c8cd83472307381a1&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T15:36:41+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Franco Colapinto largará 13° la última carrera del año de la Fórmula 1 en el Gran Premio de Abu Dhabi",
-   "link": "https://www.infobae.com/deportes/2026/12/05/antes-de-la-clasificacion-colapinto-afrontara-la-ultima-practica-del-gran-premio-de-abu-dhabi-hora-tv-y-lo-que-hay-que-saber/",
-   "summary": "El argentino quedó a tan solo 0.151 del registro de su compañero Pierre Gasly, que iniciará 11° la cita del domingo",
-   "image": "https://www.infobae.com/resizer/v2/5MCKIOW3SJC27JYOO37TJMWFEQ.JPG?auth=c89b677b672924293022229d665b2f70c9e40245dbdde118d387cac9902853fd&smart=true&width=5811&height=3269",
-   "date": "2026-12-05T15:36:29+00:00"
+   "summary": "Una movilización frente al predio de Carrington bloqueó durante horas el viaje del plantel rumbo Old Trafford",
+   "image": "https://www.infobae.com/resizer/v2/I36KK3HWXBFYNDQN2UEMVFBXCY.jpg?auth=73507498dc648ef4e95bc8fbf88588638b5f9aa658ed643d1750a4b0731c565c&smart=true&width=1920&height=1080",
+   "date": "2026-12-05T16:41:17+00:00"
   }
  ]
 }
