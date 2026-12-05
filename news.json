@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:50:18.478269+00:00",
+ "generated_at": "2026-12-05T09:53:29.533700+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "Cuando los datos se adelantan al riesgo",
+   "link": "https://www.semana.com/foros-semana/articulo/cuando-los-datos-se-adelantan-al-riesgo/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DNUB6J6BTNH7BLY2OWGAAGUTWQ.jpeg?auth=13bdfbd02baf332e9257de280e0108329b9dd36252fa5d2fb5c440c1895f2793&smart=true&width=4070&height=2363",
+   "date": "2026-12-05T09:00:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "¿Cómo medir el impacto más allá de los resultados financieros?",
+   "link": "https://www.semana.com/foros-semana/articulo/como-medir-el-impacto-mas-alla-de-los-resultados-financieros/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/X7SXSKS6CJD3VALGBUWR2JKMDM.jpeg?auth=d4ad18ec2dac628871e03036f339bec5a40e9b4ca3ec95ddde98f1dc773444ae&smart=true&width=3548&height=2198",
+   "date": "2026-12-05T09:00:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "El reto de conectar formación, talento y empleo",
+   "link": "https://www.semana.com/foros-semana/articulo/el-reto-de-conectar-formacion-talento-y-empleo/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XD62WHQQWZC4VFQXPGN3Y44IRQ.jpeg?auth=8266aff653db917a6f74c31742b95f852cfe4dc971bc951f4f546e19a48072f9&smart=true&width=5944&height=3963",
+   "date": "2026-12-05T09:00:00+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Cartas, libros y hasta baldosas de “memoria”, la reparación de las Farc por el secuestro que costará más de $40.000 millones",
    "link": "https://www.semana.com/nacion/articulo/cartas-libros-y-hasta-baldosas-de-memoria-la-reparacion-de-las-farc-por-el-secuestro-que-costara-mas-de-40000-millones/202644/",
    "summary": "",
@@ -119,30 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XQ2S3RROTRDS3DLSWBK36TCLDI.jpg?auth=61fb374751733cedd2d81779a51886ac57e6ad3695641088cc452c89544c32de&smart=true&width=2000&height=1125",
    "date": "2026-12-05T07:40:14+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Exclusivo: la cadena de errores del Ejército en el crimen del explosivista, el sargento César Pardo",
-   "link": "https://www.semana.com/nacion/articulo/exclusivo-la-cadena-de-errores-del-ejercito-en-el-crimen-del-explosivista-el-sargento-cesar-pardo/202628/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4PNXGGXAKNBT7CUD2KWQHWEWL4.jpg?auth=9f32aa526ae5104e92ca616d6ccdf16c29db05c4f56642484afb3d005db8a491&smart=true&width=2000&height=1125",
-   "date": "2026-12-05T07:37:28+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Exclusivo: Este es el testimonio de la exmagistrada Cristina Lombana ante la Procuraduría contra el exministro Armando Benedetti",
-   "link": "https://www.semana.com/nacion/articulo/exclusivo-este-es-el-testimonio-de-la-exmagistrada-cristina-lombana-ante-la-procuraduria-contra-el-exministro-armando-benedetti/202610/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/AC642OPQVZCRHD2LLY2YJHX6OI.jpg?auth=f6f4b1864818c923cb5b276241fc24c591d87ba090d55d2b0f18fc13552c0d1f&smart=true&width=2000&height=1125",
-   "date": "2026-12-05T07:34:10+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Exclusivo: las visitas a Casa de Nariño del ‘hacker’ que habría intentado cambiar el resultado de las elecciones presidenciales",
-   "link": "https://www.semana.com/politica/articulo/exclusivo-las-visitas-a-casa-de-narino-del-hacker-que-habria-intentado-cambiar-el-resultado-de-las-elecciones-presidenciales/202629/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/LOJIF37KUNCRRHFFRLXDXW65JQ.jpg?auth=c7aff3d97ac48067496a5aa97e902d94bcd448508d9454daecfc14c439370908&smart=true&width=2000&height=1125",
-   "date": "2026-12-05T07:29:29+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Bomberos de Bogotá alertan por incendios en diciembre y pide cuidado con luces, extensiones y velas",
-   "link": "https://www.infobae.com/colombia/2026/12/05/bomberos-de-bogota-alertan-por-incendios-en-diciembre-y-pide-cuidado-con-luces-extensiones-y-velas/",
-   "summary": "Sobrecargas eléctricas, conexiones en mal estado y velas cerca de materiales inflamables están entre los principales riesgos durante las celebraciones",
-   "image": "https://www.infobae.com/resizer/v2/ETUNKQBKSJFITOA3YJOLX6WB2U.png?auth=dbae2574ac0231e85782b77ff980131682a33fcf7aa0a8a99f240230bb6bfaff&smart=true&width=1536&height=1024",
-   "date": "2026-12-05T08:39:03+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Camila Cabello sube al ring de la Arena México y declara su amor a la lucha libre",
-   "link": "https://www.infobae.com/mexico/deportes/2026/12/05/camila-cabello-sube-al-ring-de-la-arena-mexico-y-declara-su-amor-a-la-lucha-libre/",
-   "summary": "La estrella pop sorprendió a los aficionados del CMLL al aparecer enmascarada y acompañada por Templario",
-   "image": "https://www.infobae.com/resizer/v2/4XD46OJTB5EVBEK4XGNZ7YIPNU.jpg?auth=f3c3ecb6773fc7a5130ae3d5ba7ed0ce65838c62b9652b6703661bba67642995&smart=true&width=1920&height=1080",
-   "date": "2026-12-05T08:36:33+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Niño de 5 años sufrió graves quemaduras en El Guamo; su madre denuncia ataque de otros menores",
-   "link": "https://www.infobae.com/colombia/2026/12/05/nino-de-5-anos-sufrio-graves-quemaduras-en-el-guamo-su-madre-denuncia-ataque-de-otros-menores/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/MQIN3VEQFBGSPHOSBSXBUSMJ4E.jpeg?auth=5f7b9ead4ed6ff5b8742cfe7417877e96a38d7aa067911dfe9b1fa74c3ec01b4&smart=true&width=1600&height=996",
-   "date": "2026-12-05T08:35:36+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El reto de proteger a la mujer rural del maltrato, el 40 % de los feminicidios en España",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/05/el-reto-de-proteger-a-la-mujer-rural-del-maltrato-el-40-de-los-feminicidios-en-espana/",
+   "title": "Ocho detenidos y 2,5 toneladas de cable de ferrocarril robado incautados en Murcia",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/05/ocho-detenidos-y-25-toneladas-de-cable-de-ferrocarril-robado-incautados-en-murcia/",
    "summary": "",
    "image": null,
-   "date": "2026-12-05T08:32:41+00:00"
+   "date": "2026-12-05T09:46:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "Salvamento auxilia a 380 migrantes en siete embarcaciones en El Hierro y Lanzarote",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/05/salvamento-auxilia-a-380-migrantes-en-siete-embarcaciones-en-el-hierro-y-lanzarote/",
+   "title": "Otegi defiende que \"ante lo que pueda venir, hay un pueblo organizado\" porque Euskadi \"es una nación distinta\" a España",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/05/otegi-defiende-que-ante-lo-que-pueda-venir-hay-un-pueblo-organizado-porque-euskadi-es-una-nacion-distinta-a-espana/",
    "summary": "",
-   "image": null,
-   "date": "2026-12-05T08:32:25+00:00"
+   "image": "https://www.infobae.com/resizer/v2/RS52O6C5SVAFLDNNKZKVIU226I.jpg?auth=d56793000ba57b2c68ab569f31d2442540a5b88c7ed7c33f6611ceadb875cf28&smart=true&width=1600&height=1067",
+   "date": "2026-12-05T09:46:36+00:00"
   },
   {
    "source": "infobae",
-   "title": "Cómo mejorar la salud del suelo, factor clave para el futuro de la agricultura",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/05/como-mejorar-la-salud-del-suelo-factor-clave-para-el-futuro-de-la-agricultura/",
+   "title": "Intervenidos en Toledo 255.00 pares de zapatillas falsas y 18.000 supuestos medicamentos",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/05/intervenidos-en-toledo-25500-pares-de-zapatillas-falsas-y-18000-supuestos-medicamentos/",
    "summary": "",
    "image": null,
-   "date": "2026-12-05T08:32:08+00:00"
+   "date": "2026-12-05T09:46:30+00:00"
   },
   {
    "source": "infobae",
-   "title": "Bagdad niega tener intención de atacar el Kurdistán iraquí o amenazar su seguridad",
-   "link": "https://www.infobae.com/america/agencias/2026/12/05/bagdad-niega-tener-intencion-de-atacar-el-kurdistan-iraqui-o-amenazar-su-seguridad/",
+   "title": "Al menos cinco muertos, 14 heridos y cerca de 1.000 rescatados tras un ataque a una mina de oro en Pakistán",
+   "link": "https://www.infobae.com/america/agencias/2026/12/05/al-menos-cinco-muertos-14-heridos-y-cerca-de-1000-rescatados-tras-un-ataque-a-una-mina-de-oro-en-pakistan/",
    "summary": "",
-   "image": null,
-   "date": "2026-12-05T08:31:51+00:00"
+   "image": "https://www.infobae.com/resizer/v2/MOMAJFJLBJGZ3KUMTT75NPIPII.jpg?auth=61b3aa6191bc6f727567b5ab325f9a3860c1252c8ca2cf3d31fc1bc179eb6608&smart=true&width=1920&height=1280",
+   "date": "2026-12-05T09:46:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Guterres denuncia \"un entorno de impunidad\" y pide respetar el derecho internacional",
-   "link": "https://www.infobae.com/america/agencias/2026/12/05/guterres-denuncia-un-entorno-de-impunidad-y-pide-respetar-el-derecho-internacional/",
+   "title": "Llegan 380 migrantes en barcazas a Canarias (España) durante la noche de viernes a sábado",
+   "link": "https://www.infobae.com/america/agencias/2026/12/05/llegan-380-migrantes-en-barcazas-a-canarias-espana-durante-la-noche-de-viernes-a-sabado/",
    "summary": "",
    "image": null,
-   "date": "2026-12-05T08:31:34+00:00"
+   "date": "2026-12-05T09:46:12+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Resultados del Super Once del Sorteo 1",
+   "link": "https://www.infobae.com/espana/2026/12/05/resultados-del-super-once-del-sorteo-1/",
+   "summary": "Juegos Once publicó la combinación ganadora del sorteo 1 de las 10:00 horas. Tenemos los números ganadores aquí mismo.",
+   "image": "https://www.infobae.com/resizer/v2/JHBUAUX5SBC7XDHYK3AJIAK4MA.jpg?auth=6321c084e0c20542cac18ad56f2b3e07889bb0e280070f0dfa9895eb3802317a&smart=true&width=1920&height=1080",
+   "date": "2026-12-05T09:46:10+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Santi Aldama firma 11 rebotes en la eliminación de Dallas ante los Spurs en la NBA Cup",
+   "link": "https://www.infobae.com/america/agencias/2026/12/05/santi-aldama-firma-11-rebotes-en-la-eliminacion-de-dallas-ante-los-spurs-en-la-nba-cup/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/LZVOCVNEA5HFVHILPFEQK2HD2Y.jpg?auth=1b42f26177fe3ac61798bb8cb13a0b407866ca538a50d56622317cbd12d93637&smart=true&width=1440&height=960",
+   "date": "2026-12-05T09:46:00+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El partido de Copa española entre Andorra y Tenerife sin fecha, sin hora y sin estadio",
+   "link": "https://www.infobae.com/america/agencias/2026/12/05/el-partido-de-copa-espanola-entre-andorra-y-tenerife-sin-fecha-sin-hora-y-sin-estadio/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-05T09:45:56+00:00"
   }
  ]
 }
