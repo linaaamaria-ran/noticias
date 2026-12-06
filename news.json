@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:55:16.111999+00:00",
+ "generated_at": "2026-12-06T13:59:52.767850+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "Tragedia en Satinga: asciende a cinco la cifra de muertos por explosión e incendio de embarcación; hallaron a los desaparecidos",
+   "link": "https://www.semana.com/nacion/articulo/tragedia-en-satinga-asciende-a-cinco-la-cifra-de-muertos-por-explosion-e-incendio-de-embarcacion-hallaron-a-los-desaparecidos/202646/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UAKAUDKSMNALBDA4NF7ZKJWSBU.png?auth=7d7b2073d91ad17325d4b97ca7a631a20b067a56379a01f318478bc2e313e750&smart=true&width=338&height=245",
+   "date": "2026-12-06T13:38:46+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "“Estamos sufriendo muchísimo”: Jorge Barón destapó difícil crisis que atraviesa y que pone en riesgo sus proyectos",
+   "link": "https://www.semana.com/gente/articulo/estamos-sufriendo-muchisimo-jorge-baron-destapo-dificil-crisis-que-atraviesa-y-que-pone-en-riesgo-sus-proyectos/202633/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MPX3MTBIIRFZFCKQRTMV25KQCM.jpg?auth=229c8d1edaa3746821231af4b5a20d78cfb20249da8f80d83635c2a140b55094&smart=true&width=1640&height=924",
+   "date": "2026-12-06T13:34:33+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "¿Dejarse ganar para eliminar al América de Cali? Contundente respuesta de Rafael Dudamel",
+   "link": "https://www.semana.com/deportes/articulo/dejarse-ganar-para-eliminar-al-america-de-cali-contundente-respuesta-de-rafael-dudamel/202617/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/EKHOPFEEUBEDVOPKJSVJN3TWYI.jpg?auth=5096e9d05e49113fc7caf700c46867961f17300263808b5d3618779efab70276&smart=true&width=1280&height=721",
+   "date": "2026-12-06T13:18:17+00:00"
+  },
+  {
+   "source": "semana",
    "title": "“Va a tener solo mi apellido”: Ana del Castillo habló del padre de su hijo y contó cómo asumirá la maternidad",
    "link": "https://www.semana.com/gente/articulo/va-a-tener-solo-mi-apellido-ana-del-castillo-hablo-del-padre-de-su-hijo-y-conto-como-asumira-la-maternidad/202600/",
    "summary": "",
@@ -119,30 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/W7IE2SGYI5FIVDYN3ERTLIUQZM.png?auth=38ffa977c78372f68a783a675cf9793f47d5557aac5eb2fb2b3950dbcd3f3f8a&smart=true&width=2048&height=1362",
    "date": "2026-12-06T12:38:51+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Tabla de reclasificación tras victoria del Bucaramanga a Millonarios y empate de Cali vs. América: así van los cupos",
-   "link": "https://www.semana.com/deportes/articulo/tabla-de-reclasificacion-tras-victoria-del-bucaramanga-a-millonarios-y-empate-de-cali-vs-america-asi-van-los-cupos/202646/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DV2XVVCVSJCPVFHK662DI3JZMQ.jpg?auth=884822042d8366f7c5023445942b95d9452f100bab1e2de1bd83d1a9aaeab1c0&smart=true&width=1280&height=721",
-   "date": "2026-12-06T12:35:46+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Conmoción en Palmira por triple homicidio: investigan ataque armado en establecimiento para adultos",
-   "link": "https://www.semana.com/nacion/cali/articulo/conmocion-en-palmira-por-triple-homicidio-investigan-ataque-armado-en-establecimiento-para-adultos/202639/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/V32CHPYV3JGN3KSJW7ZGXWJGKQ.jpg?auth=c73ef67a1db81e904bdd1c275e1c4d1c18afb0dab4e4f6bda059e0085ea489f7&smart=true&width=6000&height=3992",
-   "date": "2026-12-06T12:31:39+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Los cuatro fichajes que suenan para llegar a Atlético Nacional en 2027: se filtró la lista",
-   "link": "https://www.semana.com/deportes/articulo/los-cuatro-fichajes-que-suenan-para-llegar-a-atletico-nacional-en-2027-se-filtro-la-lista/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DGON2WLC3VGCHJSBIRU3V4BSMQ.jpeg?auth=e92d394ac51a3b09f89405d794cf45441e06a964650f78724194274a3b49810e&smart=true&width=1280&height=854",
-   "date": "2026-12-06T12:30:00+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Las tareas de estabilización del buque accidentado se reanudan con evaluaciones positivas",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/las-tareas-de-estabilizacion-del-buque-accidentado-se-reanudan-con-evaluaciones-positivas/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:48:06+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Franco Colapinto largará desde el puesto 13 el Gran Premio de Abu Dhabi de la Fórmula 1: todo lo que hay que saber",
+   "title": "Se corre el Gran Premio de Abu Dhabi de Fórmula 1: Lewis Hamilton lidera y Franco Colapinto marcha 13°",
    "link": "https://www.infobae.com/deportes/2026/12/06/franco-colapinto-largara-desde-el-puesto-13-el-gran-premio-de-abu-dhabi-de-la-formula-1-todo-lo-que-hay-que-saber/",
-   "summary": "El piloto argentino no logró avanzar a la Q3, al igual que Pierre Gasly, y los Alpine buscarán pelear por llegar a la zona de puntos. Hadjar larga en la pole. Transmiten Fox Sports y Disney+",
-   "image": "https://www.infobae.com/resizer/v2/HK7RWGNEGZBBRAAAYHV4PDXDAU.JPG?auth=78d0a919a01be0e206ab50d4783ef0270cad2a9505ca3455690ca6684d720cbb&smart=true&width=3846&height=2500",
-   "date": "2026-12-06T12:47:50+00:00"
+   "summary": "El piloto argentino busca cerrar la temporada en Alpine con los últimos puntos del año, aunque tuvo una mala largada que lo relegó en la grilla. El italiano de Mercedes le arrebató la punta a Hadjar en el inicio. Transmiten Fox Sports y Disney+",
+   "image": "https://www.infobae.com/resizer/v2/D5MN7WFNVBADTCNEHVZEPEN3Z4.JPG?auth=d7e1111d7169aa2934fdb460ca2e6662f616797a647a93093a75f5895bcd5438&smart=true&width=2770&height=1558",
+   "date": "2026-12-06T13:57:33+00:00"
   },
   {
    "source": "infobae",
-   "title": "Temas del día de EFE España del domingo 6 de diciembre de 2026 (13:33 horas)",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/temas-del-dia-de-efe-espana-del-domingo-6-de-diciembre-de-2026-1333-horas/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:47:49+00:00"
+   "title": "Gobierno de Guatemala lanza una campaña vial para las fiestas de fin de año y equipa a Provial con cámaras corporales",
+   "link": "https://www.infobae.com/guatemala/2026/12/06/gobierno-de-guatemala-lanza-una-campana-vial-para-las-fiestas-de-fin-de-ano-y-equipa-a-provial-con-camaras-corporales/",
+   "summary": "La Provial desplegará 446 brigadas y más de 80 patrullas durante los operativos de fin de año. Los equipos se distribuirán en puntos estratégicos del país para asistir a usuarios, revisar la circulación y atender solicitudes mediante el número 1520, disponible las 24 horas para consultas sobre el…",
+   "image": "https://www.infobae.com/resizer/v2/IHJ7EJ33PJB3XBEY7KNNNIZRUU.jpeg?auth=3a0a011c9a79d8316afbaa8dfa86e025ac12d7aee4778e3ebd4e632e9c73acdf&smart=true&width=1280&height=854",
+   "date": "2026-12-06T13:57:25+00:00"
   },
   {
    "source": "infobae",
-   "title": "La presencia de una dana deja un domingo lluvioso en el este peninsular",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/la-presencia-de-una-dana-deja-un-domingo-lluvioso-en-el-este-peninsular/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:47:32+00:00"
+   "title": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
+   "link": "https://www.infobae.com/mexico/2026/12/06/cfe-desmiente-apagon-masivo-de-10-horas-en-20-municipios-de-chiapas-estos-seran-los-cortes-de-luz-por-mantenimiento/",
+   "summary": "La Comisión Federal de Electricidad precisó que los trabajos en Chiapas serán este domingo, de 01:00 a 11:00 horas, y que las interrupciones en 20 municipios serán escalonadas, no simultáneas ni de diez horas por localidad",
+   "image": "https://www.infobae.com/resizer/v2/BENRO7NPUFGPTDD2A5PODOYW5I.jpg?auth=63ff363457fd3493b0a569bc01910fdbd3246e6072c618ba0a31dd1d66701b04&smart=true&width=3000&height=2000",
+   "date": "2026-12-06T13:56:39+00:00"
   },
   {
    "source": "infobae",
-   "title": "Feijóo apunta a que Sánchez adelantó las elecciones para \"parar los sumarios judiciales\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/feijoo-apunta-a-que-sanchez-adelanto-las-elecciones-para-parar-los-sumarios-judiciales/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:47:16+00:00"
+   "title": "Un auxiliar de vuelo y el piloto que lo entrenaba murieron cuando la avioneta en la que volaban se estrelló contra una casa en Texas",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/06/un-auxiliar-de-vuelo-de-united-airlines-y-el-piloto-que-lo-entrenaba-murieron-cuando-la-avioneta-en-la-que-volaban-se-estrello-contra-una-casa-en-texas/",
+   "summary": "Paris Clark Jr., tripulante con base en Houston, buscaba obtener su licencia de piloto comercial; la familia que vivía en la vivienda no estaba en casa al momento del impacto",
+   "image": "https://www.infobae.com/resizer/v2/M5IXSVQFKRG7ZJMZELWYQ2WJIM.png?auth=ee347baa86384e8821cf10896dafad8644924a6554fef80ac6d76267eb527c60&smart=true&width=1920&height=1080",
+   "date": "2026-12-06T13:55:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "Rescatan a 25 personas en una patera a 8 millas al sur de Cabrera",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/rescatan-a-25-personas-en-una-patera-a-8-millas-al-sur-de-cabrera/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:47:00+00:00"
+   "title": "Marta Sánchez, cantante, 60 años: “Cada noche, antes de dormir, me tomo unas cucharadas de miel con unos granos de sal”",
+   "link": "https://www.infobae.com/espana/cultura/2026/12/06/marta-sanchez-cantante-60-anos-cada-noche-antes-de-dormir-me-tomo-unas-cucharadas-de-miel-con-unos-granos-de-sal/",
+   "summary": "La cantante lleva años compartiendo los hábitos que sigue para cuidarse y mantenerse en forma, sin que ello implique renunciar a los pequeños placeres de la vida",
+   "image": "https://www.infobae.com/resizer/v2/3CAUCN3JNVFEHOWXVHSP7D6ZG4?auth=583267ed12602a335806fdb9ded976943c99e62a905fa098f2a0d2ee0feabea9&smart=true&width=4774&height=2685",
+   "date": "2026-12-06T13:55:46+00:00"
   },
   {
    "source": "infobae",
-   "title": "Pedro Alliana cumple un mes de gestión en Paraguay centrado en contener la crisis de Ueno",
-   "link": "https://www.infobae.com/america/agencias/2026/12/06/pedro-alliana-cumple-un-mes-de-gestion-en-paraguay-centrado-en-contener-la-crisis-de-ueno/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:46:41+00:00"
+   "title": "Honduras tendrá una rebaja de hasta US$0.22 por galón en los combustibles a partir del 7 de diciembre",
+   "link": "https://www.infobae.com/honduras/2026/12/06/honduras-tendra-una-rebaja-de-hasta-us022-por-galon-en-los-combustibles-a-partir-del-7-de-diciembre/",
+   "summary": "Los conductores hondureños comenzarán la segunda semana de diciembre con nuevos ajustes a la baja en los precios de los carburantes. La reducción más significativa corresponderá al kerosene, mientras que el gas licuado de petróleo (GLP) de uso doméstico conservará su tarifa sin modificaciones.",
+   "image": "https://www.infobae.com/resizer/v2/ME4N4RT4FVD4DNU24YPMKR3LPM.jpg?auth=d0c627b1de8a4aa8c4f1593fce213fb1e8d6dd524d03801944b72dee9cc882b2&smart=true&width=1920&height=1080",
+   "date": "2026-12-06T13:55:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Pedro Sánchez reivindica su legado y saluda a Feijóo en el Día de la Constitución española",
-   "link": "https://www.infobae.com/america/agencias/2026/12/06/pedro-sanchez-reivindica-su-legado-y-saluda-a-feijoo-en-el-dia-de-la-constitucion-espanola/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-06T12:46:25+00:00"
+   "title": "EN VIVO | Once Caldas vs. Santa Fe: el Blanco Blanco y los Cardenales, obligados a ganar en la quinta fecha de los cuadrangulares",
+   "link": "https://www.infobae.com/colombia/deportes/2026/12/06/en-vivo-once-caldas-vs-santa-fe-el-blanco-blanco-y-los-cardenales-obligados-a-ganar-en-la-quinta-fecha-de-los-cuadrangulares/",
+   "summary": "El encuentro en el estadio Palogrande de Manizales se jugará a las 6:30 p. m., mismo horario del partido entre Medellín y Atlético Nacional",
+   "image": "https://www.infobae.com/resizer/v2/FMX5W6X3QRHBXLEZLS6LHEPACM.jpg?auth=18961972f322e68e416f9b1826f77a0e76e79c443bbc05f675c8d2e2b7385688&smart=true&width=900&height=600",
+   "date": "2026-12-06T13:54:58+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Vacaciones de invierno 2026: SEP confirma cuántos días descansarán los estudiantes y cuándo regresan a clases",
+   "link": "https://www.infobae.com/mexico/2026/12/06/vacaciones-de-invierno-2026-sep-confirma-cuantos-dias-descansaran-los-estudiantes-y-cuando-regresan-a-clases/",
+   "summary": "La SEP fijó el 18 de diciembre como último día de clases antes del receso navideño",
+   "image": "https://www.infobae.com/resizer/v2/DNO5QZQETRE2HJK2FM7M75Q2LY.jpg?auth=7d18cae2bc6a0261687df50f2d21127ac24efb9b3f7104ad00ae62251a5b3608&smart=true&width=1366&height=768",
+   "date": "2026-12-06T13:54:41+00:00"
   }
  ]
 }
