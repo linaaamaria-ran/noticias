@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:59:52.767850+00:00",
+ "generated_at": "2026-12-06T14:53:37.983534+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,38 @@
  "items": [
   {
    "source": "semana",
+   "title": "De La Espriella anuncia nuevo golpe al ELN en Guanía y advierte que la ofensiva continúa en las regiones",
+   "link": "https://www.semana.com/nacion/articulo/de-la-espriella-anuncia-nuevo-golpe-al-eln-en-guania-y-advierte-que-la-ofensiva-continua-en-las-regiones/202612/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/JHTTULCHKFB4FEKH7RIPGJ5S7E.png?auth=a8b72324b83e629e05b1b7647d8d8f995cc311c85a4e5d1be1614da03defed78&smart=true&width=692&height=394",
+   "date": "2026-12-06T14:48:12+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Juliana Guerrero responde a señalamientos de Carlos Ríos sobre sus visitas a la Casa de Nariño: “Esto es falso”",
+   "link": "https://www.semana.com/politica/articulo/juliana-guerrero-responde-a-senalamientos-de-carlos-rios-sobre-sus-visitas-a-la-casa-de-narino-esto-es-falso/202644/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KHIW7JLQRVAZ7GZG5TO7V6DOHQ.jpg?auth=272bee38f246ce0a5c1a1f1af7d09f69e492ba0d8f308e63df4357658c96dd30&smart=true&width=1280&height=720",
+   "date": "2026-12-06T14:38:44+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Carlos Ríos no guardó silencio sobre la respuesta de Iván Cepeda al debate de los ‘sexocontratos’ de Petro: “Indignidad”",
+   "link": "https://www.semana.com/confidenciales/articulo/carlos-rios-no-guardo-silencio-sobre-la-respuesta-de-ivan-cepeda-al-debate-de-los-sexocontratos-de-petro-indignidad/202610/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/3FJDZ2UNBJAOLFHTPLWACAYZHI.jpg?auth=d965706592f15bea79c88319b311dc6e53674e4a5e9fc48cfad79cf3bdf9d8bc&smart=true&width=1280&height=720",
+   "date": "2026-12-06T14:28:10+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Presidente Abelardo De La Espriella entrega balance de seguridad de las últimas 24 horas",
+   "link": "https://www.semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-entrega-balance-de-seguridad-de-las-ultimas-24-horas/202630/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/J3N4TTGYEBBKXMJJ47KBXCR4A4.jpg?auth=ca008ce78327cf017f4e9d91d696f71be3182dc016043db161715e1ed5ae2992&smart=true&width=2048&height=1365",
+   "date": "2026-12-06T14:20:30+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Tragedia en Satinga: asciende a cinco la cifra de muertos por explosión e incendio de embarcación; hallaron a los desaparecidos",
    "link": "https://www.semana.com/nacion/articulo/tragedia-en-satinga-asciende-a-cinco-la-cifra-de-muertos-por-explosion-e-incendio-de-embarcacion-hallaron-a-los-desaparecidos/202646/",
    "summary": "",
@@ -111,38 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WVXOOYTXYFA3JAREHO77F5WWFY.jpg?auth=902f59c4360f570de4426499d975021982205aca1167be31a0fd078f9306bb83&smart=true&width=3264&height=1995",
    "date": "2026-12-06T12:50:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“Petro es el Epstein colombiano”: Carlos Ríos, director del Dapre, destapa los secretos de la red de mujeres y ‘sexocontratos’",
-   "link": "https://www.semana.com/politica/articulo/petro-es-el-epstein-colombiano-carlos-rios-director-del-dapre-destapa-los-secretos-de-la-red-de-mujeres-y-sexocontratos/202618/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5ZK4MGWI3JGD7DW3LKWM43UMJY.jpg?auth=956c27d2ff3b3c413cb178a2de4da273c273fd3fac8b7445a07ef61f489ad471&smart=true&width=1280&height=720",
-   "date": "2026-12-06T12:45:36+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Gustavo Petro anuncia que buscará volver a la Presidencia en 2034: “Si el pueblo quiere”",
-   "link": "https://www.semana.com/politica/articulo/gustavo-petro-anuncia-que-buscara-volver-a-la-presidencia-en-2034-si-el-pueblo-quiere/202638/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/PLAGGCFABFGPPJWKZ2UGSGDXX4.jpg?auth=b07552719db098c67b81a806e7a2022e932953cdfe9d30c26da4882ab884cab0&smart=true&width=4109&height=2739",
-   "date": "2026-12-06T12:44:38+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "¿Le están pagando bien? Así puede calcular gratis sus horas extras, recargos y prestaciones en Colombia",
-   "link": "https://www.semana.com/finanzas/consumo-inteligente/articulo/le-estan-pagando-bien-asi-puede-calcular-gratis-sus-horas-extras-recargos-y-prestaciones-en-colombia/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/O25N6MKSBFF5ZGYIWGJQJG76LA.jpg?auth=f63a9db313d086cd1543c19e7f1d240cc807678bb86fb86e4b67e26c1ca3e516&smart=true&width=3000&height=2000",
-   "date": "2026-12-06T12:40:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Nana Calistar lanzó sus predicciones para este domingo, 6 de diciembre de 2026: varios signos experimentan cambios en el trabajo",
-   "link": "https://www.semana.com/gente/articulo/nana-calistar-lanzo-sus-predicciones-para-este-domingo-6-de-diciembre-de-2026-varios-signos-experimentan-cambios-en-el-trabajo/202651/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/W7IE2SGYI5FIVDYN3ERTLIUQZM.png?auth=38ffa977c78372f68a783a675cf9793f47d5557aac5eb2fb2b3950dbcd3f3f8a&smart=true&width=2048&height=1362",
-   "date": "2026-12-06T12:38:51+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Se corre el Gran Premio de Abu Dhabi de Fórmula 1: Lewis Hamilton lidera y Franco Colapinto marcha 13°",
-   "link": "https://www.infobae.com/deportes/2026/12/06/franco-colapinto-largara-desde-el-puesto-13-el-gran-premio-de-abu-dhabi-de-la-formula-1-todo-lo-que-hay-que-saber/",
-   "summary": "El piloto argentino busca cerrar la temporada en Alpine con los últimos puntos del año, aunque tuvo una mala largada que lo relegó en la grilla. El italiano de Mercedes le arrebató la punta a Hadjar en el inicio. Transmiten Fox Sports y Disney+",
-   "image": "https://www.infobae.com/resizer/v2/D5MN7WFNVBADTCNEHVZEPEN3Z4.JPG?auth=d7e1111d7169aa2934fdb460ca2e6662f616797a647a93093a75f5895bcd5438&smart=true&width=2770&height=1558",
-   "date": "2026-12-06T13:57:33+00:00"
+   "title": "Athletic Club de Bilbao vs Real Madrid en vivo: cuándo y dónde ver en México el encuentro de la jornada 15 de LaLiga",
+   "link": "https://www.infobae.com/mexico/deportes/2026/12/06/athletic-club-de-bilbao-vs-real-madrid-en-vivo-cuando-y-donde-ver-en-mexico-el-encuentro-de-la-jornada-15-de-laliga/",
+   "summary": "El cuadro merengue busca no ceder terreno y acercarse al Barcelona en la lucha por el liderato",
+   "image": "https://www.infobae.com/resizer/v2/XQDNI7EE3JECJKJLPMFLTVTLSU.JPG?auth=6cf4338513b67da538a5ac980f6c313d4fe5efe0ad7f8cab00b034a5db68124e&smart=true&width=3713&height=2306",
+   "date": "2026-12-06T14:47:19+00:00"
   },
   {
    "source": "infobae",
-   "title": "Gobierno de Guatemala lanza una campaña vial para las fiestas de fin de año y equipa a Provial con cámaras corporales",
-   "link": "https://www.infobae.com/guatemala/2026/12/06/gobierno-de-guatemala-lanza-una-campana-vial-para-las-fiestas-de-fin-de-ano-y-equipa-a-provial-con-camaras-corporales/",
-   "summary": "La Provial desplegará 446 brigadas y más de 80 patrullas durante los operativos de fin de año. Los equipos se distribuirán en puntos estratégicos del país para asistir a usuarios, revisar la circulación y atender solicitudes mediante el número 1520, disponible las 24 horas para consultas sobre el…",
-   "image": "https://www.infobae.com/resizer/v2/IHJ7EJ33PJB3XBEY7KNNNIZRUU.jpeg?auth=3a0a011c9a79d8316afbaa8dfa86e025ac12d7aee4778e3ebd4e632e9c73acdf&smart=true&width=1280&height=854",
-   "date": "2026-12-06T13:57:25+00:00"
+   "title": "Sin una importación bien gestionada no hay cuero argentino listo para exportar",
+   "link": "https://www.infobae.com/movant/2026/12/06/sin-una-importacion-bien-gestionada-no-hay-cuero-argentino-listo-para-exportar/",
+   "summary": "Mailen Marques, analista de importaciones en el sector de curtiembres, explica cómo se coordinan insumos, transporte terrestre y despachantes en una cadena que termina en el comprador extranjero",
+   "image": "https://www.infobae.com/resizer/v2/GRK5IY5HSFAMZL3WJ4OJP2BTLI.jpg?auth=d13c3f187120726ce8175f89b1016d0a841470e29692411021f7259c8e8ad56e&smart=true&width=1920&height=1080",
+   "date": "2026-12-06T14:47:04+00:00"
   },
   {
    "source": "infobae",
-   "title": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
-   "link": "https://www.infobae.com/mexico/2026/12/06/cfe-desmiente-apagon-masivo-de-10-horas-en-20-municipios-de-chiapas-estos-seran-los-cortes-de-luz-por-mantenimiento/",
-   "summary": "La Comisión Federal de Electricidad precisó que los trabajos en Chiapas serán este domingo, de 01:00 a 11:00 horas, y que las interrupciones en 20 municipios serán escalonadas, no simultáneas ni de diez horas por localidad",
-   "image": "https://www.infobae.com/resizer/v2/BENRO7NPUFGPTDD2A5PODOYW5I.jpg?auth=63ff363457fd3493b0a569bc01910fdbd3246e6072c618ba0a31dd1d66701b04&smart=true&width=3000&height=2000",
-   "date": "2026-12-06T13:56:39+00:00"
+   "title": "La despedida de Sánchez, la emoción de Armengol y el saludo esperado con Feijóo: así ha sido la celebración del Día de la Constitución tras las elecciones",
+   "link": "https://www.infobae.com/espana/2026/12/06/la-despedida-de-sanchez-la-emocion-de-armengol-y-el-saludo-esperado-con-feijoo-asi-ha-sido-la-celebracion-del-dia-de-la-constitucion-tras-las-elecciones/",
+   "summary": "El Congreso ha sido escenario de una jornada de contrastes, con un Gobierno que apura sus últimos días, un PP que prepara su llegada a La Moncloa y una presidenta de la Cámara que ha pronunciado su último discurso en el aniversario de la Carta Magna",
+   "image": "https://www.infobae.com/resizer/v2/AO3SSLKCQRC3NGYQDBNZPYJXYI.JPG?auth=1c830e4863eb73155c47881bc7ea12a7aed3578331e0ef55fafdb0f530d51f72&smart=true&width=6004&height=4006",
+   "date": "2026-12-06T14:46:52+00:00"
   },
   {
    "source": "infobae",
-   "title": "Un auxiliar de vuelo y el piloto que lo entrenaba murieron cuando la avioneta en la que volaban se estrelló contra una casa en Texas",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/06/un-auxiliar-de-vuelo-de-united-airlines-y-el-piloto-que-lo-entrenaba-murieron-cuando-la-avioneta-en-la-que-volaban-se-estrello-contra-una-casa-en-texas/",
-   "summary": "Paris Clark Jr., tripulante con base en Houston, buscaba obtener su licencia de piloto comercial; la familia que vivía en la vivienda no estaba en casa al momento del impacto",
-   "image": "https://www.infobae.com/resizer/v2/M5IXSVQFKRG7ZJMZELWYQ2WJIM.png?auth=ee347baa86384e8821cf10896dafad8644924a6554fef80ac6d76267eb527c60&smart=true&width=1920&height=1080",
-   "date": "2026-12-06T13:55:47+00:00"
+   "title": "Un estudio relaciona los niveles altos de creatina con la manía: qué han descubierto los científicos y qué significa para quienes toman suplementos",
+   "link": "https://www.infobae.com/espana/2026/12/06/un-estudio-relaciona-los-niveles-altos-de-creatina-con-la-mania-que-han-descubierto-los-cientificos-y-que-significa-para-quienes-toman-suplementos/",
+   "summary": "La investigación pone el foco en cómo la producción de creatina en el hígado podría relacionarse con cambios cerebrales asociados a la manía",
+   "image": "https://www.infobae.com/resizer/v2/Y5Z5IQ6OCBE65FPNQJKOH6CRDA.png?auth=ca8ef1507388fbd736ae30fd80b2d9224d82e405537f8b4dd607a44bb7d5c7f5&smart=true&width=2752&height=1536",
+   "date": "2026-12-06T14:46:52+00:00"
   },
   {
    "source": "infobae",
-   "title": "Marta Sánchez, cantante, 60 años: “Cada noche, antes de dormir, me tomo unas cucharadas de miel con unos granos de sal”",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/06/marta-sanchez-cantante-60-anos-cada-noche-antes-de-dormir-me-tomo-unas-cucharadas-de-miel-con-unos-granos-de-sal/",
-   "summary": "La cantante lleva años compartiendo los hábitos que sigue para cuidarse y mantenerse en forma, sin que ello implique renunciar a los pequeños placeres de la vida",
-   "image": "https://www.infobae.com/resizer/v2/3CAUCN3JNVFEHOWXVHSP7D6ZG4?auth=583267ed12602a335806fdb9ded976943c99e62a905fa098f2a0d2ee0feabea9&smart=true&width=4774&height=2685",
-   "date": "2026-12-06T13:55:46+00:00"
+   "title": "Maduro era quien \"distribuía el poder\" en una red de corrupción en Venezuela, según ONG",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/maduro-era-quien-distribuia-el-poder-en-una-red-de-corrupcion-en-venezuela-segun-ong/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-06T14:46:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "Honduras tendrá una rebaja de hasta US$0.22 por galón en los combustibles a partir del 7 de diciembre",
-   "link": "https://www.infobae.com/honduras/2026/12/06/honduras-tendra-una-rebaja-de-hasta-us022-por-galon-en-los-combustibles-a-partir-del-7-de-diciembre/",
-   "summary": "Los conductores hondureños comenzarán la segunda semana de diciembre con nuevos ajustes a la baja en los precios de los carburantes. La reducción más significativa corresponderá al kerosene, mientras que el gas licuado de petróleo (GLP) de uso doméstico conservará su tarifa sin modificaciones.",
-   "image": "https://www.infobae.com/resizer/v2/ME4N4RT4FVD4DNU24YPMKR3LPM.jpg?auth=d0c627b1de8a4aa8c4f1593fce213fb1e8d6dd524d03801944b72dee9cc882b2&smart=true&width=1920&height=1080",
-   "date": "2026-12-06T13:55:18+00:00"
+   "title": "Manifestantes ponen fin a una protesta de casi seis meses en la Cachemira paquistaní",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/manifestantes-ponen-fin-a-una-protesta-de-casi-seis-meses-en-la-cachemira-paquistani/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-06T14:46:30+00:00"
   },
   {
    "source": "infobae",
-   "title": "EN VIVO | Once Caldas vs. Santa Fe: el Blanco Blanco y los Cardenales, obligados a ganar en la quinta fecha de los cuadrangulares",
-   "link": "https://www.infobae.com/colombia/deportes/2026/12/06/en-vivo-once-caldas-vs-santa-fe-el-blanco-blanco-y-los-cardenales-obligados-a-ganar-en-la-quinta-fecha-de-los-cuadrangulares/",
-   "summary": "El encuentro en el estadio Palogrande de Manizales se jugará a las 6:30 p. m., mismo horario del partido entre Medellín y Atlético Nacional",
-   "image": "https://www.infobae.com/resizer/v2/FMX5W6X3QRHBXLEZLS6LHEPACM.jpg?auth=18961972f322e68e416f9b1826f77a0e76e79c443bbc05f675c8d2e2b7385688&smart=true&width=900&height=600",
-   "date": "2026-12-06T13:54:58+00:00"
+   "title": "Feijóo promete garantizar el cumplimiento de la Constitución \"en toda España\": \"Volveremos a respetar las instituciones\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/feijoo-promete-garantizar-el-cumplimiento-de-la-constitucion-en-toda-espana-volveremos-a-respetar-las-instituciones/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/IRULX4OLHREDFDJY6F7OVTFXVE.jpg?auth=1e1f4d4fc5100ca8f6f2a4e76f754456ebc5f915bf3a12f0ac0504059067c19e&smart=true&width=1600&height=1057",
+   "date": "2026-12-06T14:46:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Vacaciones de invierno 2026: SEP confirma cuántos días descansarán los estudiantes y cuándo regresan a clases",
-   "link": "https://www.infobae.com/mexico/2026/12/06/vacaciones-de-invierno-2026-sep-confirma-cuantos-dias-descansaran-los-estudiantes-y-cuando-regresan-a-clases/",
-   "summary": "La SEP fijó el 18 de diciembre como último día de clases antes del receso navideño",
-   "image": "https://www.infobae.com/resizer/v2/DNO5QZQETRE2HJK2FM7M75Q2LY.jpg?auth=7d18cae2bc6a0261687df50f2d21127ac24efb9b3f7104ad00ae62251a5b3608&smart=true&width=1366&height=768",
-   "date": "2026-12-06T13:54:41+00:00"
+   "title": "Budimir alcanza los 100 goles con Osasuna",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/budimir-alcanza-los-100-goles-con-osasuna/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-06T14:46:12+00:00"
   }
  ]
 }
