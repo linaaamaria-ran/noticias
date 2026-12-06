@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:51:49.550241+00:00",
+ "generated_at": "2026-12-06T10:52:20.645960+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "¿Gripa que no se quita? Experto explica lo que se debe saber sobre el pico respiratorio en Colombia",
+   "link": "https://www.semana.com/salud/articulo/gripa-que-no-se-quita-experto-explica-lo-que-se-debe-saber-sobre-el-pico-respiratorio-en-colombia/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IJXY4NIWOZGWPDKXCCFDVQVNQ4.jpg?auth=98314959be6d3dbdb3973738d27c49b26109de405d9c79908a0541ff4f29c842&smart=true&width=2000&height=1125",
+   "date": "2026-12-06T10:40:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "La lista que nos faltó",
+   "link": "https://www.semana.com/opinion/articulo/la-lista-que-nos-falto/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HXBCB6YSXFFMNBPD3U6LMKQR54.jpg?auth=8ba2dc7b6b8398a9bf6a26fb9bc1a5814af9499e18f80afc29c48b0adb62b619&smart=true&width=2452&height=1380",
+   "date": "2026-12-06T10:10:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "El laberinto societario de los León Dub: Ecopetrol, Panamá y ‘La Silla Vacía’",
+   "link": "https://www.semana.com/opinion/articulo/el-laberinto-societario-de-los-leon-dub-ecopetrol-panama-y-la-silla-vacia/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5WVXZP76AVC6NIUPOPSNBVMQKU.jpeg?auth=209a69b12696e393c37bc28a7c2b4d640f849672e3898d2a299224c5e911b702&smart=true&width=2452&height=1380",
+   "date": "2026-12-06T10:00:00+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Policía entregó nuevos detalles del ataque a bala contra vehículo en el que se movilizaba guardia del Inpec en Barranquilla",
    "link": "https://www.semana.com/nacion/barranquilla/articulo/policia-entrego-nuevos-detalles-del-ataque-a-bala-contra-vehiculo-en-el-que-se-movilizaba-guardia-del-inpec-en-barranquilla/202658/",
    "summary": "",
@@ -119,30 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4EH5WFWJLNCXDDCFITSV3F2UPI.png?auth=6abd402223324ae696a6511044eb148fe83d1e9687c4cf590c6a59b5545ac356&smart=true&width=1280&height=720",
    "date": "2026-12-06T02:04:58+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Emmanuel Restrepo reveló la verdadera razón por la que terminó su relación con famosa actriz",
-   "link": "https://www.semana.com/gente/articulo/emmanuel-restrepo-revelo-la-verdadera-razon-por-la-que-termino-su-relacion-con-famosa-actriz/202603/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KFBTLBBCDJATPMW52WWOCQBQDM.webp?auth=9de4d94d801c43c8b1083d0dcd3b96823a2ee8a739545f5011b3e42bb34ad563&smart=true&width=1024&height=559",
-   "date": "2026-12-06T02:02:03+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Suspenden clásico Cali vs. América: árbitro tomó decisión y crece tensión de los cuadrangulares",
-   "link": "https://www.semana.com/deportes/articulo/suspenden-clasico-cali-vs-america-arbitro-tomo-decision-y-crece-tension-de-los-cuadrangulares/202637/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6NPJUWYYJBCPTN7CAPSL4SRCHQ.png?auth=a29fe6f26fb41fe4f4e221ae17bf14f95bb795f53fe055a78ce89dcee3670595&smart=true&width=1280&height=720",
-   "date": "2026-12-06T01:29:37+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Abelardo De La Espriella pide cárcel para Juliana Guerrero: “Es la nueva Emilio Tapia”",
-   "link": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-pide-carcel-para-juliana-guerrero-es-la-nueva-emilio-tapia/202613/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OC75HCQY75C4JPMLNPMUETFQX4.png?auth=17467e86a580641b53839b09755f26ae336f55eae6f1de1931c1eb283cfa725c&smart=true&width=950&height=530",
-   "date": "2026-12-06T01:24:38+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Moby, Snoop Dogg y Justice dominaron el Simifest 2026: entre rap, nostalgia y electro en el Autódromo Hermanos Rodríguez",
-   "link": "https://www.infobae.com/mexico/2026/12/06/moby-snoop-dogg-y-justice-dominaron-el-simifest-2026-entre-rap-nostalgia-y-electro-en-el-autodromo-hermanos-rodriguez/",
-   "summary": "La tercera edición de un festival combinó temática extraterrestre, homenajes y un reencuentro que esperaba más de 10 años",
-   "image": "https://www.infobae.com/resizer/v2/33O7QPHELBGAXIPTFLZUZXIHYU.jpg?auth=d8caa33be03412fdfa1be87f29c995f7f7688ea1d41c912aec3ebb115837ad6f&smart=true&width=1920&height=1080",
-   "date": "2026-12-06T09:47:57+00:00"
+   "title": "Jensen Huang, el Congreso de EEUU y la Teoría de las Élites",
+   "link": "https://www.infobae.com/america/opinion/2026/12/06/jensen-huang-el-congreso-de-eeuu-y-la-teoria-de-las-elites/",
+   "summary": "Muchas cosas pueden cambiar con la IA, pero no la importancia del poder",
+   "image": "https://www.infobae.com/resizer/v2/WULUQULNMBGRJIJGJ6GINKZKVA.JPG?auth=83d6eb2e5ba4bee4a3ca7fcda374ebf739f6cd921ab7c2338662e6893f624b48&smart=true&width=5000&height=3333",
+   "date": "2026-12-06T10:50:15+00:00"
   },
   {
    "source": "infobae",
-   "title": "Última Hora del Día de la Constitución y la actualidad política, en directo: comienzan en el Congreso los actos del 48 aniversario de la Carta Magna",
-   "link": "https://www.infobae.com/espana/2026/12/06/ultima-hora-del-dia-de-la-constitucion-y-la-actualidad-politica-en-directo-el-congreso-reune-a-los-partidos-en-el-primer-acto-institucional-tras-las-elecciones/",
-   "summary": "El PP y Vox avanzan en las negociaciones para formar el próximo Gobierno mientras el PSOE reorganiza su dirección bajo una gestora presidida por Francina Armengol",
-   "image": "https://www.infobae.com/resizer/v2/LKWAUDIRWVFTLHTFTBLV4GYL5Q.jpg?auth=f62f0c8a34fc47b6bfea4812f559080877de2d06241be2e25a488fdfb0a58363&smart=true&width=1920&height=1280",
-   "date": "2026-12-06T09:47:27+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Moncloa celebra una Constitución que blinda derechos y el PP pide unirse en torno a ella",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/moncloa-celebra-una-constitucion-que-blinda-derechos-y-el-pp-pide-unirse-en-torno-a-ella/",
+   "title": "Salvamento Marítimo recupera dos de los cuerpos de los migrantes que busca en Gran Canaria",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/salvamento-maritimo-recupera-dos-de-los-cuerpos-de-los-migrantes-que-busca-en-gran-canaria/",
    "summary": "",
    "image": null,
-   "date": "2026-12-06T09:47:25+00:00"
+   "date": "2026-12-06T10:46:49+00:00"
   },
   {
    "source": "infobae",
-   "title": "Detenido en Cerdanyola del Vallès un fugitivo buscado en Turquía por un tiroteo",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/06/detenido-en-cerdanyola-del-valles-un-fugitivo-buscado-en-turquia-por-un-tiroteo/",
+   "title": "Barbón reivindica la Constitución como base de las políticas de la \"vía asturiana\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/barbon-reivindica-la-constitucion-como-base-de-las-politicas-de-la-via-asturiana/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/4THAF2224NHQVOYI37EPHFK3JQ.jpg?auth=c9502ecb8aa7f393139bcbe0b1ce65a1e757ac7d0fa2f2f5a76576fab139bcb5&smart=true&width=1600&height=1067",
+   "date": "2026-12-06T10:46:32+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Argelia mata a un hombre y se incauta de 630 kilos de drogas cerca de la frontera marroquí",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/argelia-mata-a-un-hombre-y-se-incauta-de-630-kilos-de-drogas-cerca-de-la-frontera-marroqui/",
    "summary": "",
    "image": null,
-   "date": "2026-12-06T09:47:08+00:00"
+   "date": "2026-12-06T10:46:32+00:00"
   },
   {
    "source": "infobae",
-   "title": "ANOC renueva presidente con el español Blanco y el argelino Berraf como candidatos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/06/anoc-renueva-presidente-con-el-espanol-blanco-y-el-argelino-berraf-como-candidatos/",
+   "title": "Clavijo destaca la \"grandeza\" del acuerdo de 1978 que antepuso \"la convivencia a las diferencias\" y reivindica su legado",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/clavijo-destaca-la-grandeza-del-acuerdo-de-1978-que-antepuso-la-convivencia-a-las-diferencias-y-reivindica-su-legado/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/ELAK5DHMCNFGJPJEVDP35UWMOU.jpg?auth=e656552a71ec4f2a7e02cef0cbccdb9e6dd9c139c874eb8569dd64720839b29f&smart=true&width=1600&height=1067",
+   "date": "2026-12-06T10:46:15+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Marta García siguió subiendo escalones pese a una temporada \"dura, pero dulce\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/marta-garcia-siguio-subiendo-escalones-pese-a-una-temporada-dura-pero-dulce/",
    "summary": "",
    "image": null,
-   "date": "2026-12-06T09:46:50+00:00"
+   "date": "2026-12-06T10:46:14+00:00"
   },
   {
    "source": "infobae",
-   "title": "Se adelantó la dolarización preelectoral y el Gobierno se prepara para un verano más caliente de lo esperado",
-   "link": "https://www.infobae.com/economia/2026/12/06/se-adelanto-la-dolarizacion-preelectoral-y-el-gobierno-se-prepara-para-un-verano-mas-caliente-de-lo-esperado/",
-   "summary": "La compra de divisas está todavía lejos del pico de 2025, pero creció la demanda de futuros y de bonos ajustados al tipo de cambio oficial. La inflación de noviembre traerá buenas noticias y se despejaron las dudas sobre el pago de deuda del año que viene",
-   "image": "https://www.infobae.com/resizer/v2/AAAPEH4X2JHHPOUPYO474JWLP4.jpg?auth=d6a3395adcb229c9b18ab0db16ae75ac367ebab455600b3b16e14a167b990656&smart=true&width=4467&height=2978",
-   "date": "2026-12-06T09:46:41+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "UE y EEUU urgen a rebeldes apoyados por Ruanda a no tomar una ciudad congoleña estratégica",
-   "link": "https://www.infobae.com/america/agencias/2026/12/06/ue-y-eeuu-urgen-a-rebeldes-apoyados-por-ruanda-a-no-tomar-una-ciudad-congolena-estrategica/",
+   "title": "Los españoles Ai Tsunoda y Salvador Cases son plata y bronce en el Gran Slam de Tokio",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/06/los-espanoles-ai-tsunoda-y-salvador-cases-son-plata-y-bronce-en-el-gran-slam-de-tokio/",
    "summary": "",
    "image": null,
-   "date": "2026-12-06T09:46:34+00:00"
+   "date": "2026-12-06T10:45:57+00:00"
   },
   {
    "source": "infobae",
-   "title": "Meta informa del cierre de otras 750.000 cuentas de menores de 16 años en Australia",
-   "link": "https://www.infobae.com/america/agencias/2026/12/06/meta-informa-del-cierre-de-otras-750000-cuentas-de-menores-de-16-anos-en-australia/",
+   "title": "Raphinha: \"Espero llegar a mucho más que a los 100 goles con el Barça\"",
+   "link": "https://www.infobae.com/america/agencias/2026/12/06/raphinha-espero-llegar-a-mucho-mas-que-a-los-100-goles-con-el-barca/",
    "summary": "",
-   "image": null,
-   "date": "2026-12-06T09:46:17+00:00"
+   "image": "https://www.infobae.com/resizer/v2/N75MZZYDFRBY3ENQOVTMW6UWCU.jpg?auth=9f2af6757c28cff31acf47829f6975246743356b2f07cb2d6b914c51b80f8295&smart=true&width=1920&height=1280",
+   "date": "2026-12-06T10:45:57+00:00"
   }
  ]
 }
