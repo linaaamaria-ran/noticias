@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:10:43.746140+00:00",
+ "generated_at": "2026-12-07T08:43:09.322684+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,11 +146,59 @@
   },
   {
    "source": "eltiempo",
-   "title": "Reportan fuerte explosión en San José del Guaviare: esto se sabe sobre el atentado",
+   "title": "Accidente de tránsito en la vía Bogotá-Tunja: choque de varios vehículos provocó congestión antes del Puente de Boyacá",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/accidente-de-transito-en-la-via-bogota-tunja-choque-de-varios-vehiculos-provoco-congestion-antes-del-puente-de-boyaca-3607518",
+   "summary": "El siniestro se registró durante la noche del domingo 6 de diciembre, en el sector de Tierra Negra.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b165f8689d26.jpeg",
+   "date": "2026-12-07T07:31:15+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Bucaramanga para este lunes 7 de diciembre de 2026, Día de las Velitas: horarios y placas con restricción",
+   "link": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-este-lunes-7-de-diciembre-de-2026-dia-de-las-velitas-horarios-y-placas-con-restriccion-3607015",
+   "summary": "La medida de movilidad estará vigente durante 14 horas continuas, debido a que la celebración navideña no es festiva en Colombia.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/03/27/67e54afbb0f94.png",
+   "date": "2026-12-07T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Pereira para este lunes 7 de diciembre de 2026, Día de las Velitas: estos carros y motos no podrán circular",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-este-lunes-7-de-diciembre-de-2026-dia-de-las-velitas-estos-carros-y-motos-no-podran-circular-3607012",
+   "summary": "La restricción de movilidad estará vigente durante 14 horas, debido a que la celebración navideña no corresponde a un día festivo.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/10/10/6707ff7a6dace.r_d.436-180-0.png",
+   "date": "2026-12-07T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Cali para este lunes 7 de diciembre de 2026, Día de las Velitas: consulte qué carros no pueden circular",
+   "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-este-lunes-7-de-diciembre-de-2026-dia-de-las-velitas-consulte-que-carros-no-pueden-circular-3607007",
+   "summary": "La restricción de movilidad estará vigente durante 13 horas, debido a que la celebración navideña no corresponde a un día festivo.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/11/27/674721e179539.r_d.662-61-0.png",
+   "date": "2026-12-07T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Medellín para este lunes 7 de diciembre de 2026, Día de las Velitas: restricciones para carros, motos y taxis",
+   "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-este-lunes-7-de-diciembre-de-2026-dia-de-las-velitas-restricciones-para-carros-motos-y-taxis-3606947",
+   "summary": "La medida estará vigente durante 15 horas para vehículos particulares y motocicletas. La celebración navideña no es festiva en Colombia.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/04/6b12cc4ebf985.png",
+   "date": "2026-12-07T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Atentado con explosivos en San José del Guaviare: ofrecen recompensa de hasta $50 millones por información que permita identificar a los responsables",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivos-en-san-jose-del-guaviare-ofrecen-recompensa-de-hasta-50-millones-por-informacion-que-permita-identificar-a-los-responsables-3607517",
+   "summary": "El gobernador anunció la recompensa y aseguró que las autoridades revisan cámaras de seguridad para identificar a quienes instalaron el artefacto.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b165652d7447.jpeg",
+   "date": "2026-12-07T06:51:10+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Fuerte explosión en San José del Guaviare: autoridades investigan atentado contra empresa encargada de instalar cámaras de seguridad",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-fuerte-explosion-en-san-jose-del-guaviare-esto-se-sabe-sobre-el-atentado-3607512",
-   "summary": "El atentado se registró en la avenida Parque de la Vida, cerca de las oficinas del Comité Internacional de la Cruz Roja.",
+   "summary": "El ataque se registró en la avenida Parque de la Vida, cerca de las oficinas del Comité Internacional de la Cruz Roja.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b1629c35084e.jpeg",
-   "date": "2026-12-07T04:21:07+00:00"
+   "date": "2026-12-07T06:32:31+00:00"
   },
   {
    "source": "eltiempo",
@@ -161,116 +209,68 @@
    "date": "2026-12-07T03:39:15+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Las canciones que no dejan de sonar en diciembre en el Caribe: estas son las historias que esconden sus letras",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/las-canciones-que-no-dejan-de-sonar-en-diciembre-en-el-caribe-estas-son-las-historias-que-esconden-sus-letras-3606869",
-   "summary": "Amores perdidos, ausencias familiares y tradiciones de barrio dieron origen a las canciones que despiertan la nostalgia de la región.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/04/6b1297872adaa.png",
-   "date": "2026-12-07T03:01:00+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Video | Reportan nuevas explosiones y hostigamientos en Arenal, sur de Bolívar: comunidad denuncia crisis de seguridad y al menos cuatro detonaciones",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/video-reportan-nuevas-explosiones-y-hostigamientos-en-arenal-sur-de-bolivar-comunidad-denuncia-crisis-de-seguridad-y-al-menos-cuatro-explosiones-3607460",
-   "summary": "La comunidad ha manifestado temor y zozobra por los hechos, pero aún no hay un consolidado sobre heridos o víctimas producto de este último hecho.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/03/30/69cae4db01e34.png",
-   "date": "2026-12-06T23:26:02+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Video mostró el momento exacto en el que un rayo impactó un árbol de Navidad en medio de una fuerte tormenta eléctrica en el Valle del Cauca",
-   "link": "https://www.eltiempo.com/colombia/cali/video-mostro-el-momento-exacto-en-el-que-un-rayo-impacto-un-arbol-de-navidad-en-medio-de-una-fuerte-tormenta-electrica-en-el-valle-del-cauca-3607425",
-   "summary": "Tras este hecho, la Alcaldía de Pradera tuvo que aplazar el encendido navideño por los daños ocasionados. Reportaron 120 casas afectadas.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1598d92d08b.r_d.332-170-0.jpeg",
-   "date": "2026-12-06T19:12:25+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Barranquilla | Así es ‘Isaland’, el parque carnavalero inspirado en Isabella Daes que ya abrió sus puertas frente a la Ventana al Mundo",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asi-es-isaland-el-parque-carnavalero-inspirado-en-isabella-daes-que-ya-abrio-sus-puertas-frente-a-la-ventana-al-mundo-3607433",
-   "summary": "El parque temático inspirado en la reina del Carnaval de los Niños 2027 abrió sus puertas este 5 de diciembre en el Polideportivo de Tecnoglass.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b15b39eaf296.png",
-   "date": "2026-12-06T19:10:00+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Histórica condena en Colombia: 25 meses de prisión a hombre que abusó sexualmente de perrita en Santander",
-   "link": "https://www.eltiempo.com/colombia/santander/historica-condena-en-colombia-25-meses-de-prision-a-hombre-que-abuso-sexualmente-de-perrita-en-santander-3607418",
-   "summary": "Es la primera sentencia condenatoria en el país por este delito. El hombre aceptó los cargos mediante un preacuerdo con la Fiscalía.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1591906d7d1.r_d.188-256-0.png",
-   "date": "2026-12-06T17:09:37+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "A 12 aumentó la cifra de quemados con pólvora en Antioquia en la temporada decembrina: una persona tuvo fractura en los huesos tras ser espectador",
-   "link": "https://www.eltiempo.com/colombia/medellin/a-12-aumento-la-cifra-de-quemados-con-polvora-en-antioquia-en-la-temporada-decembrina-una-persona-tuvo-fractura-en-los-huesos-tras-ser-espectador-3607421",
-   "summary": "Al corte de la misma fecha del 2025 ya había 33 personas quemadas con pólvora. Al momento hay una reducción del 63%.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2019/12/08/5ded611510fe4.jpeg",
-   "date": "2026-12-06T17:05:40+00:00"
+   "source": "infobae",
+   "title": "Cómo el lince ibérico pasó de “alimaña” a ser el icono de la fauna de España: “Hay gente que se cruza el planeta para hacerle una foto”",
+   "link": "https://www.infobae.com/espana/2026/12/07/como-el-lince-iberico-paso-de-alimana-a-ser-el-icono-de-la-fauna-de-espana-hay-gente-que-se-cruza-el-planeta-para-hacerle-una-foto/",
+   "summary": "La pasión por esta especie emblemática y única de la península Ibérica atrae a nuestro país a turistas extranjeros, que quieren ver al que fue el felino más amenazado de Europa",
+   "image": "https://www.infobae.com/resizer/v2/VEBN7X2PAZA75DKXFVXJSTS5KY.JPG?auth=6bbdbc5257e9766f3721e1ef7fe59e49916125540954f87eb5629a1f16edabc8&smart=true&width=5152&height=2898",
+   "date": "2026-12-07T08:36:20+00:00"
   },
   {
    "source": "infobae",
-   "title": "Temblor hoy en México: noticias actividad sísmica 7 de diciembre de 2026",
-   "link": "https://www.infobae.com/mexico/2026/12/07/temblor-hoy-en-mexico-noticias-actividad-sismica-7-de-diciembre-de-2026/",
-   "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-   "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
-   "date": "2026-12-07T06:03:52+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Resultados ONPE en Piura: Reynaldo Hilbck supera a Guillermo La Torre en la disputa por el Gobierno Regional 2027-2030",
-   "link": "https://www.infobae.com/peru/2026/12/07/resultados-onpe-segunda-vuelta-regional-en-piura-reynaldo-hilbck-y-guillermo-la-torre-buscan-liderar-el-gobierno-regional-2027-2030/",
-   "summary": "El conteo oficial de la ONPE muestra una ventaja para el candidato de APP, aunque más del 98% de las actas permanece pendiente de procesamiento",
-   "image": "https://www.infobae.com/resizer/v2/WHTIVNMSSJEUJIKBVAI4LN3ZHY.png?auth=cb188fadcc4d784700a5d501414c159a31f7f043b9c069042798bdeb94c1eaf2&smart=true&width=2752&height=1536",
-   "date": "2026-12-07T06:03:36+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Aucayacu, Huánuco, registra un sismo de magnitud 4",
-   "link": "https://www.infobae.com/peru/2026/12/07/aucayacu-huanuco-registra-un-sismo-de-magnitud-4/",
-   "summary": "Perú se encuentra en la placa tectónica sudamericana que colisiona frontalmente con la placa de Nazca",
-   "image": "https://www.infobae.com/resizer/v2/MBOENAIJT5DNZPIDSTJVWSFX2A.jpg?auth=66a7c95ff46f754ca6fa09e1247ff532096e02b6c23598d28d88bad311078e0f&smart=true&width=1600&height=900",
-   "date": "2026-12-07T06:01:29+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "EEUU reivindica la muerte de dos supuestos \"narcoterroristas\" en un bombardeo contra una embarcación en el Caribe",
-   "link": "https://www.infobae.com/america/agencias/2026/12/07/eeuu-reivindica-la-muerte-de-dos-supuestos-narcoterroristas-en-un-bombardeo-contra-una-embarcacion-en-el-caribe/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/YIUQQUYPZZEQFEODJ3JLGRMCOA.jpg?auth=0d2e8498786b877dbe42e2fbe7db21aebe7040c0ccc72f354002d30c4dad8fe4&smart=true&width=1920&height=1281",
-   "date": "2026-12-07T06:01:12+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Zelensky se reúne con Andy Burnham en Londres para fortalecer la cooperación bilateral y ampliar el apoyo militar británico a Ucrania",
-   "link": "https://www.infobae.com/america/mundo/2026/12/07/zelensky-se-reune-con-andy-burnham-en-londres-para-fortalecer-la-cooperacion-bilateral-y-ampliar-el-apoyo-militar-britanico-a-ucrania/",
-   "summary": "El encuentro en Downing Street buscará fortalecer la cooperación bilateral y avanzar en nuevas decisiones de apoyo a Kiev, mientras Ucrania y sus aliados europeos intentan aumentar la presión sobre Moscú por la invasión rusa",
-   "image": "https://www.infobae.com/resizer/v2/V4JG5X6FHRA5FOKM4G6NTQEP4M.JPG?auth=567ffd7819270d7af3cf107741cc70fa4de2a6bbe5351dee366bb4b983b928ad&smart=true&width=4940&height=3290",
-   "date": "2026-12-07T06:01:10+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "China investiga por corrupción al exjefe de una campaña de captura de corruptos fugados",
-   "link": "https://www.infobae.com/america/agencias/2026/12/07/china-investiga-por-corrupcion-al-exjefe-de-una-campana-de-captura-de-corruptos-fugados/",
+   "title": "El Belén de Chocolate de Rute (Córdoba) recrea las leyendas del Mediterráneo",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/07/el-belen-de-chocolate-de-rute-cordoba-recrea-las-leyendas-del-mediterraneo/",
    "summary": "",
    "image": null,
-   "date": "2026-12-07T06:00:51+00:00"
+   "date": "2026-12-07T08:32:16+00:00"
   },
   {
    "source": "infobae",
-   "title": "Explosión en el sur de Colombia ocasiona daños materiales sin que se reporten heridos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/07/explosion-en-el-sur-de-colombia-ocasiona-danos-materiales-sin-que-se-reporten-heridos/",
+   "title": "Las rebajas fiscales a la energía merman en 3.473 millones la recaudación hasta octubre",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/07/las-rebajas-fiscales-a-la-energia-merman-en-3473-millones-la-recaudacion-hasta-octubre/",
    "summary": "",
    "image": null,
-   "date": "2026-12-07T06:00:35+00:00"
+   "date": "2026-12-07T08:31:59+00:00"
   },
   {
    "source": "infobae",
-   "title": "Resultados ONPE en Cajamarca: Edison Carrasco gana a Moisés González en la disputa por la gobernación regional 2027-2030",
-   "link": "https://www.infobae.com/peru/2026/12/07/resultados-onpe-segunda-vuelta-regional-en-cajamarca-edison-carrasco-y-moises-gonzalez-disputan-la-gobernacion-para-2027-2030/",
-   "summary": "El candidato de Somos Perú supera en votos al representante de Alianza para el Progreso, mientras la ONPE continúa contabilizando las actas de la segunda vuelta regional",
-   "image": "https://www.infobae.com/resizer/v2/TGNC3ZAEV5CGTKNUJ3QSB455VM.png?auth=00335c65a20e45a5fc765fb1a82772f513aab5730f0e2b1f9825c77f8a64e0b5&smart=true&width=2752&height=1536",
-   "date": "2026-12-07T06:00:20+00:00"
+   "title": "De la Escalera del Vértigo a Macael Viejo, un viaje por la historia del mármol",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/07/de-la-escalera-del-vertigo-a-macael-viejo-un-viaje-por-la-historia-del-marmol/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-07T08:31:42+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Dos años después del cambio de poder, los sirios no esperan por nadie para reconstruir",
+   "link": "https://www.infobae.com/america/agencias/2026/12/07/dos-anos-despues-del-cambio-de-poder-los-sirios-no-esperan-por-nadie-para-reconstruir/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-07T08:31:25+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El Partido Comunista chino pide profundizar la lucha anticorrupción y atacar sus causas",
+   "link": "https://www.infobae.com/america/agencias/2026/12/07/el-partido-comunista-chino-pide-profundizar-la-lucha-anticorrupcion-y-atacar-sus-causas/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-07T08:31:08+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Sorteo 5 de la Triplex de la Once: los números que dieron fortuna a los nuevos ganadores",
+   "link": "https://www.infobae.com/espana/2026/12/07/sorteo-5-de-la-triplex-de-la-once-los-numeros-que-dieron-fortuna-a-los-nuevos-ganadores/",
+   "summary": "Enseguida los resultados del Sorteo 5 de las 21:15 horas dados a conocer por Juegos Once, descubra si ha sido uno de los ganadores",
+   "image": "https://www.infobae.com/resizer/v2/4H3U3QIFVVD5LDKJMJSF6WWNDY.jpg?auth=e80d21489f735203cc5d97d149e49628ff38bc5039139c9f720fcacce4b90db3&smart=true&width=1920&height=1080",
+   "date": "2026-12-07T08:31:00+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Zelenski dice en una entrevista que Putin \"odia\" al Reino Unido",
+   "link": "https://www.infobae.com/america/agencias/2026/12/07/zelenski-dice-en-una-entrevista-que-putin-odia-al-reino-unido/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-07T08:30:52+00:00"
   }
  ]
 }
