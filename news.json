@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:02:30.138451+00:00",
+ "generated_at": "2026-12-08T05:59:37.772983+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,14 @@
  "items": [
   {
    "source": "semana",
+   "title": "En imágenes: Así se celebró en Colombia la noche de Velitas este 2026",
+   "link": "https://www.semana.com/nacion/articulo/en-imagenes-asi-se-celebro-en-colombia-la-noche-de-velitas-este-2026/202641/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TRSEUITVYJB4PINIT6JBJESU5A.jpg?auth=6c5e103b3ccd0b1ac706c4954130f36ba25acc8adddb4cb9836d5bf961bdcd12&smart=true&width=5568&height=3712",
+   "date": "2026-12-08T04:05:41+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Super Astro Luna del lunes 7 de diciembre de 2026: este fue el número y signo ganador",
    "link": "https://www.semana.com/loterias/articulo/super-astro-luna-del-lunes-7-de-diciembre-de-2026-este-fue-el-numero-y-signo-ganador/202605/",
    "summary": "",
@@ -135,14 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7KNIXWPJCJESNJ3ILXCB7WWIGE.jpg?auth=3d213982aa2fc1fbfcd79f0135d878bf327e0c3df44f2fb49f793195843297e6&smart=true&width=3000&height=2013",
    "date": "2026-12-08T03:35:40+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“Firmes por la patria”: Marbelle responde a las críticas en pleno concierto y reafirma su apoyo a Abelardo De La Espriella",
-   "link": "https://www.semana.com/gente/articulo/firmes-por-la-patria-marbelle-responde-a-las-criticas-en-pleno-concierto-y-reafirma-su-apoyo-a-abelardo-de-la-espriella/202632/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KS6P72P6VVCHJARSWSI2OTMBKA.jpg?auth=aa739a1e7ebfccd5f7305186542829d42f6651143600fc6565c6d417178e3af4&smart=true&width=1280&height=720",
-   "date": "2026-12-08T03:13:32+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Agua de limón con pepino y chía: Cómo prepararla y qué beneficios aporta",
-   "link": "https://www.infobae.com/mexico/2026/12/08/agua-de-limon-con-pepino-y-chia-como-prepararla-y-que-beneficios-aporta/",
-   "summary": "Además de mantenerte hidratado esta agua aporta beneficios adicionales si la consumes a lo largo del día",
-   "image": "https://www.infobae.com/resizer/v2/PIBVLFRFQJF6LAWRCBHTQIVEUE.png?auth=ccd7e8804cb6406c7cae5ad8945ef30f033489eb19fd6210b858a9f06393e2c9&smart=true&width=2752&height=1536",
-   "date": "2026-12-08T04:00:00+00:00"
+   "title": "Salario mínimo 2027: Coparmex pide que quienes ganen menos de 42,000 pesos al mes no paguen impuestos sobre sueldo",
+   "link": "https://www.infobae.com/mexico/2026/12/08/salario-minimo-2027-coparmex-pide-que-quienes-ganen-menos-de-42000-pesos-al-mes-no-paguen-impuestos-sobre-sueldo/",
+   "summary": "La confederación patronal respaldó el incremento del 10.5% para 2027, aunque exige al gobierno modificar las tasas del ISR para que los salarios lleguen íntegros a millones de trabajadores formales",
+   "image": "https://www.infobae.com/resizer/v2/3FUKRJ2NGBHIJBLXIJT5F2SXJI.jpg?auth=4093bf31f07a210d22eb00dfd2429598e063e25a744d9312f014ac5c50dc4b34&smart=true&width=1920&height=1080",
+   "date": "2026-12-08T05:54:48+00:00"
   },
   {
    "source": "infobae",
-   "title": "Canelo Álvarez vuelve a hablar de la revancha con Bivol pero presume las opciones de rivales que tiene",
-   "link": "https://www.infobae.com/mexico/deportes/2026/12/08/canelo-alvarez-vuelve-a-hablar-de-la-revancha-con-bivol-pero-presume-las-opciones-de-rivales-que-tiene/",
-   "summary": "El campeón mexicano analiza las opciones que tiene por delante para formalizar su primera pelea del 2027",
-   "image": "https://www.infobae.com/resizer/v2/T4C2RRKKJ5VVX2MUPY7IZIYBQQ.jpg?auth=0012459cbea51bf71f72bf96237abbfd3afb6db4ef6ef3f344eb823092fbd157&smart=true&width=5077&height=3385",
-   "date": "2026-12-08T04:00:00+00:00"
+   "title": "Por qué instalar un centro de datos de inteligencia artificial en la Argentina",
+   "link": "https://www.infobae.com/opinion/2026/12/08/por-que-instalar-un-centro-de-datos-de-inteligencia-artificial-en-la-argentina/",
+   "summary": "Los centros de datos permiten entrenar modelos de inteligencia artificial a miles de kilómetros de sus usuarios. Instalarlos en la Argentina facilitaría la exportación de servicios de cómputo y permitiría a empresas locales alquilar horas de procesamiento para sus desarrollos",
+   "image": "https://www.infobae.com/resizer/v2/3EAFPTV2VNBFFCVFML3OPP3KDA.png?auth=e86f476f56adb191dd7ee217d82a9d34be8e2abd20cd41d324f5235ad4c2198d&smart=true&width=2752&height=1536",
+   "date": "2026-12-08T05:50:17+00:00"
   },
   {
    "source": "infobae",
-   "title": "La periodista que rescató a diez mujeres del olvido histórico: una argentina que salió de la esclavitud, una francesa que burló al Tíbet y una peregrina en el siglo IV",
-   "link": "https://www.infobae.com/cultura/2026/12/08/la-periodista-que-rescato-a-diez-mujeres-del-olvido-historico-una-argentina-que-salio-de-la-esclavitud-una-francesa-que-burlo-al-tibet-y-una-peregrina-en-el-siglo-iv/",
-   "summary": "En \"Aventureras\", Silvina Quintans reconstruye las vidas de diez viajeras que enfrentaron guerras, prejuicios y territorios desconocidos. “Las une la fuerza para abrirse paso en un mundo que no estaba pensado para ellas”, dice.",
-   "image": "https://www.infobae.com/resizer/v2/GML23KM5NBFBHMGARDHZDDMDXY.jpg?auth=7a67679e6b352f223b894e06a2da84a05c7aae0ec065ad276dc341b332a5c24a&smart=true&width=1920&height=1080",
-   "date": "2026-12-08T04:00:00+00:00"
+   "title": "Sin confianza en la Justicia no hay previsibilidad",
+   "link": "https://www.infobae.com/opinion/2026/12/08/sin-confianza-en-la-justicia-no-hay-previsibilidad/",
+   "summary": "Al terminar mi mandato como consejero, en representación del Senado de la nación, repaso lo que encontré en el órgano que elige, controla y administra a los jueces, y por qué el rol de este órgano importa más de lo que se cree",
+   "image": "https://www.infobae.com/resizer/v2/PKLORMKL35BH5MBWUYP44FEAHU.png?auth=f41d5fb0ded48f831ff81ae4bd5b985f186118381a81ba887520784c09830c0a&smart=true&width=1408&height=768",
+   "date": "2026-12-08T05:50:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Sheyla Rojas presenta a su posible sucesora en Combate y Ric La Torre revela quién es: “Ya eligió”",
-   "link": "https://www.infobae.com/peru/2026/12/08/sheyla-rojas-presenta-a-su-posible-sucesora-en-combate-y-ric-la-torre-revela-quien-es-ya-eligio/",
-   "summary": "La exchica reality compartió un video junto a Sofía Villarroel, una de las nuevas integrantes de Combate Nueva Generación. Ric La Torre destacó el carisma de la rubia y recordó la popularidad que alcanzó la conductora en el programa",
-   "image": "https://www.infobae.com/resizer/v2/PE2VQUIORJDEHCVQVP7KZ4EFDQ.png?auth=4a36aca7d5a7c3b8eeb7e075c23938ebb7e67882555a76bf632c46ac0102882c&smart=true&width=2752&height=1536",
-   "date": "2026-12-08T03:57:57+00:00"
+   "title": "Argentino oro: historia y solución para la economía argentina",
+   "link": "https://www.infobae.com/opinion/2026/12/08/argentino-oro-historia-y-solucion-para-la-economia-argentina/",
+   "summary": "En un mundo sumido en tensiones geopolíticas y puja de divisas, los Estados acumulan metales preciosos para blindarse de la volatilidad fiduciaria. Argentina no puede darse el lujo de mantener miles de millones de dólares fuera del sistema, cuando dispone de una herramienta que le permitiría…",
+   "image": "https://www.infobae.com/resizer/v2/B6NNHD5TFJCIXN65GJRL22NFQM.png?auth=06442970941030b3bf3f8b508a89ea23fbd550a5e611ea6667b4baeb4b5e4e8c&smart=true&width=1920&height=1076",
+   "date": "2026-12-08T05:49:41+00:00"
   },
   {
    "source": "infobae",
-   "title": "Resultados ONPE EN VIVO: conteo de votos de las Elecciones Regionales 2026, segunda vuelta",
-   "link": "https://www.infobae.com/peru/2026/12/06/resultados-onpe-en-vivo-conteo-de-votos-de-la-segunda-vuelta-regional-2026-y-los-nuevos-presidentes-regionales/",
-   "summary": "Sigue aquí los resultados oficiales de la segunda vuelta regional 2026 en las 15 regiones del Perú, que la ONPE comenzó a difundir desde las 5 p. m. del domingo, tras el cierre de los locales de votación",
-   "image": "https://www.infobae.com/resizer/v2/WM6TT5CPZNDW5OJ7HDWM7IAZTA.png?auth=93696550a53e82f291084822a55820b9a5014fccad671d89a702b4d4985e11eb&smart=true&width=2752&height=1536",
-   "date": "2026-12-08T03:56:57+00:00"
+   "title": "El cardiólogo que juega waterpolo a los 74 años y estudia filosofía: su mirada sobre vivir bien sin caer en la trampa del mercado de la longevidad",
+   "link": "https://www.infobae.com/generacion-silver/2026/12/08/el-cardiologo-que-juega-waterpolo-a-los-74-anos-y-estudia-filosofia-su-mirada-sobre-vivir-bien-sin-caer-en-la-trampa-del-mercado-de-la-longevidad/",
+   "summary": "Carlos Vozzi combina la cardiología intervencionista con una maestría en filosofía y el deporte competitivo. Su visión sobre el cuidado en la vejez desafía las promesas más seductoras de la industria del envejecimiento",
+   "image": "https://www.infobae.com/resizer/v2/OY6FXVQUZRHVHO7UU6NYEITCHM.jpg?auth=8289fb2a7c7a427ecd2cecf5af2502829c47666cc89c3d7b26189368835c5091&smart=true&width=1920&height=1080",
+   "date": "2026-12-08T05:47:48+00:00"
   },
   {
    "source": "infobae",
-   "title": "Juez rechaza la libertad de exfiscal anticorrupción detenido hace más de 1,000 días en Guatemala",
-   "link": "https://www.infobae.com/guatemala/2026/12/08/juez-rechaza-la-libertad-de-exfiscal-anticorrupcion-detenido-hace-mas-de-1000-dias-en-guatemala/",
-   "summary": "El juez Víctor Cruz desestimó el pedido de la defensa dentro del Caso Zolic, uno de los tres procesos que enfrenta Stuardo Campo desde su detención en 2023 en Guatemala",
-   "image": "https://www.infobae.com/resizer/v2/KHU5LN3B3NBKRMR46AETXM362E.jpg?auth=29145eb320125696cc0c31d824cc19149f32376874b001ad231a500d9625a4eb&smart=true&width=1920&height=1281",
-   "date": "2026-12-08T03:54:08+00:00"
+   "title": "“No lloren por ningún hombre”: Evelyn Von Brocke recordó su divorcio de Fabián Doman y reveló cómo volvió a empezar",
+   "link": "https://www.infobae.com/reportajes/2026/12/08/no-lloren-por-ningun-hombre-evelyn-von-brocke-recordo-su-divorcio-de-fabian-doman-y-revelo-como-volvio-a-empezar/",
+   "summary": "En Desencritpados, la periodista habló de la exposición pública que atravesó tras el quiebre de su matrimonio, el impacto que tuvo en su familia y las claves que encontró para reconstruirse, apostar por el amor adulto y priorizar su independencia",
+   "image": "https://www.infobae.com/resizer/v2/X3HMAJJEPFB37D6XOZJRTJQH6M.png?auth=9da8f05b0135a4273d643fcc3ee1864093d75ad49de38b5ff23cecbd7346b68e&smart=true&width=1920&height=1080",
+   "date": "2026-12-08T05:47:20+00:00"
   },
   {
    "source": "infobae",
-   "title": "Un cartón de huevos y 106 denuncias, la trama detrás de la nueva captura de una delegada del tribunal electoral de Guatemala",
-   "link": "https://www.infobae.com/guatemala/2026/12/08/un-carton-de-huevos-y-106-denuncias-la-trama-detras-de-la-nueva-captura-de-una-delegada-del-tribunal-electoral-de-guatemala/",
-   "summary": "La Fiscalía atribuye a Gladys C. abuso de autoridad y falsedad ideológica, tras las quejas de habitantes de Mataquescuintla que reportaron traslados de domicilio sin haberlos solicitado ante la autoridad comicial",
-   "image": "https://www.infobae.com/resizer/v2/MSKXPAH47JDWTDQHYFPTYDS5CM.png?auth=a41f5429cd4256bac6a5ec1b42cdf30ae4e79d06257551227bfdf35387cd6575&smart=true&width=1320&height=835",
-   "date": "2026-12-08T03:52:58+00:00"
+   "title": "Las 9 competencias que disputará Boca Juniors el año que viene",
+   "link": "https://www.infobae.com/deportes/2026/12/08/las-9-competencias-que-disputara-boca-juniors-el-ano-que-viene/",
+   "summary": "Por la cantidad de títulos que reparte la AFA y las puertas que abrió el Xeneize por su rendimiento, el 2027 será muy movido",
+   "image": "https://www.infobae.com/resizer/v2/R2HJYCNF6VFZ3LJJBTJLETKVAA.JPG?auth=f8115333832456d470e44a8172cf93c6fa013d460d37fb0e40990e3e35a53cb9&smart=true&width=4266&height=2400",
+   "date": "2026-12-08T05:46:59+00:00"
   },
   {
    "source": "infobae",
-   "title": "Sorteo Chontico Noche hoy, lunes 7 de diciembre de 2026: verifica aquí el resultado ganador",
-   "link": "https://www.infobae.com/colombia/2026/12/08/resultado-chontico-noche-numeros-ganadores-del-ultimo-sorteo-hoy-lunes-7-de-diciembre-de-2026/",
-   "summary": "Esta lotería es atractiva para sus participantes debido a la gran variedad de premios que dependen de los números acertados y la modalidad del juego",
-   "image": "https://www.infobae.com/resizer/v2/ZX242GHWEFFA7IW6MPUCMPP3DM.png?auth=53cde53adb46eadcf6a1209ab9dd1550c38e859d9dccef2ecd4ece7e242e418a&smart=true&width=1920&height=1080",
-   "date": "2026-12-08T03:52:03+00:00"
+   "title": "Criticó ferozmente a Messi por el Mundial que ganó con Argentina y ahora serán compañeros de equipo en la despedida de Tevez",
+   "link": "https://www.infobae.com/deportes/2026/12/08/critico-ferozmente-a-messi-por-el-mundial-que-gano-con-argentina-y-ahora-seran-companeros-de-equipo-en-la-despedida-de-tevez/",
+   "summary": "Había despotricado contra el astro rosarino por lo hecho con la Albiceleste en Qatar 2022, pero el destino los juntará en la Bombonera para el homenaje del Apache",
+   "image": "https://www.infobae.com/resizer/v2/MH6YLPXWZFFYVNAX2Q3TOUPQWQ.png?auth=f4b4c3fedb3a44a127027ed35b88546c5682b83d908a7fdc9846e53e50a033cb&smart=true&width=1920&height=1080",
+   "date": "2026-12-08T05:46:40+00:00"
   }
  ]
 }
