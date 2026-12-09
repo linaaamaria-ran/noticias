@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:44:20.282382+00:00",
+ "generated_at": "2026-12-09T09:52:17.150718+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "Tras conocerse el dato de inflación de noviembre, piden “responsabilidad y rigor técnico en la concertación del salario mínimo”",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/tras-conocerse-el-dato-de-inflacion-de-noviembre-piden-responsabilidad-y-rigor-tecnico-en-la-concertacion-del-salario-minimo/202643/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ACEDS46CO5A7LALWCFTJVIBWAI.jpg?auth=c980e40fef16ef2b89c97fa42e7401a2f097deb9b4d7957c71cc72bdec740776&smart=true&width=1600&height=1210",
+   "date": "2026-12-09T09:39:43+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Este 9 de diciembre arranca la discusión sobre el salario mínimo: así están las cuentas entre los sectores y el cronograma pactado",
+   "link": "https://www.semana.com/politica/articulo/este-9-de-diciembre-arranca-la-discusion-sobre-el-salario-minimo-asi-estan-las-cuentas-entre-los-sectores-y-el-cronograma-pactado/202645/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/LX3K6PBQRVF47OZWKASAXTSX7E.jpg?auth=eda97b715d060cdf0d34954aeab84e0c49421ad0d9697851334b4614de713d44&smart=true&width=1280&height=720",
+   "date": "2026-12-09T09:34:45+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Tabla de posiciones del grupo B: primer finalista se definió dramáticamente en Liga BetPlay 2026-II",
    "link": "https://www.semana.com/deportes/articulo/tabla-de-posiciones-del-grupo-b-en-vivo-millonarios-america-y-bucaramanga-definen-primer-finalista/202618/",
    "summary": "",
@@ -129,20 +145,12 @@
    "date": "2026-12-09T02:45:26+00:00"
   },
   {
-   "source": "semana",
-   "title": "Comité de la Regla Fiscal advierte que el ajuste aprobado en la Ley de Rescate es insuficiente para sostener las finanzas públicas",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/comite-de-la-regla-fiscal-advierte-que-el-ajuste-aprobado-en-la-ley-de-rescate-es-insuficiente-para-sostener-las-finanzas-publicas/202641/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5QPO5BUQ35GD3EA75LM3ITF7IA.jpg?auth=8d07f74366082c3659f235dc0379b13459f28060be10100efa5e2aa46d633aab&smart=true&width=1280&height=720",
-   "date": "2026-12-09T02:38:41+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Resultados de El Sinuano Día y Noche hoy, martes festivo 8 de diciembre: números ganadores del sorteo",
-   "link": "https://www.semana.com/loterias/articulo/resultados-de-el-sinuano-dia-y-noche-hoy-martes-festivo-8-de-diciembre-numeros-ganadores-del-sorteo/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5UY5EUDLYBFLJIVKCHJFKRY7JI.png?auth=4ad8467f61b393ec5b2d4528be76c0f2cc21f73bb2d8498df918c043e639a92d&smart=true&width=3264&height=1832",
-   "date": "2026-12-09T02:20:41+00:00"
+   "source": "eltiempo",
+   "title": "Ataque con drones y explosivos contra tropas del Ejército en Pelaya, Cesar, dejó cuatro soldados heridos; senadora alertó por 22 detonaciones",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-y-explosivos-contra-tropas-del-ejercito-en-pelaya-cesar-dejo-cuatro-soldados-heridos-senadora-alerto-por-22-detonaciones-3607973",
+   "summary": "Los uniformados adelantaban operaciones en zona rural del municipio cuando fueron atacados.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/06/30/6a4428fe10bc1.jpeg",
+   "date": "2026-12-09T08:33:58+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-09T01:01:39+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Video | La captura de película de dos sospechosos del asesinato de un comerciante de 54 años en Itagüí: fueron interceptados en una calle de Medellín",
-   "link": "https://www.eltiempo.com/colombia/medellin/video-la-captura-de-pelicula-de-dos-sospechosos-del-asesinato-de-un-comerciante-de-54-anos-en-itaguei-fueron-interceptados-en-una-calle-de-medellin-3607917",
-   "summary": "Tras el seguimiento de cámaras de seguridad, varios policías en motocicleta rodearon la camioneta en la que huían los presuntos responsables.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18821adaf34.r_d.254-239-2.jpeg",
-   "date": "2026-12-08T23:30:31+00:00"
+   "source": "infobae",
+   "title": "Resultados Kábala del martes 8 de diciembre: Revisa los números ganadores y el nuevo pozo",
+   "link": "https://www.infobae.com/peru/2026/12/09/kabala-del-martes-8-de-diciembre-ganadores-del-ultimo-sorteo/",
+   "summary": "La suerte pasó de largo en el último sorteo de La Tinka S.A. Conoce las combinaciones premiadas de la noche y el millonario monto que estará en disputa el 10 de diciembre.",
+   "image": "https://www.infobae.com/resizer/v2/TNHP6JISARDQXOYV27LRCHPCRQ.jpg?auth=0181e5c09ef5b60030d9c27771e2fe020ce9e8c5bae2ad5e0d9b411609b81b4d&smart=true&width=1419&height=766",
+   "date": "2026-12-09T09:49:25+00:00"
   },
   {
    "source": "infobae",
    "title": "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central: que cambiará en las reservas y el financiamiento",
    "link": "https://www.infobae.com/economia/2026/12/09/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central-que-cambiara-en-las-reservas-y-el-financiamiento/",
    "summary": "Tras su aprobación en el Congreso, la Ley N° 27.833 fortalecerá las restricciones sobre el sector público e incorporará exigencias contables y auditorías externas. Además, modificará las reglas para designar o remover a las autoridades",
-   "image": "https://www.infobae.com/resizer/v2/6CQOTWNPSZABVKFTEY4ZHMASQU.jpeg?auth=9e6fbf1f5ba8cd244f1b205c83785fd96065417a79b705e5bb77683a729286be&smart=true&width=1280&height=854",
-   "date": "2026-12-09T07:40:18+00:00"
+   "image": "https://www.infobae.com/resizer/v2/Q2IIOVJHPJDBTH4HMNEISHEIBY?auth=78a6477a29d68404d2c4664e84ec630dbc259d1831a5e9b1029f043dbcd41d60&smart=true&width=640&height=360",
+   "date": "2026-12-09T09:49:19+00:00"
   },
   {
    "source": "infobae",
-   "title": "Arabia Saudita confirmó daños en el rascacielos Kingdom Centre tras un ataque de los hutíes con misiles balísticos: al menos 13 heridos",
-   "link": "https://www.infobae.com/america/mundo/2026/12/09/arabia-saudita-confirmo-danos-en-el-rascacielos-kingdom-centre-tras-un-ataque-de-los-huties-con-misiles-balisticos/",
-   "summary": "Los insurgentes habían exigido la evacuación inmediata del emblemático edificio de 302 metros y pidieron a quienes viven o trabajan en sus inmediaciones que se alejaran por seguridad",
-   "image": "https://www.infobae.com/resizer/v2/XFLZYY35EZCRFLKBOCKGNCMHIQ.png?auth=a4bcb19db01ba9970bfa21f20e1fb518b3ff502bed002db76f059ce2df24505c&smart=true&width=956&height=580",
-   "date": "2026-12-09T07:33:00+00:00"
+   "title": "Salen a la venta las entradas para la final del Torneo Clausura entre River Plate y Rosario Central: cómo comprarlas y cuánto cuestan",
+   "link": "https://www.infobae.com/deportes/2026/12/09/salen-a-la-venta-las-entradas-para-la-final-del-torneo-clausura-entre-river-plate-y-rosario-central-como-comprarles-y-cuanto-salen/",
+   "summary": "El Millonario y el Canalla se medirán por el título este sábado en el Estadio Único Diego Maradona desde las 19",
+   "image": "https://www.infobae.com/resizer/v2/2E3N52HGPNAKROYFSDNNK4OG6Q.JPG?auth=b0b8d36d55ff1d9f3b088d8d52f336abc8f6715ed640c29b34dd19f05dacf97b&smart=true&width=4154&height=2337",
+   "date": "2026-12-09T09:49:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Chispazo hoy 8 de diciembre: todos los resultados ganadores del último sorteo de la Lotería Nacional",
-   "link": "https://www.infobae.com/mexico/2026/12/09/chispazo-hoy-8-de-diciembre-todos-los-resultados-ganadores-del-ultimo-sorteo-de-la-loteria-nacional/",
-   "summary": "Ya sea en la modalidad clásica o de las tres, consulta las cifras obtenidas este día y descubre si la suerte estuvo de tu lado",
-   "image": "https://www.infobae.com/resizer/v2/3KXQY5IA3BAAVP5W6DKVTWVE64.jpg?auth=d436a26edb668e24e69ba19f853667c77e5e754ca82fe2e4f3b1cccb23630112&smart=true&width=1920&height=1080",
-   "date": "2026-12-09T07:31:22+00:00"
+   "title": "Qué revelan los posts de Facebook de Michelle Núñez Ponce de los días que investiga la FGJEM",
+   "link": "https://www.infobae.com/mexico/2026/12/09/que-revelan-los-posts-de-facebook-de-michelle-nunez-ponce-de-los-dias-que-investiga-la-fgjem/",
+   "summary": "Las redes sociales de la alcaldesa documentan las fechas en las que un comerciante asegura haber sido extorsionado",
+   "image": "https://www.infobae.com/resizer/v2/QSOPSQERMBGOFC3IP26ZI2YE7Q.jpg?auth=b29c7317480781aee6054ff6f474e9bef6af9dc5189b034471e0c3f39cb748ec&smart=true&width=1920&height=1080",
+   "date": "2026-12-09T09:48:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "El atlas del abandono escolar: 64 entidades y 127 programas para combatirlo en toda España",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/09/el-atlas-del-abandono-escolar-64-entidades-y-127-programas-para-combatirlo-en-toda-espana/",
+   "title": "La Guardia Civil refuerza su Servicio Marítimo en Ceuta con una nueva patrullera",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/09/la-guardia-civil-refuerza-su-servicio-maritimo-en-ceuta-con-una-nueva-patrullera/",
    "summary": "",
    "image": null,
-   "date": "2026-12-09T07:31:16+00:00"
+   "date": "2026-12-09T09:46:32+00:00"
   },
   {
    "source": "infobae",
-   "title": "Condenado a 17 años de prisión un líder opositor azerí acusado de planear un golpe de Estado",
-   "link": "https://www.infobae.com/america/agencias/2026/12/09/condenado-a-17-anos-de-prision-un-lider-opositor-azeri-acusado-de-planear-un-golpe-de-estado/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/4C6X3UEJWZFRLNXOF4M7OASO4U.jpg?auth=41a8bdd15147cf3b7452d5790d83b82bc58f5dbea9ec1272f793d02ff92f5978&smart=true&width=1920&height=1280",
-   "date": "2026-12-09T07:31:00+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Los Mossos activan una operación para detener a los autores de un secuestro en la AP-7",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/09/los-mossos-activan-una-operacion-para-detener-a-los-autores-de-un-secuestro-en-la-ap-7/",
+   "title": "Iustitia Europa pide que se confirmen las penas impuestas en la causa a David Sánchez",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/09/iustitia-europa-pide-que-se-confirmen-las-penas-impuestas-en-la-causa-a-david-sanchez/",
    "summary": "",
    "image": null,
-   "date": "2026-12-09T07:30:59+00:00"
+   "date": "2026-12-09T09:46:16+00:00"
   },
   {
    "source": "infobae",
-   "title": "La Fed celebra este miércoles su última reunión del año, en la que se espera una subida de tipos de 25 puntos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/09/la-fed-celebra-este-miercoles-su-ultima-reunion-del-ano-en-la-que-se-espera-una-subida-de-tipos-de-25-puntos/",
+   "title": "Google lanza Nano Banana 3, su nuevo modelo con edición precisa de objetos, por capas y creación de fondos transparentes",
+   "link": "https://www.infobae.com/america/agencias/2026/12/09/google-lanza-nano-banana-3-su-nuevo-modelo-con-edicion-precisa-de-objetos-por-capas-y-creacion-de-fondos-transparentes/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/QIMPLS62UVAKNMGSNQ2CBOEP6I.jpg?auth=c7c7f1321b796eb91037ace33891fb81c6feb6a1e99c9f289df96c3c7b11dc52&smart=true&width=1920&height=1398",
-   "date": "2026-12-09T07:30:41+00:00"
+   "image": "https://www.infobae.com/resizer/v2/SH3OSVZ52FDNBKDOWNZFLMQSGE.jpg?auth=d84851728246e5fed1aa25f83a5e9b51358b3fd9e1e398043879c856148236e8&smart=true&width=1272&height=725",
+   "date": "2026-12-09T09:46:07+00:00"
   },
   {
    "source": "infobae",
-   "title": "Al menos 13 heridos en Riad en un ataque hutí contra uno de sus rascacielos más icónicos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/09/al-menos-13-heridos-en-riad-en-un-ataque-huti-contra-uno-de-sus-rascacielos-mas-iconicos/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-09T07:30:41+00:00"
+   "title": "Estos son los ganadores del Sorteo 1 de Super Once",
+   "link": "https://www.infobae.com/espana/2026/12/09/estos-son-los-ganadores-del-sorteo-1-de-super-once/",
+   "summary": "Aqui los resultados del sorteo dados a conocer por Juegos Once; descubra si ha sido uno de los ganadores",
+   "image": "https://www.infobae.com/resizer/v2/PCDXDXWPZJB6LIOCSUNLBJDF34.jpg?auth=b6d7597b0a20e3e1190f0aecdc169a58914bf651fed56619049789ca0c36a79f&smart=true&width=1920&height=1080",
+   "date": "2026-12-09T09:46:03+00:00"
   }
  ]
 }
