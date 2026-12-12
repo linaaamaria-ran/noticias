@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:21:24.115936+00:00",
+ "generated_at": "2026-12-12T11:00:43.099887+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,6 +146,14 @@
   },
   {
    "source": "eltiempo",
+   "title": "Gobernador del Caquetá ofrece hasta $280 millones en recompensas por responsables del ataque con motobomba que dejó 30 heridos en El Paujil",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-del-caqueta-ofrece-hasta-280-millones-en-recompensas-por-responsables-del-ataque-con-motobomba-que-dejo-30-heridos-en-el-paujil-3608868",
+   "summary": "Luis Francisco Ruiz pidió colaboración comunitaria para identificar a atacantes, anunció censo de damnificados y ayudas urgentes a comerciantes.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c29487bb1a.r_d.449-799-0.jpeg",
+   "date": "2026-12-12T09:40:00+00:00"
+  },
+  {
+   "source": "eltiempo",
    "title": "Presidente De La Espriella rechazó ataque que dejó sin vida a un policía en Los Patios, Norte de Santander: anunció ofensiva contra los responsables",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/presidente-de-la-espriella-rechazo-ataque-que-dejo-sin-vida-a-un-policia-en-los-patios-norte-de-santander-anuncio-ofensiva-contra-los-responsables-3608866",
    "summary": "El mandatario expresó condolencias por el subintendente Bryan Smith Dorado, asesinado cuando tanqueaba. Otros dos uniformados resultaron lesionados.",
@@ -201,76 +209,68 @@
    "date": "2026-12-12T00:58:32+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Así vive Pasto tras el ataque con dron que causó la muerte de un padre y su hija: las calles se mantienen militarizadas en la capital de Nariño",
-   "link": "https://www.eltiempo.com/colombia/cali/asi-vive-pasto-tras-el-ataque-con-dron-que-causo-la-muerte-de-un-padre-y-su-hija-las-calles-se-mantienen-militarizadas-en-la-capital-de-narino-3608817",
-   "summary": "Con patrullajes permanentes del Ejército en las vías, la capital de la región sigue consternada por la muerte de Hugo Riascos y su hija Miryam.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/11/6b1c8304d195f.jpeg",
-   "date": "2026-12-11T23:40:11+00:00"
+   "source": "infobae",
+   "title": "Explosión en un complejo industrial en Serbia EN VIVO | Las autoridades confirmaron más de 700 heridos y “varios muertos”",
+   "link": "https://www.infobae.com/america/mundo/2026/12/12/en-vivo-explosiones-en-serbia/",
+   "summary": "“Puedo confirmar que hay víctimas mortales”, declaró Luka Causic, jefe de los servicios nacionales de emergencia. “Un miembro del cuerpo de bomberos falleció como un héroe”, detalló en medio de la incertidumbre sobre las consecuencias del trágico episodio",
+   "image": "https://www.infobae.com/resizer/v2/YCHZIXS5TNCMPI7YRHDIHWXC3M.JPG?auth=58f6264f162f4d99fecdb442b3050156b8baa33216372f9f32aa0cccffca6253&smart=true&width=5000&height=3333",
+   "date": "2026-12-12T10:53:31+00:00"
   },
   {
    "source": "infobae",
-   "title": "Última hora del regreso de Carles Puigdemont a España, en directo: el avión aterriza en el Aeropuerto de Barcelona-El Prat",
+   "title": "Exalcalde de Zumpango, Miguel Ángel Gamboa niega estar prófugo y asegura que enfrentará cualquier acusación",
+   "link": "https://www.infobae.com/mexico/2026/12/12/exalcalde-de-zumpango-miguel-angel-gamboa-niega-estar-profugo-y-asegura-que-enfrentara-cualquier-acusacion/",
+   "summary": "El exalcalde advirtió que no permitirá que lo conviertan en un chivo expiatorio",
+   "image": "https://www.infobae.com/resizer/v2/2B5UQKROZBGS7CLMR5I6F3I2ZM.jpg?auth=80ef6abb43b1908edd28cab1e19398026c8325c40406cc50e992dad170508953&smart=true&width=2037&height=1339",
+   "date": "2026-12-12T10:53:10+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Así vive Miguel Bernardeau a los 30 años: de su exclusivo piso de diseño en Madrid a su casa familiar de 1,2 millones de euros en Ibiza",
+   "link": "https://www.infobae.com/espana/2026/12/12/asi-vive-miguel-bernardeau-a-los-30-anos-de-su-exclusivo-piso-de-diseno-en-madrid-a-su-casa-familiar-de-12-millones-de-euros-en-ibiza/",
+   "summary": "El actor de ‘La bola negra’ celebra su cumpleaños con un sólido patrimonio en el mejor momento de su carrera",
+   "image": "https://www.infobae.com/resizer/v2/IHM3DGRHY5HM3HARARMNJRJOEE.JPG?auth=3b4fdcbd34d003afdbfd4c69c77e0b5ed219e83cf5114e53bfdbc8e04be688fa&smart=true&width=5000&height=2813",
+   "date": "2026-12-12T10:51:08+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El Congreso recibe 4.740 visitantes en el primer día de sus Jornadas de Puertas Abiertas",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/12/el-congreso-recibe-4740-visitantes-en-el-primer-dia-de-sus-jornadas-de-puertas-abiertas/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-12T10:47:12+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Prisión sin fianza para 6 detenidos por el secuestro de un hombre en la AP-7 en Barcelona",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/12/prision-sin-fianza-para-6-detenidos-por-el-secuestro-de-un-hombre-en-la-ap-7-en-barcelona/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-12T10:46:56+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Última hora del regreso de Carles Puigdemont, en directo: el avión aterriza en Barcelona mientras el líder de Junts comenta que “el retorno es una victoria”",
    "link": "https://www.infobae.com/espana/2026/12/12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-en-directo-su-vuelo-va-ya-camino-de-barcelona/",
    "summary": "El expresidente catalán vuelve después de que el Tribunal Supremo aplicara la Ley de Amnistía. “Gracias por llevarme a casa”, ha dicho en un video",
-   "image": "https://www.infobae.com/resizer/v2/RFB3MGBRZZA4PHQ5QHX3PP5OZA.jpg?auth=3e3f675dc1b9ccc28eebc417cc644f77ab6702370cbd5fcec4c06b725571af4a&smart=true&width=1290&height=702",
-   "date": "2026-12-12T09:11:54+00:00"
+   "image": "https://www.infobae.com/resizer/v2/A7M3J2C2OBGD7PVDEETM2DUTBA.JPG?auth=4fd5b7f53037e7d9a45bf731a0664cc71387c5f13368399141a0a3c3d8e5f7ff&smart=true&width=4272&height=2849",
+   "date": "2026-12-12T10:46:51+00:00"
   },
   {
    "source": "infobae",
-   "title": "Las rapadas del franquismo, una forma de represión sin apenas rastro en los archivos",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/12/las-rapadas-del-franquismo-una-forma-de-represion-sin-apenas-rastro-en-los-archivos/",
+   "title": "Valido (CC-1ºCAN) dice que \"lo importante\" no es tener ministro canario sino necesitar \"los votos de los nacionalistas\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/12/valido-cc-1can-dice-que-lo-importante-no-es-tener-ministro-canario-sino-necesitar-los-votos-de-los-nacionalistas/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/XRIEM35DWVCHHOMLTOI5ISWHWY.jpg?auth=69aa2624f722b9895c1ff98380ba8c44c343ac1ef4e428808e32324af02313af&smart=true&width=1600&height=1065",
+   "date": "2026-12-12T10:46:41+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El académico de la RAE Álex Grijlemo cree que las redes no representan al lenguaje",
+   "link": "https://www.infobae.com/america/agencias/2026/12/12/el-academico-de-la-rae-alex-grijlemo-cree-que-las-redes-no-representan-al-lenguaje/",
    "summary": "",
    "image": null,
-   "date": "2026-12-12T09:01:34+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Varios estados de la India activan alertas preventivas ante el brote del virus Nipah",
-   "link": "https://www.infobae.com/america/agencias/2026/12/12/varios-estados-de-la-india-activan-alertas-preventivas-ante-el-brote-del-virus-nipah/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-12T09:01:16+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Medio siglo del referéndum de la Reforma Política: un \"abrumador\" 'sí' para \"salir en paz\" de la dictadura",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/12/medio-siglo-del-referendum-de-la-reforma-politica-un-abrumador-si-para-salir-en-paz-de-la-dictadura/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/SOQBNTWVJBH5TDQ4TNZJEEASPE.jpg?auth=f612b31f13e6a1fd5a5a78c79a78d56304c3af4cf99abb89385ee13218ddc641&smart=true&width=961&height=649",
-   "date": "2026-12-12T09:01:02+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "China detiene a 26 personas por vender sustancias químicas como precursores para fentanilo",
-   "link": "https://www.infobae.com/america/agencias/2026/12/12/china-detiene-a-26-personas-por-vender-sustancias-quimicas-como-precursores-para-fentanilo/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-12T09:00:59+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Al menos tres muertos y 18 heridos en un ataque aéreo ucraniano sobre la región rusa de Bélgorod",
-   "link": "https://www.infobae.com/america/agencias/2026/12/12/al-menos-tres-muertos-y-18-heridos-en-un-ataque-aereo-ucraniano-sobre-la-region-rusa-de-belgorod/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/V6HW5VSK3BGZLL5VNSSHHEI3YY.jpg?auth=b0a92a623617ec27b1830e72d7d70bdd96269131d0632e8538719188a65ead77&smart=true&width=1920&height=1280",
-   "date": "2026-12-12T09:00:43+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Gayo: \"Cuenca es un equipo muy duro, muy sólido en defensa\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/12/gayo-cuenca-es-un-equipo-muy-duro-muy-solido-en-defensa/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-12T09:00:42+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "La deuda por habitante se multiplica por cuatro en 20 años hasta 34.567 euros, según Instituto Juan de Mariana",
-   "link": "https://www.infobae.com/america/agencias/2026/12/12/la-deuda-por-habitante-se-multiplica-por-cuatro-en-20-anos-hasta-34567-euros-segun-instituto-juan-de-mariana/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/767NQZWWRBAWTGZBRH22NJHNZE.jpg?auth=e9ec5f97a614be4ca6f5385668787c16dcc4f88f818fe90ccaaa69c0da88cb0f&smart=true&width=1920&height=1315",
-   "date": "2026-12-12T09:00:26+00:00"
+   "date": "2026-12-12T10:46:38+00:00"
   }
  ]
 }
