@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:58:33.715505+00:00",
+ "generated_at": "2026-12-13T09:48:34.876668+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,6 +146,22 @@
   },
   {
    "source": "eltiempo",
+   "title": "Alcaldía de Ipiales, Nariño, ofrece $10 millones de recompensa por responsables de atentado contra CAI del barrio Centenario",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/alcaldia-de-ipiales-narino-ofrece-10-millones-de-recompensa-por-responsables-de-atentado-contra-cai-del-barrio-centenario-3609001",
+   "summary": "El alcalde Amílcar Pantoja confirmó que seis personas resultaron afectadas por la explosión.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/13/6b1e5d65a1529.jpeg",
+   "date": "2026-12-13T09:04:11+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Reportan ataques simultáneos contra dos instalaciones militares en el sur de Bolívar: se escucharon detonaciones y disparos",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-ataques-simultaneos-contra-dos-instalaciones-militares-en-el-sur-de-bolivar-se-escucharon-detonaciones-y-disparos-3609000",
+   "summary": "Los hechos se habrían registrado en la base militar de San Lucas, en zona rural de Montecristo, y en el batallón principal de Santa Rosa del Sur.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/13/6b1e53dac22ed.jpeg",
+   "date": "2026-12-13T08:29:42+00:00"
+  },
+  {
+   "source": "eltiempo",
    "title": "Defensoría del Pueblo suspende labores humanitarias en el Catatumbo por hechos que comprometen la seguridad de sus equipos en Norte de Santander",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/defensoria-del-pueblo-suspende-labores-humanitarias-en-el-catatumbo-por-hechos-que-comprometen-la-seguridad-de-sus-equipos-en-norte-de-santander-3608999",
    "summary": "La atención continuará únicamente desde las sedes de Ocaña y Cúcuta.",
@@ -186,14 +202,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "Emergencia marítima en Buenaventura: violento choque entre dos embarcaciones deja 16 heridos",
-   "link": "https://www.eltiempo.com/colombia/cali/emergencia-maritima-en-buenaventura-violento-choque-entre-dos-embarcaciones-deja-16-heridos-3608951",
-   "summary": "Las autoridades señalaron que el incidente se produjo por fallas en las maniobras de ambas naves.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/12/6b1dd39ead65c.jpeg",
-   "date": "2026-12-13T00:26:59+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Qué hacer si va a retirar la prima en Barranquilla y a qué líneas llamar; la Policía y el Ejército refuerzan la seguridad en plena temporada navideña",
    "link": "https://www.eltiempo.com/colombia/barranquilla/que-hacer-si-va-a-retirar-la-prima-en-barranquilla-y-a-que-lineas-llamar-la-policia-y-el-ejercito-refuerzan-la-seguridad-en-plena-temporada-navidena-3608952",
    "summary": "La Policía ofrece acompañamiento gratuito a quienes retiran la prima y pide a la gente no hacer disparos al aire en fiestas.",
@@ -201,76 +209,68 @@
    "date": "2026-12-13T00:14:16+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Video | Grave accidente de tránsito en Bucaramanga: carro se estrelló contra un taxi y varios puestos de flores frente al cementerio Las Colinas",
-   "link": "https://www.eltiempo.com/colombia/santander/video-grave-accidente-de-transito-en-bucaramanga-carro-se-estrello-contra-un-taxi-y-varios-puestos-de-flores-frente-al-cementerio-las-colinas-3608944",
-   "summary": "Testigos señalaron que el carro habría presentado una falla en los frenos. El accidente dejó al menos tres personas lesionadas.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc44561cb7.r_d.227-157-0.png",
-   "date": "2026-12-12T23:33:44+00:00"
-  },
-  {
    "source": "infobae",
-   "title": "La ultraderecha alemana llega al poder por primera vez desde el nazismo: las claves que explican el voto de un estado que fue rico y que acabó siendo una región paria",
-   "link": "https://www.infobae.com/espana/2026/12/08/la-ultraderecha-alemana-llega-al-poder-por-primera-vez-desde-el-nazismo-las-claves-que-explican-el-voto-de-un-estado-que-fue-rico-y-que-acabo-siendo-una-region-paria/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/S5RTDBBOJRC6LMG6FZJIQKQYHE.JPG?auth=2d9ad0fd68388524db7bb8276fd0592c6b0dde2af58c1749ef79a077981b9254&smart=true&width=6000&height=4000",
-   "date": "2026-12-13T07:53:45+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Nogueras, el bonito pueblo de Aragón con un trazado medieval que es perfecto para los amantes de la naturaleza",
-   "link": "https://www.infobae.com/espana/viajes/2025/01/23/nogueras-el-bonito-pueblo-de-aragon-con-un-trazado-medieval-que-es-perfecto-para-los-amantes-de-la-naturaleza/",
-   "summary": "Su patrimonio cultural y su tranquilidad lo convierten en el destino ideal para los amantes del turismo rural",
-   "image": "https://www.infobae.com/resizer/v2/SNHE56KHCBGNNK6LWML4C5OHWE.jpeg?auth=acc318e597414596b12bede65f0507910196a5aa75cb73794ef016c249dff831&smart=true&width=800&height=450",
-   "date": "2026-12-13T07:52:42+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Incendio deja en cenizas áreas de zona exclusiva de hoteles en Tulum",
-   "link": "https://www.infobae.com/mexico/2026/12/13/incendio-deja-en-cenizas-areas-de-zona-exclusiva-de-hoteles-en-tulum/",
-   "summary": "Reportes preliminares señalan que Papaya Playa Project registra afectaciones por el fuego",
-   "image": "https://www.infobae.com/resizer/v2/FDUBYUYZ7RAD3IQGRSD4CWCHY4.jpg?auth=afdc069020dca67406f4029db68828c0a6d833c5bef13dd790644eab5ea98fd2&smart=true&width=1920&height=1080",
-   "date": "2026-12-13T07:44:06+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Cerraron el Paso Cristo Redentor y Pehuenche por las nevadas: cuándo podría habilitarse el tránsito",
-   "link": "https://www.infobae.com/sociedad/2026/12/13/cerraron-el-paso-cristo-redentor-y-pehuenche-por-las-nevadas-cuando-podria-habilitarse-el-transito/",
-   "summary": "Las autoridades interrumpieron la circulación hacia Chile en ambos complejos fronterizos de Mendoza. El túnel internacional podría reabrir este domingo si mejoran las condiciones climáticas",
-   "image": "https://www.infobae.com/resizer/v2/JMUNAQ5ARNCZXKXN47GJSOYOP4.jpg?auth=668bf498e974dc8d906851b20651876324f76ac77fa317144fe26a4d9b74b2f6&smart=true&width=1000&height=667",
-   "date": "2026-12-13T07:41:29+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Qué quedaría en el aire sin la actual ley de memoria: de Cuelgamuros a la Fundación Franco",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/13/que-quedaria-en-el-aire-sin-la-actual-ley-de-memoria-de-cuelgamuros-a-la-fundacion-franco/",
+   "title": "Esteban cree que los resultados del PNV en mayo \"van a ser buenos\" y no habla de dimisión",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/13/esteban-cree-que-los-resultados-del-pnv-en-mayo-van-a-ser-buenos-y-no-habla-de-dimision/",
    "summary": "",
    "image": null,
-   "date": "2026-12-13T07:30:44+00:00"
+   "date": "2026-12-13T09:47:19+00:00"
   },
   {
    "source": "infobae",
-   "title": "La credencial para votar el 29N no llegó a tiempo en consulados de China, Europa y América",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/13/la-credencial-para-votar-el-29n-no-llego-a-tiempo-en-consulados-de-china-europa-y-america/",
+   "title": "Muere una persona atrapada en su vehículo incendiado tras colisionar con otro en Toledo",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/13/muere-una-persona-atrapada-en-su-vehiculo-incendiado-tras-colisionar-con-otro-en-toledo/",
    "summary": "",
    "image": null,
-   "date": "2026-12-13T07:30:26+00:00"
+   "date": "2026-12-13T09:47:02+00:00"
   },
   {
    "source": "infobae",
-   "title": "Rusia responde a una economía en declive con una mayor represión",
-   "link": "https://www.infobae.com/economist/2026/12/13/rusia-responde-a-una-economia-en-declive-con-una-mayor-represion/",
-   "summary": "Mantener la maquinaria de guerra está perjudicando a las empresas civiles",
-   "image": "https://www.infobae.com/resizer/v2/H6TC5HEHKFFXNIXXQUZEZ6NNKI.jpg?auth=444cb70d3ab53221ca57485771e4bb6dafa65c8b59d73bbb92ac6b27a9d630bc&smart=true&width=1920&height=1080",
-   "date": "2026-12-13T07:28:40+00:00"
+   "title": "FGR asegura toma clandestina de huachicol en CDMX: decomisa 4 mil litros en predio de alcaldía Venustiano Carranza",
+   "link": "https://www.infobae.com/colombia/2026/12/13/fgr-asegura-toma-clandestina-de-huachicol-en-cdmx-decomisa-4-mil-litros-en-predio-de-alcaldia-venustiano-carranza/",
+   "summary": "Tras una denuncia presentada por Petróleos Mexicanos, autoridades federales catearon un inmueble en la colonia 20 de Noviembre",
+   "image": "https://www.infobae.com/resizer/v2/5TER4TTEEJFHNDRFNVMW5ECU64.jpg?auth=7ffc70311db8c647e89e15e8b8fdf33b61f80e6633948459c56a3b71f88c1819&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T09:46:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 12 de diciembre",
-   "link": "https://www.infobae.com/colombia/2026/12/13/resultados-baloto-y-revancha-ultimo-sorteo-del-sabado-12-de-diciembre/",
-   "summary": "Como todos los sábado, aquí están los números ganadores del sorteo de hoy",
-   "image": "https://www.infobae.com/resizer/v2/D5LPCOGR4JBQFJ2PPDOH3D2ZHU.png?auth=e8e7b951d6a003ae05e13ab330f941c3ed76f19112d01c7d2369281ae1c06382&smart=true&width=1920&height=1080",
-   "date": "2026-12-13T07:26:14+00:00"
+   "title": "Sánchez y Feijóo encaran su cita enfrentados por qué debe hacer el Gobierno en funciones",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/13/sanchez-y-feijoo-encaran-su-cita-enfrentados-por-que-debe-hacer-el-gobierno-en-funciones/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-13T09:46:46+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "La UE avala que la pequeña Rovaniemi (Finlandia) es 'La ciudad natal oficial de Papá Noel'",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/13/la-ue-avala-que-la-pequena-rovaniemi-finlandia-es-la-ciudad-natal-oficial-de-papa-noel/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-13T09:46:29+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Las defensas de Ucrania neutralizaron 80 de un total de 105 drones rusos durante la noche",
+   "link": "https://www.infobae.com/america/agencias/2026/12/13/las-defensas-de-ucrania-neutralizaron-80-de-un-total-de-105-drones-rusos-durante-la-noche/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-13T09:46:10+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Incendiados tres petroleros tras chocar con minas en el estrecho de Ormuz",
+   "link": "https://www.infobae.com/america/agencias/2026/12/13/incendiados-tres-petroleros-tras-chocar-con-minas-en-el-estrecho-de-ormuz/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/BQ2YABBC35BLTBGFYDY2UOASE4.jpg?auth=a77a23fc57b862049bea2d83151532bbead69c77ef4d583e3449dca4c5afc3ea&smart=true&width=1500&height=1000",
+   "date": "2026-12-13T09:46:09+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Números ganadores del Super Once del Sorteo 1",
+   "link": "https://www.infobae.com/espana/2026/12/13/numeros-ganadores-del-super-once-del-sorteo-1/",
+   "summary": "Juegos Once publicó la combinación ganadora del sorteo 1 de las 10:00 horas. Tenemos los números ganadores aquí mismo.",
+   "image": "https://www.infobae.com/resizer/v2/PCDXDXWPZJB6LIOCSUNLBJDF34.jpg?auth=b6d7597b0a20e3e1190f0aecdc169a58914bf651fed56619049789ca0c36a79f&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T09:46:08+00:00"
   }
  ]
 }
