@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:42:55.281583+00:00",
+ "generated_at": "2026-12-13T05:58:50.128087+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,6 +146,22 @@
   },
   {
    "source": "eltiempo",
+   "title": "Atentado con explosivos contra CAI de Policía en Ipiales, Nariño, dejó seis personas lesionadas, entre ellas dos menores de edad y una patrullera",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivos-contra-cai-de-policia-en-ipiales-narino-dejo-seis-personas-lesionadas-entre-ellas-dos-menores-de-edad-y-una-patrullera-3608986",
+   "summary": "Las autoridades adelantan un consejo extraordinario de seguridad para evaluar las circunstancias del ataque",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/12/6b1e0ff7cc11b.jpeg",
+   "date": "2026-12-13T03:50:04+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "La historia del hogar de la familia Riascos Villota que un dron destruyó en Pasto, en un ataque contra el presidente Abelardo De La Espriella",
+   "link": "https://www.eltiempo.com/colombia/cali/la-historia-del-hogar-de-la-familia-riascos-villota-que-un-dron-destruyo-en-pasto-en-un-ataque-contra-el-presidente-abelardo-de-la-espriella-3608958",
+   "summary": "Miryam Patricia y su padre, Hugo Francisco, fueron víctimas del terrorismo en su propia casa en el barrio El Bosque. Sigue el repudio por el atentado.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/12/6b1df590e9466.png",
+   "date": "2026-12-13T03:34:41+00:00"
+  },
+  {
+   "source": "eltiempo",
    "title": "Así se gestó el mortal atentado con dron en Pasto durante la visita de Abelardo De La Espriella: cuatro presuntos implicados, a la cárcel",
    "link": "https://www.eltiempo.com/colombia/cali/asi-se-gesto-el-mortal-atentado-con-dron-en-pasto-durante-la-visita-de-abelardo-de-la-espriella-cuatro-presuntos-implicados-a-la-carcel-3608956",
    "summary": "Según la Fiscalía, el ataque ocurrido el pasado 9 de diciembre habría sido ordenado por el frente Franco Benavides de las disidencias de las Farc.",
@@ -193,84 +209,68 @@
    "date": "2026-12-12T23:33:44+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Video | Camión carguero se atascó bajo un puente en Medellín y aplastó camioneta nueva que puede estar avaluada entre $ 90 y $ 180 millones",
-   "link": "https://www.eltiempo.com/colombia/medellin/video-camion-carguero-se-atasco-bajo-un-puente-en-medellin-y-aplasto-camioneta-nueva-que-puede-estar-avaluada-entre-90-y-180-millones-dios-mio-3608950",
-   "summary": "El vehículo de carga superó el límite de 4,20 metros en el puente de la calle 30, sector Punto Clave en Medellín.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dcf591bc73.r_d.1699-146-0.png",
-   "date": "2026-12-12T23:26:08+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Policía halla 120 kilos de pólvora en una casa de Rebolo, en el sur de Barranquilla: Atlántico ya es el segundo departamento con más quemados del país",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/policia-halla-120-kilos-de-polvora-en-una-casa-de-rebolo-en-el-sur-de-barranquilla-atlantico-ya-es-el-segundo-departamento-con-mas-quemados-del-pais-3608947",
-   "summary": "Según los investigadores, iban a venderse en las fiestas de fin de año. En la ciudad ya van 22 lesionados.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc9d295962.r_d.638-761-0.jpeg",
-   "date": "2026-12-12T22:44:25+00:00"
+   "source": "infobae",
+   "title": "Trump anunció que Putin participará de la cumbre del G20 por videoconferencia e instó a Zelensky cerrar un acuerdo de paz",
+   "link": "https://www.infobae.com/america/mundo/2026/12/13/trump-anuncio-que-putin-participara-de-la-cumbre-del-g20-por-videoconferencia-e-insto-a-zelensky-a-aceptar-un-acuerdo-de-paz/",
+   "summary": "La reunión comenzará el próximo lunes y abordará entre sus temas principales la guerra en Ucrania, el comercio mundial y los vínculos con China. “Ucrania está perdiendo a mucha gente”, advirtió",
+   "image": "https://www.infobae.com/resizer/v2/673SQ3TVKVGTLMCPJCXSGMZW6Y.JPG?auth=ba79c7c5f32e72e71a0e8a90b436e13a3b5f877d70423f4884ae0dac2c83e9a9&smart=true&width=4307&height=3089",
+   "date": "2026-12-13T05:54:52+00:00"
   },
   {
    "source": "infobae",
-   "title": "Banxico alerta sobre más problemas para Pemex en 2027: sin recursos para nuevos proyectos en minería petrolera",
-   "link": "https://www.infobae.com/mexico/2026/12/13/banxico-alerta-sobre-mas-problemas-para-pemex-en-2027-sin-recursos-para-nuevos-proyectos-en-mineria-petrolera/",
-   "summary": "El Banco Central dio cuenta sobre una nueva problemática financiera que enfrenta la empresa pública del Estado",
-   "image": "https://www.infobae.com/resizer/v2/6UFOVDPODRHFHIFZ54TV4UMA4I.jpg?auth=b9044fa5a9776256f26f9d9aa5a0925c17da49e17ffdbef17cc8cd28728b48ec&smart=true&width=1920&height=1080",
-   "date": "2026-12-13T03:39:00+00:00"
+   "title": "Monseñor Santiago Olivera, obispo castrense de Argentina: el legado de Francisco, los datos de pobreza y los desafíos de la Iglesia",
+   "link": "https://www.infobae.com/politica/2026/12/13/monsenor-santiago-olivera-obispo-castrense-de-argentina-el-legado-de-francisco-los-datos-de-pobreza-y-los-desafios-de-la-iglesia/",
+   "summary": "En una entrevista con Infobae, el sacerdote resaltó la figura de Jorge Bergoglio y habló de la polémica del Gobierno con la UCA. \"La clave no es quién da la noticia, sino qué está pasando\", afirmó",
+   "image": "https://www.infobae.com/resizer/v2/PTIXEEXBLZBC7FBP36Z7YBQIIE.jpg?auth=58c48b2be6e07c7ea1217af317c5ae0c18737b8f121ffa461d5cd59b1aa03afd&smart=true&width=1920&height=1278",
+   "date": "2026-12-13T05:53:42+00:00"
   },
   {
    "source": "infobae",
-   "title": "La extraña historia del escritor argentino que tuvo cuatro nombres y mató a uno de ellos",
-   "link": "https://www.infobae.com/cultura/2026/12/13/la-extrana-historia-del-escritor-argentino-que-tuvo-cuatro-nombres-y-mato-a-uno-de-ellos/",
-   "summary": "Ochenta años después, la búsqueda de los libros de Germán de Laferrère reconstruye su trayectoria de la misma manera en que él escribió su obra, entre seudónimos y ediciones que vuelven a circular",
-   "image": "https://www.infobae.com/resizer/v2/JPCAFZ5OPZHARPNMT22UBQZ4CY.png?auth=18ac498c8e24906c3842b27b6215959971b8c67cd693c8abb401285c98477bbd&smart=true&width=1536&height=1024",
-   "date": "2026-12-13T03:35:00+00:00"
+   "title": "La doble apuesta de la CGT antes de fines de año: los riesgos de la próxima protesta, el factor UTA y las señales hacia 2027",
+   "link": "https://www.infobae.com/politica/2026/12/13/la-doble-apuesta-de-la-cgt-antes-de-fines-de-ano-los-riesgos-de-la-proxima-protesta-el-factor-uta-y-las-senales-hacia-2027/",
+   "summary": "En la cúpula cegetista avanzan con una nueva fase del plan de lucha, sin garantías de su resultado y con la mirada puesta en sentarse a negociar con el Gobierno. El transporte, clave para los paros del 21 de diciembre",
+   "image": "https://www.infobae.com/resizer/v2/FASSBKY5YZHK5CWXU5M27TXCUI.jpg?auth=04ff40d7a3c404c30c44c3200e10baf542429b6d181cee2d0256f64df96355d5&smart=true&width=700&height=468",
+   "date": "2026-12-13T05:53:21+00:00"
   },
   {
    "source": "infobae",
-   "title": "Trump aseguró que en un futuro “no muy lejano” algo va a suceder en Cuba: “Están en graves problemas”",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/13/trump-aseguro-que-por-ahora-no-considera-llevar-adelante-una-accion-militar-contra-el-regimen-de-cuba/",
-   "summary": "El presidente de Estados Unidos mencionó que los cubanos afrontan serios inconvenientes ya que “no tienen energía ni luz” en la isla. A su vez, aseguró que ya tiene identificado quién podría tomar el liderazgo de la isla si el régimen castrista es expulsado del poder",
-   "image": "https://www.infobae.com/resizer/v2/GIAJLBE53NC6BHUXNYBUWOXXBQ.JPG?auth=d4e7214737bead8805382eac1c4c5ce2dfe44b202366510e386b84e4f2a3704a&smart=true&width=2962&height=1829",
-   "date": "2026-12-13T03:34:18+00:00"
+   "title": "La Justicia boliviana dictó prisión preventiva para el presidente del Consejo de la Magistratura por un caso de violencia doméstica",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/13/la-justicia-boliviana-dicto-prision-preventiva-para-el-presidente-del-consejo-de-la-magistratura-por-un-caso-de-violencia-domestica/",
+   "summary": "La medida fue dictada tras una audiencia cautelar, a petición del Ministerio Público, que alegó probable autoría, riesgos de fuga y obstaculización en la causa iniciada por su ex esposa",
+   "image": "https://www.infobae.com/resizer/v2/SXHDSMH6BJHYFJPMD36IX5MIAQ.jpg?auth=a80f0a648617c72ed56901934e629d4073c960dd80f14edfbfeadd8dd9d1a8b8&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T05:52:37+00:00"
   },
   {
    "source": "infobae",
-   "title": "Marcelo Solomita es nuevo presidente de Peñarol tras una victoria del oficialismo",
-   "link": "https://www.infobae.com/america/agencias/2026/12/13/marcelo-solomita-es-nuevo-presidente-de-penarol-tras-una-victoria-del-oficialismo/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-13T03:30:55+00:00"
+   "title": "Kicillof se encamina a conseguir dos leyes clave, pero sigue la puja para destrabar la reelección de los intendentes",
+   "link": "https://www.infobae.com/politica/2026/12/13/kicillof-se-encamina-a-conseguir-dos-leyes-clave-pero-sigue-la-puja-para-destrabar-la-reeleccion-de-los-intendentes/",
+   "summary": "El Ejecutivo consiguió dictamen para tratar el Presupuesto y la Ley Fiscal del 2027 el próximo jueves en Diputados. Siguen las negociaciones por el endeudamiento y las reelecciones indefinidas",
+   "image": "https://www.infobae.com/resizer/v2/LV7TOCYFCVG6LMQWDVCPK3GA7A.jpeg?auth=72a8478a0b533722d5fbbe2c30536948f0554a761fb0d3f85a7aa4f1a17339e1&smart=true&width=5621&height=3743",
+   "date": "2026-12-13T05:51:15+00:00"
   },
   {
    "source": "infobae",
-   "title": "Pekín convoca a GM y a otras automotrices por apoyar ley contra vehículos chinos en EE.UU.",
-   "link": "https://www.infobae.com/america/agencias/2026/12/13/pekin-convoca-a-gm-y-a-otras-automotrices-por-apoyar-ley-contra-vehiculos-chinos-en-eeuu/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-13T03:30:38+00:00"
+   "title": "La dignidad humana en el centro del debate por las estadísticas de pobreza",
+   "link": "https://www.infobae.com/opinion/2026/12/13/la-dignidad-humana-en-el-centro-del-debate-por-las-estadisticas-de-pobreza/",
+   "summary": "La discusión entre el Gobierno y la Universidad Católica Argentina (UCA) por las últimas cifras de pobreza volvió a poner sobre la mesa una pregunta que la Argentina suele responder con porcentajes, pero que merece una reflexión mucho más profunda: ¿qué significa, verdaderamente, salir de la…",
+   "image": "https://www.infobae.com/resizer/v2/WPKYHKJ5K2DPHO5AEPVVSIWVYQ.jpg?auth=55b7135bb36feaab8c875b9531701dd8d392f3b0fa1b3ca79f2e33106bbcec49&smart=true&width=800&height=531",
+   "date": "2026-12-13T05:50:38+00:00"
   },
   {
    "source": "infobae",
-   "title": "Alcaraz vence al brasileño Guto Miguel en un partido de exhibición en São Paulo",
-   "link": "https://www.infobae.com/america/agencias/2026/12/13/alcaraz-vence-al-brasileno-guto-miguel-en-un-partido-de-exhibicion-en-sao-paulo/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-13T03:30:20+00:00"
+   "title": "Super Astro Luna hoy, sábado 12 de diciembre de 2026: revisa el número y signo ganador",
+   "link": "https://www.infobae.com/colombia/2026/12/13/resultado-super-astro-luna-hoy-numero-ganador-del-sabado-12-de-diciembre/",
+   "summary": "Estos son los números ganadores y el signo zodiacal que resultaron favorecidos en el sorteo nocturno de esta reconocida lotería colombiana",
+   "image": "https://www.infobae.com/resizer/v2/SUW2GGZFOFHC5KRBVQXXK3VY2M.jpg?auth=c410a21f7d59f3134227342f239e96537a57f99551b924317f024c21091ea800&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T05:50:37+00:00"
   },
   {
    "source": "infobae",
-   "title": "El tiempo como materia prima del arte: la pausa y la madurez como caminos hacia una vida que merece ser habitada con calma",
-   "link": "https://www.infobae.com/cultura/2026/12/13/el-tiempo-como-materia-prima-del-arte-la-pausa-y-la-madurez-como-caminos-hacia-una-vida-que-merece-ser-habitada-con-calma/",
-   "summary": "Morandi pasó décadas pintando botellas. Sugimoto pasó horas frente al océano para que desapareciera todo rastro humano. Detenerse es, hoy, el acto más difícil pero también el más necesario",
-   "image": "https://www.infobae.com/resizer/v2/EBORRYGA6VBYPGLFPIV5VBYZVY.JPG?auth=5ea0fa1911fbb0ef2bb380cd7f86877ae0513ca552febe06813cb5fbfdd04cad&smart=true&width=4236&height=2829",
-   "date": "2026-12-13T03:30:00+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "JD Vance afirmó ante los líderes empresariales de EEUU que “la era del globalismo ha terminado”",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/13/jd-vance-afirmo-ante-los-lideres-empresariales-de-eeuu-que-la-era-del-globalismo-ha-terminado/",
-   "summary": "Durante un discurso previo a la cumbre del G20 en Miami, el vicepresidente estadounidense pidió a las compañías privilegiar el empleo y la formación de nacionales sobre la búsqueda de personal extranjero reinvirtiendo sus ganancias en el país",
-   "image": "https://www.infobae.com/resizer/v2/5STQBLBM35E4ZBVO3YCD5HXRSY.jpg?auth=433a77295cfe1e19083d86a4631596d184a22b1459951f110e10e6811d69f806&smart=true&width=5500&height=3668",
-   "date": "2026-12-13T03:30:00+00:00"
+   "title": "Las últimas batallas legislativas del año ponen a prueba la tregua en el Gobierno",
+   "link": "https://www.infobae.com/politica/2026/12/13/las-ultimas-batallas-legislativas-del-ano-ponen-a-prueba-la-tregua-en-el-gobierno/",
+   "summary": "Con Milei seis días en Estados Unidos, la mesa política asumió el compromiso de garantizar el tratamiento de los proyectos pendientes. Qué se juega cada sector y la incomodidad de Santilli por el adelantamiento de la campaña bonaerense",
+   "image": "https://www.infobae.com/resizer/v2/BBTSRC3JZ5H4PDODQCEPGQLWCA.jpg?auth=42bf8e93f67413dd56adce5c87849e8aac6538c21c72c83c127bd70502ebac6c&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T05:50:11+00:00"
   }
  ]
 }
