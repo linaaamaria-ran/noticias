@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T01:44:57.487373+00:00",
+ "generated_at": "2026-12-13T03:42:55.281583+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,67 +82,75 @@
  "items": [
   {
    "source": "semana",
-   "title": "Fuerte explosión en la parte trasera de un CAI en Ipiales, Nariño: confirman lo que le pasó a una policía",
+   "title": "Walter Mercado: números de la suerte para ganarse la lotería este domingo 13 de diciembre",
+   "link": "https://www.semana.com/gente/articulo/walter-mercado-numeros-de-la-suerte-para-ganarse-la-loteria-este-domingo-13-de-diciembre/202605/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WALTTH444RGZNCXT7PMUZSQYCA.png?auth=073f818c8e80022a309c30a2a97362e276cd0a0ae1f7c4e34630f86c1a49c631&smart=true&width=1280&height=720",
+   "date": "2026-12-13T02:58:05+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Últimos días para el descuento del 60% en multas de tránsito en Bogotá: así puede aplicar",
+   "link": "https://www.semana.com/vehiculos/articulo/ultimos-dias-para-el-descuento-del-60-en-multas-de-transito-en-bogota-asi-puede-aplicar/202649/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/H3NDNG7VIVCKZER7DR457BI7D4.jpg?auth=f30ecab959084122888c7718a9b81f91c5ac3309eedb83972603f068e484ad5f&smart=true&width=1280&height=720",
+   "date": "2026-12-13T02:53:49+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Donald Trump se pronunció sobre una posible intervención militar en Cuba: sorprende en medio de la tensión",
+   "link": "https://www.semana.com/mundo/articulo/donald-trump-hablo-sobre-una-posible-intervencion-militar-en-cuba-sorprende-en-medio-de-la-tension/202650/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HPCZQCK7XJGHVCSUG6VUCY4NOE.jpg?auth=34d20ba78c07446396db340af99117d57dbac431e50f77a70d76410845a110f5&smart=true&width=1281&height=720",
+   "date": "2026-12-13T02:50:50+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Presidente Abelardo De La Espriella anuncia ofensiva contra mafias mineras en Amazonas",
+   "link": "https://www.semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-anuncia-ofensiva-contra-mafias-mineras-en-amazonas/202636/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IMENI3AWT5DQXPRD6D73PQDDAM.jpg?auth=54e1ad557656193735cf92e6c3516a252cbb1397bc9a8b234ae6bedf82ffd756&smart=true&width=1280&height=720",
+   "date": "2026-12-13T02:44:36+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "EE. UU. desclasifica nuevos archivos sobre ovnis: un documento reveló el supuesto hallazgo de un “cuerpo extraterrestre”",
+   "link": "https://www.semana.com/tecnologia/articulo/ee-uu-desclasifica-nuevos-archivos-sobre-ovnis-un-documento-revelo-el-supuesto-hallazgo-de-un-cuerpo-extraterrestre/202656/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MLNDHLZ73JFJDPL6BWMS35DKTI.jpg?auth=38f03cbb4fe8c77feccc123eeb61104fe7127f9656ec7bf632f1ef1572f85d2b&smart=true&width=1280&height=720",
+   "date": "2026-12-13T02:31:56+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Germán Bahamón, hermano de Claudia Bahamón, confesó qué siente por la fama de la presentadora: “Sin lugar a dudas”",
+   "link": "https://www.semana.com/gente/articulo/german-bahamon-hermano-de-claudia-bahamon-confeso-que-siente-por-la-fama-de-la-presentadora-sin-lugar-a-dudas/202614/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BZRQLR7IMZA6XFR5ZJ5P2M7IPE.jpg?auth=95a43e0fb1e74007d874af4aa4790aab76a2eb535e0e3d33b86760072699bab3&smart=true&width=1280&height=720",
+   "date": "2026-12-13T02:23:14+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "¿Lo pueden multar por tener luces exploradoras en motocicletas? Esto establece el Código Nacional de Tránsito",
+   "link": "https://www.semana.com/vehiculos/articulo/lo-pueden-multar-por-tener-luces-exploradoras-en-motocicletas-esto-establece-el-codigo-nacional-de-transito/202610/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/A7JUPDQKD5EYFIKBO5PGHJDMOA.jpg?auth=ecc058933f3ee38dde599838840bc0fa88c077dd8b0cd116a5da12e343fe8447&smart=true&width=6934&height=4623",
+   "date": "2026-12-13T02:22:10+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Fuerte explosión en la parte trasera de un CAI en Ipiales, Nariño: sube a seis las personas heridas",
    "link": "https://www.semana.com/nacion/articulo/fuerte-explosion-en-la-parte-trasera-de-un-cai-en-ipiales-narino-confirman-lo-que-le-paso-a-una-policia/202606/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/C65PNDI3MNDMPG3FKIA4ICK3CI.jfif?auth=1f3311f10da6213bd9f1691c14b686bb7f6d43d6817d503a92ff02695cacc2d3&smart=true&width=1200&height=662",
    "date": "2026-12-13T01:37:06+00:00"
   },
   {
-   "source": "semana",
-   "title": "Camión de carga quedó atrapado bajo un puente en Medellín: una camioneta nueva terminó destrozada",
-   "link": "https://www.semana.com/nacion/medellin/articulo/camion-de-carga-quedo-atrapado-bajo-un-puente-en-medellin-una-camioneta-nueva-termino-destrozada/202613/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XKM66K3MFBE4VHDYXI2WDPTC7E.jpg?auth=43e6193c3b12e857c16ca5795b6a54851080bb33e629e820ee630855314ab89a&smart=true&width=1280&height=720",
-   "date": "2026-12-13T01:22:13+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Rafael Santos Borré se coronó campeón con River: Jaminton Campaz erró penalti para Rosario Central",
-   "link": "https://www.semana.com/deportes/articulo/rafael-santos-borre-se-corono-campeon-con-river-jaminton-campaz-erro-penalti-para-rosario-central/202653/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RSONNAAPNFGAZLZV6XK4Z7KD2E.jpg?auth=a437f49631d66018a489f9b096d3e3abfe1d6c763c8ab5cc60cd9805e57b0928&smart=true&width=5314&height=3542",
-   "date": "2026-12-13T01:19:53+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Capturan al quinto policía involucrado en la muerte de Donovan Balanta: se conoció lo que hizo para no ser detenido",
-   "link": "https://www.semana.com/nacion/bogota/articulo/capturan-al-quinto-policia-involucrado-en-la-muerte-de-donovan-balanta-se-conocio-lo-que-hizo-para-no-ser-detenido/202629/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GHY3NG2RF5HSPGFRLPSC543FLQ.jpg?auth=c2be3678f4e20500501998412ac760bfb72ca3612d76c931aa9393698c7d89a4&smart=true&width=1280&height=720",
-   "date": "2026-12-13T00:46:29+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Cayó el cerebro financiero de La Terraza: cinco capturados en operación relámpago contra el crimen en Medellín",
-   "link": "https://www.semana.com/nacion/medellin/articulo/cayo-el-cerebro-financiero-de-la-terraza-cinco-capturados-en-operacion-relampago-contra-el-crimen-en-medellin/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CXLMDNRDARFVXD6UVNZGHQJD2Q.jpeg?auth=0c19d1123f8a9a702e7c03624b09b7afe3de35180c4d705d9867c145bdf60b93&smart=true&width=1600&height=907",
-   "date": "2026-12-13T00:30:20+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Defensoría del Pueblo suspende presencia territorial y despliegue de personal en el Catatumbo por riesgo de seguridad",
-   "link": "https://www.semana.com/politica/articulo/defensoria-del-pueblo-suspende-presencia-territorial-y-despliegue-de-personal-en-el-catatumbo-por-riesgo-de-seguridad/202625/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/EOUAHCGXCFFCDCCKHNG2T2NTAM.jpg?auth=0f67f1cd3c547ab7f6cee1f71c5c37d574f2afa5f16ead6c7fd8c7108ca2dee1&smart=true&width=6192&height=4128",
-   "date": "2026-12-13T00:22:25+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Choque de dos embarcaciones provoca emergencia marítima en Buenaventura: reportan varios heridos",
-   "link": "https://www.semana.com/nacion/articulo/choque-de-dos-embarcaciones-provoca-emergencia-maritima-en-buenaventura-reportan-varios-heridos/202625/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WWUVEXRIRBCQJAMYOHVOQITGMI.jpg?auth=bbe10e1e9f564cb3e229e59b577095d8e621ffa97e795ea14056b86b36a4d47a&smart=true&width=1280&height=720",
-   "date": "2026-12-13T00:20:25+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "A prisión los cuatro implicados en atentado contra Abelardo De La Espriella en Pasto: estos eran sus roles",
-   "link": "https://www.semana.com/nacion/articulo/a-prision-los-cuatro-implicados-en-atentado-contra-abelardo-de-la-espriella-en-pasto-estos-eran-sus-roles/202652/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UHZ5AZBX2JDT5GTZJ6ZTXQNWD4.png?auth=659acee698b1eab82f48b37f5e316954edf4042556267fe089c866e4781d300c&smart=true&width=1112&height=492",
-   "date": "2026-12-13T00:14:52+00:00"
+   "source": "eltiempo",
+   "title": "Así se gestó el mortal atentado con dron en Pasto durante la visita de Abelardo De La Espriella: cuatro presuntos implicados, a la cárcel",
+   "link": "https://www.eltiempo.com/colombia/cali/asi-se-gesto-el-mortal-atentado-con-dron-en-pasto-durante-la-visita-de-abelardo-de-la-espriella-cuatro-presuntos-implicados-a-la-carcel-3608956",
+   "summary": "Según la Fiscalía, el ataque ocurrido el pasado 9 de diciembre habría sido ordenado por el frente Franco Benavides de las disidencias de las Farc.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/12/6b1de43bc21b0.jpeg",
+   "date": "2026-12-13T01:52:51+00:00"
   },
   {
    "source": "eltiempo",
@@ -162,14 +170,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "Así se gestó el mortal atentado con dron en Pasto durante la visita de Abelardo De La Espriella: cuatro presuntos implicados, a la cárcel",
-   "link": "https://www.eltiempo.com/colombia/cali/asi-se-gesto-el-mortal-atentado-con-dron-en-pasto-durante-la-visita-de-abelardo-de-la-espriella-cuatro-presuntos-implicados-a-la-carcel-3608956",
-   "summary": "Según la Fiscalía, el ataque ocurrido el pasado 9 de diciembre habría sido ordenado por el frente Franco Benavides de las disidencias de las Farc.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/12/6b1de43bc21b0.jpeg",
-   "date": "2026-12-13T00:22:21+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Qué hacer si va a retirar la prima en Barranquilla y a qué líneas llamar; la Policía y el Ejército refuerzan la seguridad en plena temporada navideña",
    "link": "https://www.eltiempo.com/colombia/barranquilla/que-hacer-si-va-a-retirar-la-prima-en-barranquilla-y-a-que-lineas-llamar-la-policia-y-el-ejercito-refuerzan-la-seguridad-en-plena-temporada-navidena-3608952",
    "summary": "La Policía ofrece acompañamiento gratuito a quienes retiran la prima y pide a la gente no hacer disparos al aire en fiestas.",
@@ -181,7 +181,7 @@
    "title": "Abelardo De La Espriella anuncia captura de cinco integrantes de la banda criminal 'La Terraza' en Medellín, incluidos dos cabecillas: 'Se acabó'",
    "link": "https://www.eltiempo.com/colombia/medellin/abelardo-de-la-espriella-anuncia-captura-de-cinco-integrantes-de-la-banda-criminal-la-terraza-en-medellin-incluidos-dos-cabecillas-se-acabo-3608945",
    "summary": "En la captura cayeron alias 'DT', señalado como el encargado de las finanzas de la organización, y alias 'Psicólogo'.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc97836aef.r_d.948-298-0.png",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/12/6b1dc97836aef.r_d.958-98-0.png",
    "date": "2026-12-13T00:12:07+00:00"
   },
   {
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Alicia Villarreal comparte entre lagrimas el nacimiento de su nieta Loretta; revela cómo se encuentra Melanie Carmona",
-   "link": "https://www.infobae.com/mexico/2026/12/13/alicia-villarreal-comparte-entre-lagrimas-el-nacimiento-de-su-nieta-loretta-revela-como-se-encuentra-melanie-carmona/",
-   "summary": "Arturo Carmona también viajó para acompañar a su hija en el hospital y aseguró que la recién nacida guarda un parecido con su madre",
-   "image": "https://www.infobae.com/resizer/v2/XZIIEYQ5ZVGWBHVVGRBMSFSLHM.png?auth=91c539cb7a53dcfd1a20a3ce7e007ccafb27da983a9baa825d00ceffc574aa14&smart=true&width=2752&height=1536",
-   "date": "2026-12-13T01:40:46+00:00"
+   "title": "Banxico alerta sobre más problemas para Pemex en 2027: sin recursos para nuevos proyectos en minería petrolera",
+   "link": "https://www.infobae.com/mexico/2026/12/13/banxico-alerta-sobre-mas-problemas-para-pemex-en-2027-sin-recursos-para-nuevos-proyectos-en-mineria-petrolera/",
+   "summary": "El Banco Central dio cuenta sobre una nueva problemática financiera que enfrenta la empresa pública del Estado",
+   "image": "https://www.infobae.com/resizer/v2/6UFOVDPODRHFHIFZ54TV4UMA4I.jpg?auth=b9044fa5a9776256f26f9d9aa5a0925c17da49e17ffdbef17cc8cd28728b48ec&smart=true&width=1920&height=1080",
+   "date": "2026-12-13T03:39:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Sorteo Especial 319: Resultados sábado 12 de diciembre del 2026 de la Lotería Nacional",
-   "link": "https://www.infobae.com/mexico/2026/12/12/sorteo-especial-319-resultados-sabado-12-de-diciembre-del-2026-de-la-loteria-nacional/",
-   "summary": "El plazo para cobrar el premio es de 60 días a partir de la fecha en que se anuncian los resultados para quienes hayan adquirido uno de los cachitos ganadores",
-   "image": "https://www.infobae.com/resizer/v2/DFUK62EAZJHIDHPVI52WCA6Q64.png?auth=d0250c7d586555575da0444197405b82854eecc39738a067fa8a1c2e471d4f92&smart=true&width=519&height=235",
-   "date": "2026-12-13T01:40:44+00:00"
+   "title": "La extraña historia del escritor argentino que tuvo cuatro nombres y mató a uno de ellos",
+   "link": "https://www.infobae.com/cultura/2026/12/13/la-extrana-historia-del-escritor-argentino-que-tuvo-cuatro-nombres-y-mato-a-uno-de-ellos/",
+   "summary": "Ochenta años después, la búsqueda de los libros de Germán de Laferrère reconstruye su trayectoria de la misma manera en que él escribió su obra, entre seudónimos y ediciones que vuelven a circular",
+   "image": "https://www.infobae.com/resizer/v2/JPCAFZ5OPZHARPNMT22UBQZ4CY.png?auth=18ac498c8e24906c3842b27b6215959971b8c67cd693c8abb401285c98477bbd&smart=true&width=1536&height=1024",
+   "date": "2026-12-13T03:35:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Utilizar Xuper TV en diciembre 2026 para ver películas gratis de Navidad: qué riesgos tiene",
-   "link": "https://www.infobae.com/tecno/2026/12/13/utilizar-xuper-tv-en-diciembre-2026-para-ver-peliculas-gratis-de-navidad-que-riesgos-tiene/",
-   "summary": "Para acceder a contenidos de audio y video sin suscripciones pagas, la aplicación requiere descargar un archivo APK desde sitios externos a las tiendas oficiales",
-   "image": "https://www.infobae.com/resizer/v2/6Y5BWQ6OSJCN7KN3OVW3WGE774.jpg?auth=5d29d7eb385ba0e71ed066b7010793705daccd5dd9680b7251c2c92a9179a376&smart=true&width=700&height=450",
-   "date": "2026-12-13T01:40:44+00:00"
+   "title": "Trump aseguró que en un futuro “no muy lejano” algo va a suceder en Cuba: “Están en graves problemas”",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/13/trump-aseguro-que-por-ahora-no-considera-llevar-adelante-una-accion-militar-contra-el-regimen-de-cuba/",
+   "summary": "El presidente de Estados Unidos mencionó que los cubanos afrontan serios inconvenientes ya que “no tienen energía ni luz” en la isla. A su vez, aseguró que ya tiene identificado quién podría tomar el liderazgo de la isla si el régimen castrista es expulsado del poder",
+   "image": "https://www.infobae.com/resizer/v2/GIAJLBE53NC6BHUXNYBUWOXXBQ.JPG?auth=d4e7214737bead8805382eac1c4c5ce2dfe44b202366510e386b84e4f2a3704a&smart=true&width=2962&height=1829",
+   "date": "2026-12-13T03:34:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Temblor hoy en México 12 de diciembre de 2026: Se registra sismo de 4.3 en Sinaloa",
-   "link": "https://www.infobae.com/mexico/2026/12/12/temblor-hoy-en-mexico-noticias-actividad-sismica-12-de-diciembre-de-2026/",
-   "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-   "image": "https://www.infobae.com/resizer/v2/XSGPGZRSSBG3JKHFMHWVY7CRBQ.jpg?auth=e4ce0ca52905eb61339ef5dfdd37a8ce2e070ea23e48c93ea665156d01c7d910&smart=true&width=990&height=557",
-   "date": "2026-12-13T01:39:12+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Alcaldía de Bogotá aclaró si 26 cámaras de fotomultas saldrían de funcionamiento tras denuncias ciudadanas: “Cuentan con los permisos”",
-   "link": "https://www.infobae.com/colombia/2026/12/12/tumban-26-camaras-de-fotomultas-en-bogota-tras-denuncias-por-operar-sin-autorizacion/",
-   "summary": "Las actuaciones, lideradas por el abogado Ricardo Ruge, sostuvieron que los equipos operaban sin las autorizaciones exigidas y también llevó ante la Fiscalía información sobre 19 contratos por más de $95.000 millones relacionados con el sistema de sanciones de tránsito",
-   "image": "https://www.infobae.com/resizer/v2/E6Z673GPNVHCHOR2ERG5JUV4UA.png?auth=231a0568dc7bf4c7e941ed47e2409e14707b7fd6286cb9245b069c17cd7a3d50&smart=true&width=1050&height=551",
-   "date": "2026-12-13T01:32:10+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Las fotos del viaje de María Becerra y su familia a Perú: de Cusco y Machu Picchu al desierto de Huacachina",
-   "link": "https://www.infobae.com/teleshow/2026/12/13/las-fotos-del-viaje-de-maria-becerra-y-su-familia-a-peru-de-cusco-y-machu-picchu-al-desierto-de-huacachina/",
-   "summary": "Un mes atrás, la cantante aprovechó la gira que está haciendo y viajó junto a sus hermanas y primas para vivir una experiencia única",
-   "image": "https://www.infobae.com/resizer/v2/GBOEVOQCLZC7XMIVXCQWKLPWFU.png?auth=53784e1c94c1a52f8335a738b0e243a5ee0a06619d7d9ddc162d7a23d84f320e&smart=true&width=1920&height=1080",
-   "date": "2026-12-13T01:30:24+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "La Defensoría colombiana suspende operaciones en el Catatumbo, por razones de seguridad",
-   "link": "https://www.infobae.com/america/agencias/2026/12/13/la-defensoria-colombiana-suspende-operaciones-en-el-catatumbo-por-razones-de-seguridad/",
+   "title": "Marcelo Solomita es nuevo presidente de Peñarol tras una victoria del oficialismo",
+   "link": "https://www.infobae.com/america/agencias/2026/12/13/marcelo-solomita-es-nuevo-presidente-de-penarol-tras-una-victoria-del-oficialismo/",
    "summary": "",
    "image": null,
-   "date": "2026-12-13T01:30:19+00:00"
+   "date": "2026-12-13T03:30:55+00:00"
   },
   {
    "source": "infobae",
-   "title": "Los dos penales que tapó Santiago Beltrán en la definición que consagró a River Plate como campeón del Torneo Clausura",
-   "link": "https://www.infobae.com/deportes/2026/12/13/los-dos-penales-que-tapo-santiago-beltran-en-la-definicion-que-consagro-a-river-plate-como-campeon-del-torneo-clausura/",
-   "summary": "El arquero del Millonario fue determinante y le contuvo los remates a Campaz y Copetti. Thiago Almada liquidó la serie 4-2 para el festejo en La Plata",
-   "image": "https://www.infobae.com/resizer/v2/NXIFZAK535BVHHSSWJUDRBYNHE.jpg?auth=c2700cc79da31d7d36b5e299da0a98f81afbe666ee134099830c93b1294c18f7&smart=true&width=1067&height=600",
-   "date": "2026-12-13T01:27:19+00:00"
+   "title": "Pekín convoca a GM y a otras automotrices por apoyar ley contra vehículos chinos en EE.UU.",
+   "link": "https://www.infobae.com/america/agencias/2026/12/13/pekin-convoca-a-gm-y-a-otras-automotrices-por-apoyar-ley-contra-vehiculos-chinos-en-eeuu/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-13T03:30:38+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Alcaraz vence al brasileño Guto Miguel en un partido de exhibición en São Paulo",
+   "link": "https://www.infobae.com/america/agencias/2026/12/13/alcaraz-vence-al-brasileno-guto-miguel-en-un-partido-de-exhibicion-en-sao-paulo/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-13T03:30:20+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El tiempo como materia prima del arte: la pausa y la madurez como caminos hacia una vida que merece ser habitada con calma",
+   "link": "https://www.infobae.com/cultura/2026/12/13/el-tiempo-como-materia-prima-del-arte-la-pausa-y-la-madurez-como-caminos-hacia-una-vida-que-merece-ser-habitada-con-calma/",
+   "summary": "Morandi pasó décadas pintando botellas. Sugimoto pasó horas frente al océano para que desapareciera todo rastro humano. Detenerse es, hoy, el acto más difícil pero también el más necesario",
+   "image": "https://www.infobae.com/resizer/v2/EBORRYGA6VBYPGLFPIV5VBYZVY.JPG?auth=5ea0fa1911fbb0ef2bb380cd7f86877ae0513ca552febe06813cb5fbfdd04cad&smart=true&width=4236&height=2829",
+   "date": "2026-12-13T03:30:00+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "JD Vance afirmó ante los líderes empresariales de EEUU que “la era del globalismo ha terminado”",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/13/jd-vance-afirmo-ante-los-lideres-empresariales-de-eeuu-que-la-era-del-globalismo-ha-terminado/",
+   "summary": "Durante un discurso previo a la cumbre del G20 en Miami, el vicepresidente estadounidense pidió a las compañías privilegiar el empleo y la formación de nacionales sobre la búsqueda de personal extranjero reinvirtiendo sus ganancias en el país",
+   "image": "https://www.infobae.com/resizer/v2/5STQBLBM35E4ZBVO3YCD5HXRSY.jpg?auth=433a77295cfe1e19083d86a4631596d184a22b1459951f110e10e6811d69f806&smart=true&width=5500&height=3668",
+   "date": "2026-12-13T03:30:00+00:00"
   }
  ]
 }
