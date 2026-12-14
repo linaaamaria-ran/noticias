@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:15:03.001658+00:00",
+ "generated_at": "2026-12-14T10:52:42.034489+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "¿Cómo está la salud de los colombianos?",
+   "link": "https://www.semana.com/opinion/articulo/como-esta-la-salud-de-los-colombianos/202639/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/D3KNT4DKKRAZDG6G4NKPFIMN6Q.jpg?auth=6a417071e3a608e626b54cce3bc171544819e245e3c7186a4f7f95e91ba269b5&smart=true&width=1920&height=1080",
+   "date": "2026-12-14T10:46:39+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Empezó una semana clave para la definición del salario mínimo de 2027: se vence el primer plazo para fijar el aumento por consenso",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/empezo-una-semana-clave-para-la-definicion-del-salario-minimo-de-2027-se-vence-el-primer-plazo-para-fijar-el-aumento-por-consenso/202653/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/X23BIRFS6NEIRPMNC3LDMBKDJY.jpg?auth=149e88bb8f0226e01a99a934fe3a60326b01229dcc4037699a2bb0f569b00f03&smart=true&width=1280&height=720",
+   "date": "2026-12-14T10:29:53+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Días decisivos para la Ley de Rescate Económico: carrera por aprobarla mientras el Gobierno negocia qué impuestos quedan en pie",
+   "link": "https://www.semana.com/politica/articulo/dias-decisivos-para-la-ley-de-rescate-economico-carrera-por-aprobarla-mientras-el-gobierno-negocia-que-impuestos-quedan-en-pie/202648/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OCZIHRKWURHODKKGKKA5YGZXL4.jpeg?auth=9a837695bcd6c2f039d689830f4731fb0e30801b95a758408b301ef7e1443cda&smart=true&width=4176&height=2784",
+   "date": "2026-12-14T10:25:48+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Presidente Abelardo De La Espriella respalda a la ministra María Nohemí Arboleda y arremete contra la JEP",
    "link": "https://www.semana.com/confidenciales/articulo/presidente-abelardo-de-la-espriella-respalda-a-la-ministra-maria-nohemi-arboleda-y-arremete-contra-la-jep/202651/",
    "summary": "",
@@ -121,28 +145,12 @@
    "date": "2026-12-14T02:34:20+00:00"
   },
   {
-   "source": "semana",
-   "title": "El cantante de reparto que empezó de cero y armó su estudio equipo por equipo",
-   "link": "https://www.semana.com/cultura/musica/articulo/el-cantante-de-reparto-que-empezo-de-cero-y-armo-su-estudio-equipo-por-equipo/202624/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/O6KK2RWT4JE67GXDXG5UX3M6QU.PNG?auth=07ded6bda39d7e592540877b487b2afcdbb7e17b28aa47b749c208b6b8900418&smart=true&width=1320&height=1137",
-   "date": "2026-12-14T02:30:24+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Los números de la suerte que entregó Walter Mercado para ganarse la lotería este 14 de diciembre: advertencias y consejos",
-   "link": "https://www.semana.com/gente/articulo/los-numeros-de-la-suerte-que-entrego-walter-mercado-para-ganarse-la-loteria-este-14-de-diciembre-advertencias-y-consejos/202659/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/JT4HK53XM5HNDOXUXPVIHBVPFI.png?auth=7f27c42da6fabc0a78d429aced9f790e89d4acf432bdd6b38667de7e29ffb867&smart=true&width=1280&height=720",
-   "date": "2026-12-14T02:29:59+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Sencia explicó qué pasará con la gramilla del estadio El Campín luego de la gran final de fútbol profesional",
-   "link": "https://www.semana.com/nacion/bogota/articulo/sencia-explico-que-pasara-con-la-gramilla-del-estadio-el-campin-luego-de-la-gran-final-de-futbol-profesional/202609/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BHI7NTJMJFCT7N6STIBZ3XGWIA.jpg?auth=0f7b0531714f17840a38429c63eb11b5507c17170f8431fc5b2bb1cd33b8ad3e&smart=true&width=3936&height=2624",
-   "date": "2026-12-14T02:28:09+00:00"
+   "source": "eltiempo",
+   "title": "Gobernador del Cauca pidió fortalecer la inteligencia para anticipar hechos de violencia tras atentado en la vía Panamericana",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-del-cauca-pidio-fortalecer-la-inteligencia-para-anticipar-hechos-de-violencia-tras-atentado-en-la-via-panamericana-3609116",
+   "summary": "Octavio Guzmán rechazó el ataque con explosivos contra integrantes del Ejército en El Patía y expresó su solidaridad con los uniformados.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fb88777345.r_d.1576-162-0.png",
+   "date": "2026-12-14T09:46:02+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-14T00:44:15+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "¿Cómo es el descenso al abismo del oro? Operativo en la vereda Meche San Cayetano de Coyaima frena la minería que asfixia al río Saldaña, en Tolima",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/como-es-el-descenso-al-abismo-del-oro-operativo-en-la-vereda-meche-san-cayetano-de-coyaima-frena-la-mineria-que-asfixia-al-rio-saldana-en-tolima-3609081",
-   "summary": "La intervención de Cortolima y la Policía dejó al descubierto una devastación ambiental que amenaza el agua de diez municipios.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1f321f28e3b.r_d.800-543-0.jpeg",
-   "date": "2026-12-14T00:05:58+00:00"
+   "source": "infobae",
+   "title": "La llamativa actitud de Wanda Nara durante el bautismo del hijo de Maxi López y Daniela Christiansson",
+   "link": "https://www.infobae.com/teleshow/2026/12/14/la-llamativa-actitud-de-wanda-nara-durante-el-bautismo-del-hijo-de-maxi-lopez-y-daniela-christiansson/",
+   "summary": "Mientras la familia difundía imágenes del momento vivido por Lando, la conductora eligió compartir en sus redes una particular foto",
+   "image": "https://www.infobae.com/resizer/v2/ENYYFLEPEZF7DDJYYOUZ7N4SYI.jpg?auth=cecfaaa1d801a20b9ba9531236532a00b4cfeb55cea7c41369ae7b38da74e5d4&smart=true&width=1980&height=1090",
+   "date": "2026-12-14T10:48:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "Marie-Chantal y Pablo de Grecia, dos turistas en Sevilla: sus planes con amigos antes de una boda de la alta sociedad",
-   "link": "https://www.infobae.com/espana/2026/12/14/marie-chantal-y-pablo-de-grecia-dos-turistas-en-sevilla-sus-planes-con-amigos-antes-de-una-boda-de-la-alta-sociedad/",
-   "summary": "El matrimonio aprovechó su estancia en la capital andaluza para visitar algunos de sus rincones más emblemáticos y reencontrarse con amigos",
-   "image": "https://www.infobae.com/resizer/v2/RWBOEIUXKRGM3H7JT2VFE5JOI4.jpg?auth=dcb6e6d7fc0ae5689f40d2bb83f291d3e1fe19b78cf60f6d3cf6851891547b5b&smart=true&width=1537&height=864",
-   "date": "2026-12-14T08:06:47+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "España fuerza en Bruselas aplazar el debate sobre Venezuela y frena la decisión sobre sanciones a Delcy Rodríguez",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/14/espana-fuerza-en-bruselas-aplazar-el-debate-sobre-venezuela-y-frena-la-decision-sobre-sanciones-a-delcy-rodriguez/",
+   "title": "El nuevo álbum de Astérix, firmado por Fabcaro y Didier Conrad, se publicará el 28 de octubre de 2027",
+   "link": "https://www.infobae.com/america/agencias/2026/12/14/el-nuevo-album-de-asterix-firmado-por-fabcaro-y-didier-conrad-se-publicara-el-28-de-octubre-de-2027/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/LWCVJMH47FBQRCNBII3J4T3JQQ.jpg?auth=7afb95939c33e1543493817dc95f84ce628fd5bf6300704e168c429ca6747672&smart=true&width=1600&height=1067",
-   "date": "2026-12-14T08:02:08+00:00"
+   "image": "https://www.infobae.com/resizer/v2/FFC4NP4FOFGY3AKAA5J7KGSWLI.jpg?auth=13370eef6bae967ead66a3fdc250d662330f366f9732665c45ba0fdd913d5202&smart=true&width=1920&height=1280",
+   "date": "2026-12-14T10:47:56+00:00"
   },
   {
    "source": "infobae",
-   "title": "Illa llama a preservar el \"optimismo\" con el que Maragall defendió una \"Cataluña abierta\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/14/illa-llama-a-preservar-el-optimismo-con-el-que-maragall-defendio-una-cataluna-abierta/",
+   "title": "Ciudad Rodrigo (Salamanca) gana el concurso de iluminación navideña de Ferrero Rocher y supera a Cazorla (Jaén)",
+   "link": "https://www.infobae.com/america/agencias/2026/12/14/ciudad-rodrigo-salamanca-gana-el-concurso-de-iluminacion-navidena-de-ferrero-rocher-y-supera-a-cazorla-jaen/",
    "summary": "",
-   "image": null,
-   "date": "2026-12-14T08:01:50+00:00"
+   "image": "https://www.infobae.com/resizer/v2/7SKVYQB5R5E4BAZWMYELKAV2RU.jpg?auth=94b1c6834246390dec812bf2afa2f308d4d0c29f55ce4380f55bc40f7a19c6fc&smart=true&width=567&height=368",
+   "date": "2026-12-14T10:47:39+00:00"
   },
   {
    "source": "infobae",
-   "title": "Whatsapp, Instagram y Facebook (Meta) sufren caídas durante horas que afectan a miles de usuarios",
-   "link": "https://www.infobae.com/america/agencias/2026/12/14/whatsapp-instagram-y-facebook-meta-sufren-caidas-durante-horas-que-afectan-a-miles-de-usuarios/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/IF7YWL3PFVHDRL5POUEBJJUU74.jpg?auth=319b20a26704fe66bf244b007da28a0f9186f1614e326e84f18ffc7812914d70&smart=true&width=1920&height=1081",
-   "date": "2026-12-14T08:01:49+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El R.Unido impone sanciones al FSB ruso por un ciberataque al sector energético británico",
-   "link": "https://www.infobae.com/america/agencias/2026/12/14/el-runido-impone-sanciones-al-fsb-ruso-por-un-ciberataque-al-sector-energetico-britanico/",
+   "title": "Junqueras: El recorte del Estatut de Maragall demostró que el camino \"es la independencia\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/14/junqueras-el-recorte-del-estatut-de-maragall-demostro-que-el-camino-es-la-independencia/",
    "summary": "",
    "image": null,
-   "date": "2026-12-14T08:01:33+00:00"
+   "date": "2026-12-14T10:47:35+00:00"
   },
   {
    "source": "infobae",
-   "title": "España fuerza el aplazamiento del debate sobre Venezuela y frena la decisión sobre sanciones a Rodríguez",
-   "link": "https://www.infobae.com/america/agencias/2026/12/14/espana-fuerza-el-aplazamiento-del-debate-sobre-venezuela-y-frena-la-decision-sobre-sanciones-a-rodriguez/",
+   "title": "Detenidos 6 miembros de una red criminal que traficaba droga en casilleros de paquetería en España y Francia",
+   "link": "https://www.infobae.com/america/agencias/2026/12/14/detenidos-6-miembros-de-una-red-criminal-que-traficaba-droga-en-casilleros-de-paqueteria-en-espana-y-francia/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/VUANYYYAOVHC5D4YMNJGLWVR3M.jpg?auth=a5ff23233298c33708db7dfe01a286ef1d56d483713f04144e93840cbedeb21d&smart=true&width=1920&height=1280",
-   "date": "2026-12-14T08:01:32+00:00"
+   "image": "https://www.infobae.com/resizer/v2/DQUU7GKYGVDU7A3LSCCXTL6P3A.jpg?auth=45489c4ca3350c2b33891b147c42502e53a21a543c9d60bb9c84915a8445f542&smart=true&width=1919&height=1012",
+   "date": "2026-12-14T10:47:22+00:00"
   },
   {
    "source": "infobae",
-   "title": "China rechaza las amenazas del uso de la fuerza contra Cuba y reafirma su apoyo a la isla",
-   "link": "https://www.infobae.com/america/agencias/2026/12/14/china-rechaza-las-amenazas-del-uso-de-la-fuerza-contra-cuba-y-reafirma-su-apoyo-a-la-isla/",
+   "title": "María Neira, convencida de ser una candidata \"transversal\" a la OMS para el nuevo Gobierno",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/14/maria-neira-convencida-de-ser-una-candidata-transversal-a-la-oms-para-el-nuevo-gobierno/",
    "summary": "",
    "image": null,
-   "date": "2026-12-14T08:01:16+00:00"
+   "date": "2026-12-14T10:47:19+00:00"
   },
   {
    "source": "infobae",
-   "title": "Muere una persona por un ataque de Rusia contra un tren en la provincia de Dnipropetrovsk, en Ucrania",
-   "link": "https://www.infobae.com/america/agencias/2026/12/14/muere-una-persona-por-un-ataque-de-rusia-contra-un-tren-en-la-provincia-de-dnipropetrovsk-en-ucrania/",
+   "title": "Los números finales de una elección récord en Independiente: la lista de los comicios más importantes en el fútbol argentino",
+   "link": "https://www.infobae.com/deportes/2026/12/14/los-numeros-finales-de-una-eleccion-record-en-independiente-la-lista-de-los-comicios-mas-importantes-en-el-futbol-argentino/",
+   "summary": "23.182 socios de los 62.698 habilitados protagonizaron una votación sin precedentes para consagrar a Luciano Nakis como presidente con el 49.1%",
+   "image": "https://www.infobae.com/resizer/v2/E4LDPUAWQ5HTZJ6JZXMV7DDXXU.jpg?auth=7e031906838ca2bf366875ef683546e4013ba2f35afee42699389568bea89d79&smart=true&width=2000&height=1333",
+   "date": "2026-12-14T10:47:15+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El Gobierno aprobará mañana la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
+   "link": "https://www.infobae.com/america/agencias/2026/12/14/el-gobierno-aprobara-manana-la-subida-de-las-pensiones-para-2027-coincidiendo-con-el-dato-definitivo-del-ipc/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/PCQUOEZDPRH6DEZDMBJEU2A6JE.jpg?auth=a510c8d93b0a1afc4e59d11cb80df85a01d82322e8d01dc35fe5fd7b28c07428&smart=true&width=1920&height=1280",
-   "date": "2026-12-14T08:01:14+00:00"
+   "image": "https://www.infobae.com/resizer/v2/7GOLUBXP3ZDJHGRG3NR3B6NLXU.jpg?auth=c6164a25225f7c5cb9cd6f4e1f39def4f6950c258dfec5f6eceb70725ed1cd5a&smart=true&width=1920&height=1279",
+   "date": "2026-12-14T10:47:05+00:00"
   }
  ]
 }
