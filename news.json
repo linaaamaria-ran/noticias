@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:44:09.744947+00:00",
+ "generated_at": "2026-12-18T10:41:24.088915+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,38 @@
  "items": [
   {
    "source": "semana",
+   "title": "Primicia: Angie Rodríguez está protegida en Estados Unidos, donde declara contra Gustavo Petro, confirman fuentes en ese país",
+   "link": "https://www.semana.com/nacion/articulo/primicia-angie-rodriguez-esta-protegida-en-estados-unidos-donde-declara-contra-gustavo-petro-confirman-fuentes-en-ese-pais/202643/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OIPRGCLKNJF4DFRYSZOJ22A52Y.jpg?auth=ddb365a033e0bc65a0ea1bc207c182d99a0b6cec2d6a967a49e45c82e027bda3&smart=true&width=1000&height=530",
+   "date": "2026-12-18T10:37:43+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Tras el anuncio del acuerdo entre EE. UU. y Colombia, ¿cuál es la preocupación de algunos gremios?",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/tras-el-anuncio-del-acuerdo-entre-ee-uu-y-colombia-cual-es-la-preocupacion-de-algunos-gremios/202634/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/Z4PP3N5VL5HMJETQXRYW6CQMKQ.jpg?auth=789512e61a458d4dcbec518b03b7e22a238126ed1d50bdc7d3fc1c2d66b1fbb3&smart=true&width=2000&height=1125",
+   "date": "2026-12-18T10:12:34+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Hoy, última reunión del año de la Junta Directiva del Banco de la República. ¿Cómo cerrarán 2026 las tasas de interés?",
+   "link": "https://www.semana.com/economia/macroeconomia/articulo/hoy-ultima-reunion-del-ano-de-la-junta-directiva-del-banco-de-la-republica-como-cerraran-2026-las-tasas-de-interes/202636/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MWHVUOBLVVFAPOGZA3QKLQ2HKQ.png?auth=99f3686e06d675531aadbbd5bf9c9a58f6708b6bbf3bcdf9b7053ff9b3af1ba2&smart=true&width=1672&height=941",
+   "date": "2026-12-18T10:09:36+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Pablo Catatumbo recibió ultimátum de la JEP para dar información sobre líderes indígenas desaparecidos en el Pacífico",
+   "link": "https://www.semana.com/nacion/articulo/pablo-catatumbo-recibio-ultimatum-de-la-jep-para-dar-informacion-sobre-lideres-indigenas-desaparecidos-en-el-pacifico/202641/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FTIGJDJMIBAW5BR2X7DLJ23JVY.jpg?auth=2efde5c3d866d824d88ad62dbec075e74511682d342fa0ab8ac78ae9a03dda24&smart=true&width=900&height=599",
+   "date": "2026-12-18T10:05:41+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Colombianos que estaban presos en Venezuela lograron el indulto y cruzan la frontera con Cúcuta",
    "link": "https://www.semana.com/confidenciales/articulo/colombianos-que-estaban-presos-en-venezuela-lograron-el-indulto-y-cruzan-la-frontera-con-cucuta/202633/",
    "summary": "",
@@ -111,38 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TXFJVITTZZEZJIGQ63YCFTRFC4.jpg?auth=6f323fa4d85a100b6d1c5b3ca83d4b4bc0b4a2bf3dd2113d16abcf8b49b9e5ab&smart=true&width=640&height=427",
    "date": "2026-12-18T04:04:40+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Tras señalamientos de la oposición, Congreso certificó que ciberataques no afectaron el debate de la Ley de Rescate",
-   "link": "https://www.semana.com/confidenciales/articulo/tras-senalamientos-de-la-oposicion-congreso-certifico-que-ciberataques-no-afectaron-el-debate-de-la-ley-de-rescate/202606/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4FBUPZK7BRFPJIQBBYZLAS6GXI.jpg?auth=53204a24b120e3204f1b59bb2c3d642a2765ccc2201e92162b2054bfe0657bfe&smart=true&width=1365&height=768",
-   "date": "2026-12-18T04:01:06+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Lotería Super Astro Luna: resultados hoy, 17 de diciembre, del sorteo 8337",
-   "link": "https://www.semana.com/loterias/articulo/loteria-super-astro-luna-resultados-hoy-del-sorteo/202642/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XR4NLL3FFJCW3I37LMRE2DN4CY.png?auth=0d6a466765f72683d131e28f20dcb9b9731f917b4cc66d72f0877ed592d7a658&smart=true&width=1280&height=720",
-   "date": "2026-12-18T03:58:47+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Exmilitar aceptó cargos por el feminicidio de su novia e hijastra de 11 años. Así sucedió en el sur de Bogotá",
-   "link": "https://www.semana.com/nacion/bogota/articulo/exmilitar-acepto-cargos-por-el-feminicidio-de-su-novia-e-hijastra-de-11-anos-asi-sucedio-en-el-sur-de-bogota/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/M7GNOXF7OJHMJKJHPUXGHINWT4.png?auth=5797891d27aa70913e5e1bec5a08a706a33bbaa6ba14f93723b6a8bf17838191&smart=true&width=1640&height=924",
-   "date": "2026-12-18T03:57:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Pese a la alerta de Moody’s, MinHacienda confirma que Colombia conserva el grado de inversión",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/pese-a-la-alerta-de-moodys-minhacienda-confirma-que-colombia-conserva-el-grado-de-inversion/202626/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MIQJPM3BLNFNNAYB2D3DIGIJ3I.png?auth=681cd1f5e4b990302995eb0b8cffc006e2186f663f97b853a4b523d0e779097e&smart=true&width=1280&height=720",
-   "date": "2026-12-18T03:56:26+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Julio González de Buitrago, exchef de Moncloa: “Nochebuena es el único día del año en que no queda nadie de servicio y la familia del presidente cena al estilo bufé”",
-   "link": "https://www.infobae.com/espana/2026/11/25/julio-gonzalez-de-buitrago-exchef-de-moncloa-la-cena-de-navidad-del-gobierno-se-celebra-dos-dias-antes-de-nochebuena-se-sirve-marisco-pavo-faisan-y-cordero/",
-   "summary": "El cocinero Julio González de Buitrago cuenta en su libro cómo se vivía la Navidad desde las cocinas de la casa presidencial",
-   "image": "https://www.infobae.com/resizer/v2/RI3D3XT7XZHMXFKAYMWCRHVVJM.png?auth=96d1e12defc15a1a69507de7132e347803055ac9ebd3cc4f78b1f7dafdf0087c&smart=true&width=1920&height=1080",
-   "date": "2026-12-18T09:36:02+00:00"
+   "title": "Señalan a Sergio Mayer por cierre de canales de YouTube mientras impulsa ley para regular redes sociales",
+   "link": "https://www.infobae.com/mexico/2026/12/18/senalan-a-sergio-mayer-por-cierre-de-canales-de-youtube-mientras-impulsa-ley-para-regular-redes-sociales/",
+   "summary": "El diputado federal rechazó promover la censura, tras ser acusado por el paparazzi Arturo Gallegos de hacer múltiples reportes que derivaron en el cierre de espacio",
+   "image": "https://www.infobae.com/resizer/v2/MQV7ROYGXBFRVBYYGLRGYZTOUQ.jpg?auth=c3e2edaa10859fb241ac2bc0ce76f0ec0a020f7f5fd6c63f111e2c2624d31a7a&smart=true&width=1920&height=1080",
+   "date": "2026-12-18T10:37:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "Abneer Robles revela por qué dejó ‘La Manada’ y su cercanía con Laura Spoya: “Nos hundiste a todos”",
-   "link": "https://www.infobae.com/peru/2026/12/18/abneer-robles-revela-por-que-dejo-la-manada-y-su-cercania-con-laura-spoya-nos-hundiste-a-todos/",
-   "summary": "El productor recordó ante Magaly Medina que el espacio de streaming estaba por sumar cuatro marcas cuando las imágenes del yate reavivaron la polémica y golpearon sus planes comerciales en curso",
-   "image": "https://www.infobae.com/resizer/v2/R4BBATL2F5HYJL4TZB7HKYQQLE.png?auth=9f30c2902add3ef7170110afc572720a103e938f8cf1784d0d1f47a3dc6e4b21&smart=true&width=2752&height=1536",
-   "date": "2026-12-18T09:34:35+00:00"
+   "title": "El plan de los Milei para 2027: de \"pintar el país\" a ponerle “apenas un poco de violeta” a las provincias",
+   "link": "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/",
+   "summary": "En función de cómo prosperen las negociaciones a lo largo y a lo ancho de Argentina, Karina Milei podría bajar candidatos propios en entre siete y doce provincias. Por otro lado, el interrogante sobre qué sucederá en la provincia de Buenos Aires y cómo jugará el peronismo",
+   "image": "https://www.infobae.com/resizer/v2/W5IS3S5FVVAXNIR74YBWF65JZE.JPG?auth=b7d2b6f2f8d27c69c00d265e773085578cbb3a6bd3584bc5b7608ae6da6a8b23&smart=true&width=2756&height=1866",
+   "date": "2026-12-18T10:35:56+00:00"
   },
   {
    "source": "infobae",
-   "title": "Arqueólogos descubren en Pompeya, Italia, un pozo negro con 220 litros de desechos que podría reconstruir la vida cotidiana romana",
-   "link": "https://www.infobae.com/america/ciencia-america/2026/12/18/arqueologos-descubren-en-pompeya-un-pozo-negro-con-220-litros-de-desechos-que-podria-reconstruir-la-vida-cotidiana-romana/",
-   "summary": "El material, sellado desde la erupción del Vesubio en 79 d.C., procede de la Casa de la reina Carolina y conserva restos que permiten estudiar hábitos domésticos romanos con detalle inusual",
-   "image": "https://www.infobae.com/resizer/v2/B6C6DYDM2BDXTMIGDHNBKZEBZY.png?auth=0cf6c73ea3e244d65c369546cbf0d2318abf6ad12772a3b6f90deffa56318bec&smart=true&width=840&height=473",
-   "date": "2026-12-18T09:32:36+00:00"
+   "title": "El mito de Carlos III y la llegada del Belén a España: la costumbre viajó antes en los barcos de los virreyes y se instaló en los conventos",
+   "link": "https://www.infobae.com/espana/2026/12/18/el-mito-de-carlos-iii-y-la-llegada-del-belen-a-espana-la-costumbre-viajo-antes-en-los-barcos-de-los-virreyes-y-se-instalo-en-los-conventos/",
+   "summary": "Varios estudios de universidades españolas documentan ‘nacimientos’ previos en Mallorca y Navarra. La contribución del monarca fue consolidar una costumbre ya arraigada en parte del territorio",
+   "image": "https://www.infobae.com/resizer/v2/DAJJMFTIPZAXNLU4GMXRHMRS7I.jpg?auth=bc8750ddc1c882dd71c16fe1cee80193e8e514b3bb1358ed7a11657a2330c383&smart=true&width=1920&height=1284",
+   "date": "2026-12-18T10:35:29+00:00"
   },
   {
    "source": "infobae",
-   "title": "Pedraz investiga presuntas irregularidades por la Ley de Nietos en el consulado de México",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/18/pedraz-investiga-presuntas-irregularidades-por-la-ley-de-nietos-en-el-consulado-de-mexico/",
+   "title": "Torrelavega, ciudad natal de Óscar Freire, también le retirará todos los honores",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/18/torrelavega-ciudad-natal-de-oscar-freire-tambien-le-retirara-todos-los-honores/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T09:32:27+00:00"
+   "date": "2026-12-18T10:34:01+00:00"
   },
   {
    "source": "infobae",
-   "title": "Buscando el bienestar en pacientes de esclerosis múltiple: del ejercicio al mindfulness",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/18/buscando-el-bienestar-en-pacientes-de-esclerosis-multiple-del-ejercicio-al-mindfulness/",
+   "title": "Azcón dice que su prioridad ante Feijóo será \"que no mueran aragoneses\" al coger un AVE",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/18/azcon-dice-que-su-prioridad-ante-feijoo-sera-que-no-mueran-aragoneses-al-coger-un-ave/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T09:32:10+00:00"
+   "date": "2026-12-18T10:33:45+00:00"
   },
   {
    "source": "infobae",
-   "title": "España suma 109 millones de pasajeros aéreos extranjeros hasta noviembre y enfila récord",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/18/espana-suma-109-millones-de-pasajeros-aereos-extranjeros-hasta-noviembre-y-enfila-record/",
+   "title": "La firma de hipotecas cae casi un 20 % en octubre, su mayor descenso desde mayo de 2024",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/18/la-firma-de-hipotecas-cae-casi-un-20-en-octubre-su-mayor-descenso-desde-mayo-de-2024/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T09:31:54+00:00"
+   "date": "2026-12-18T10:33:29+00:00"
   },
   {
    "source": "infobae",
-   "title": "Saiz dice, sobre el indulto a García Ortiz, que el Gobierno no ha cambiado de opinión con la condena: \"Ya he contestado\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/18/saiz-dice-sobre-el-indulto-a-garcia-ortiz-que-el-gobierno-no-ha-cambiado-de-opinion-con-la-condena-ya-he-contestado/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/FE4YEXLBN5ECVPJJZXLI7BJK3Y.jpg?auth=03f1b178b5610b6c8947ef1a761eaba902db120e1e5b6cfe460b64a366bb567f&smart=true&width=1600&height=1067",
-   "date": "2026-12-18T09:31:48+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El PSOE exige a Feijóo que aclare qué \"va a concederle\" a Abascal para gobernar",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/18/el-psoe-exige-a-feijoo-que-aclare-que-va-a-concederle-a-abascal-para-gobernar/",
+   "title": "El Guggenheim presenta una maqueta de una obra de Cristina Iglesias para personas ciegas",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/18/el-guggenheim-presenta-una-maqueta-de-una-obra-de-cristina-iglesias-para-personas-ciegas/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T09:31:37+00:00"
+   "date": "2026-12-18T10:33:12+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Magaly Medina revela que María Pía Copello sí pensó en embarazarse nuevamente y recuerda cómo vivió su decisión: “Estaba entusiasmada”",
+   "link": "https://www.infobae.com/peru/2026/12/18/magaly-medina-revela-que-maria-pia-copello-si-penso-en-embarazarse-nuevamente-y-recuerda-como-vivio-su-decision-estaba-entusiasmada/",
+   "summary": "La conductora reveló a Magaly Medina que conversó con su médico tras evaluar ampliar la familia junto a Samuel Dyer, pero priorizó la crianza de sus tres adolescentes en esta etapa",
+   "image": "https://www.infobae.com/resizer/v2/ENLRC5P6MJFNRA4VQLISDHIYY4.jpg?auth=e595a928df096af62235e447e4a13d18511292e1e4d2e857786a5cfc40fdf30d&smart=true&width=1076&height=600",
+   "date": "2026-12-18T10:33:11+00:00"
   }
  ]
 }
