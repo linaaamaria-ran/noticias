@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:52:38.516207+00:00",
+ "generated_at": "2026-12-18T07:58:45.003886+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,6 +146,22 @@
   },
   {
    "source": "eltiempo",
+   "title": "Pico y placa en Cali para el viernes 18 de diciembre de 2026: estos son los carros que no pueden circular",
+   "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-el-viernes-18-de-diciembre-de-2026-estos-son-los-carros-que-no-pueden-circular-3610082",
+   "summary": "La restricción estará vigente durante 13 horas. Consulte las placas que no podrán circular este viernes y las sanciones.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/31/6659de57180ec.r_d.475-237-0.png",
+   "date": "2026-12-18T07:32:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Medellín para el viernes 18 de diciembre de 2026: restricciones para carros, motos y taxis",
+   "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-viernes-18-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610080",
+   "summary": "Conozca las placas restringidas este viernes en Medellín, los horarios para cada vehículo y las sanciones por incumplir la medida.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/11/14/6735f51c669fa.r_d.90-292-0.png",
+   "date": "2026-12-18T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
    "title": "Joven murió arrollado cuando iba a trabajar en Tenjo: familia denuncia que el implicado sería un alto funcionario de la Alcaldía y pide investigación",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/joven-murio-arrollado-cuando-iba-a-trabajar-en-tenjo-familia-denuncia-que-el-implicado-seria-un-alto-funcionario-de-la-alcaldia-y-pide-investigacion-3610258",
    "summary": "Diego Medina fue embestido el 8 de diciembre por un carro que huyó. Su hermano exige a la Fiscalía identificar al conductor.",
@@ -178,14 +194,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "Atacan con drones explosivos y ráfagas de fusil la estación de Policía de Mercaderes, Cauca: el hospital local sufrió daños",
-   "link": "https://www.eltiempo.com/colombia/cali/atacan-con-drones-explosivos-y-rafagas-de-fusil-la-estacion-de-policia-de-mercaderes-cauca-el-hospital-local-sufrio-afectaciones-3610194",
-   "summary": "Hacia las 2:45 p. m. de este 17 de diciembre, desconocidos lanzaron dos artefactos explosivos y dispararon ráfagas de fusil.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b20b394d74de.r_d.955-589-0.png",
-   "date": "2026-12-17T23:01:45+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Tumaco y el sur del Pacífico tendrían mareas de hasta 3,88 metros entre el 25 y el 27 de diciembre, según advirtió el meteorólogo Max Henríquez",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/tumaco-y-el-sur-del-pacifico-tendrian-mareas-de-hasta-3-88-metros-entre-el-25-y-el-27-de-diciembre-segun-advirtio-el-meteorologo-max-henriquez-3610211",
    "summary": "La coincidencia del fenómeno de El Niño con la luna llena y el perigeo elevaría el nivel del océano en la costa nariñense en la madrugada y la noche.",
@@ -201,76 +209,68 @@
    "date": "2026-12-17T22:20:29+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Duro golpe contra el 'Clan del Golfo', 'Costeños' y 'Pepes' en Barranquilla y su área metropolitana: 47 capturados, 24 armas y $55 millones incautados",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/duro-golpe-contra-el-clan-del-golfo-costenos-y-pepes-en-barranquilla-y-su-area-metropolitana-47-capturados-24-armas-y-55-millones-incautados-3610201",
-   "summary": "Fueron 50 allanamientos realizados en Barranquilla, Soledad y Malambo donde las autoridades intervinieron cuatro estructuras criminales.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/17/6b245e84af7d4.jpeg",
-   "date": "2026-12-17T22:10:00+00:00"
+   "source": "infobae",
+   "title": "¿Por qué EEUU elige Argentina para un acuerdo tecnológico?",
+   "link": "https://www.infobae.com/opinion/2026/12/18/por-que-eeuu-elige-argentina-para-un-acuerdo-tecnologico/",
+   "summary": "El entendimiento, suscripto este lunes, contempla cooperación en inteligencia artificial, energía nuclear, minerales críticos, espacio y redes 5G y 6G, según los detalles difundidos durante el encuentro internacional celebrado en Florida",
+   "image": "https://www.infobae.com/resizer/v2/3BNULNX64RAL7F5LVXTAASO2MM.png?auth=ea457fdb0fb723e42430d0203f76ccf6876c614a84d288b37b236ff20e1a012b&smart=true&width=2752&height=1536",
+   "date": "2026-12-18T07:56:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Senado aprueba con modificaciones el Presupuesto 2027, que vuelve a la Cámara de Diputados",
-   "link": "https://www.infobae.com/america/agencias/2026/12/18/el-senado-aprueba-con-modificaciones-el-presupuesto-2027-que-vuelve-a-la-camara-de-diputados/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/J5YXRMZ2URGYXPHEODN5QASW3I.jpg?auth=becf2b041a2b35501fafac3630eb63273837b5ca035a2992b9974a67fa896d11&smart=true&width=1920&height=1280",
-   "date": "2026-12-18T06:45:57+00:00"
+   "title": "Un bombero baleó en el pecho a un vecino por orinar en el frente de su casa en Lanús",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/18/un-bombero-baleo-en-el-pecho-a-un-vecino-por-orinar-en-el-frente-de-su-casa-en-lanus/",
+   "summary": "La víctima, de 30 años, tuvo que ser operada de urgencia en el Hospital Evita. El acusado fue identificado como un integrante de la Policía de la Ciudad",
+   "image": "https://www.infobae.com/resizer/v2/XGDWMUWJQ5HBLCH3ZHZJKAB6VU.jpg?auth=2abaaced7258b58f77c136877586f8432372eafd15e24a9c766a1dc9a256e0a0&smart=true&width=1980&height=1080",
+   "date": "2026-12-18T07:54:17+00:00"
   },
   {
    "source": "infobae",
-   "title": "Al menos tres muertos y ocho heridos en Lugansk por un ataque ucraniano a un monovolumen",
-   "link": "https://www.infobae.com/america/agencias/2026/12/18/al-menos-tres-muertos-y-ocho-heridos-en-lugansk-por-un-ataque-ucraniano-a-un-monovolumen/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-18T06:45:52+00:00"
+   "title": "Acusan de tongo a ‘GH VIP 9’ tras la expulsión de Gianmarco Onestini: “¿Os creéis que la audiencia es tonta?”",
+   "link": "https://www.infobae.com/espana/2026/12/18/acusan-de-tongo-a-gh-vip-9-tras-la-expulsion-de-gianmarco-onestini-os-creeis-que-la-audiencia-es-tonta/",
+   "summary": "La salida del italiano frente a Lía Romero ha desatado una oleada de críticas en redes sociales, mientras el concursante ha cuestionado su marcha",
+   "image": "https://www.infobae.com/resizer/v2/I543IB5X4NATNNWCBBQAFV6DYU.png?auth=42bb6a9bd4a1b1ec142668ffb7e98372e2f44e023c938eef4ee6816fb5652845&smart=true&width=1472&height=812",
+   "date": "2026-12-18T07:53:39+00:00"
   },
   {
    "source": "infobae",
-   "title": "Al menos tres muertos y ocho heridos en un ataque contra un minibús en la región prorrusa de Lugansk",
-   "link": "https://www.infobae.com/america/agencias/2026/12/18/al-menos-tres-muertos-y-ocho-heridos-en-un-ataque-contra-un-minibus-en-la-region-prorrusa-de-lugansk/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/TDPLVDLPNBGHRO5F6QM6ISGE5Y.jpg?auth=28c2b628932d852af6d037cb7a9f465dc93843332f0047350eecc39d61137c9b&smart=true&width=864&height=576",
-   "date": "2026-12-18T06:45:39+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Del cine a la meditación: cines chinos buscan reinventarse tras el desplome de la taquilla",
-   "link": "https://www.infobae.com/america/agencias/2026/12/18/del-cine-a-la-meditacion-cines-chinos-buscan-reinventarse-tras-el-desplome-de-la-taquilla/",
+   "title": "'Si fuese tu hijo', un libro sobre niños refugiados y escuelas que salvan vidas",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/18/si-fuese-tu-hijo-un-libro-sobre-ninos-refugiados-y-escuelas-que-salvan-vidas/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T06:45:36+00:00"
+   "date": "2026-12-18T07:46:20+00:00"
   },
   {
    "source": "infobae",
-   "title": "Zelenski denuncia en una reunión con Modi el bloqueo ruso a las exportaciones de alimentos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/18/zelenski-denuncia-en-una-reunion-con-modi-el-bloqueo-ruso-a-las-exportaciones-de-alimentos/",
+   "title": "Macron convoca un consejo de defensa ante el riesgo de disturbios este sábado en Francia",
+   "link": "https://www.infobae.com/america/agencias/2026/12/18/macron-convoca-un-consejo-de-defensa-ante-el-riesgo-de-disturbios-este-sabado-en-francia/",
    "summary": "",
    "image": null,
-   "date": "2026-12-18T06:45:19+00:00"
+   "date": "2026-12-18T07:45:55+00:00"
   },
   {
    "source": "infobae",
-   "title": "80.000 bolas de Navidad y un millón de luces: así se transforma el histórico parque Tivoli",
-   "link": "https://www.infobae.com/espana/viajes/2026/12/18/80000-bolas-de-navidad-y-un-millon-de-luces-asi-se-transforma-el-historico-parque-tivoli/",
-   "summary": "El parque Tivoli de Copenhague, uno de los más antiguos del mundo, se convierte cada invierno en un pueblo navideño escandinavo con luces, música y espectáculos sobre el agua",
-   "image": "https://www.infobae.com/resizer/v2/6FBWAKWSVNC7VKZZOIYA7SJY4I.webp?auth=f62b1350de7a8c7e887fd4d05e72f3829de26da301b6df9b225a21782b27bda8&smart=true&width=960&height=720",
-   "date": "2026-12-18T06:44:00+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "La historia del turrón, el dulce que nació en un tratado de medicina y que hoy sabe a chocolate, pistacho y hasta a huevo frito",
-   "link": "https://www.infobae.com/espana/2026/12/18/la-historia-del-turron-el-dulce-que-nacio-en-un-tratado-de-medicina-y-que-hoy-sabe-a-chocolate-pistacho-y-hasta-a-huevo-frito/",
-   "summary": "Este postre, nacido de la fusión de miel y frutos secos, tiene su origen en el mundo árabe, y se enraizó especialmente en el Levante",
-   "image": "https://www.infobae.com/resizer/v2/VOXBUXBN4NDE3NV5MHHVBFJA5I.jpg?auth=84b94bda5b5fc6a8d5fa9e60d8b4e45612acefefc515d0a5f901467dbe89742b&smart=true&width=5568&height=3132",
-   "date": "2026-12-18T06:43:58+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "‘El Nieto Manuel’, el documental que ha lanzado la carrera del músico Manuel Navas: un proyecto en el que se mezcla las canciones con la memoria personal",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/18/el-nieto-manuel-el-documental-que-ha-lanzado-la-carrera-del-musico-manuel-navas-un-proyecto-en-el-que-se-mezcla-las-canciones-con-la-memoria-personal/",
+   "title": "Milei presume de que la economía argentina \"continúa creciendo\" un día después de entrar en recesión técnica",
+   "link": "https://www.infobae.com/america/agencias/2026/12/18/milei-presume-de-que-la-economia-argentina-continua-creciendo-un-dia-despues-de-entrar-en-recesion-tecnica/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/PF2LSAAYPZHXHJ4AF72CF256JE.jpg?auth=a0a8f95d3c540b04a691f35c9f241d3a84cb471a382405fd5e7265c33d429580&smart=true&width=1280&height=843",
-   "date": "2026-12-18T06:43:56+00:00"
+   "image": "https://www.infobae.com/resizer/v2/GT7GHH3SUBBEVBHAMYHZGBP674.jpg?auth=b8ef80891d77c202a4da05e122fbfe6caed704f1d6d533f6ede80607aeb9f699&smart=true&width=1920&height=1280",
+   "date": "2026-12-18T07:45:50+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Catar afirma que continúa su mediación entre EEUU e Irán para \"superar las diferencias\"",
+   "link": "https://www.infobae.com/america/agencias/2026/12/18/catar-afirma-que-continua-su-mediacion-entre-eeuu-e-iran-para-superar-las-diferencias/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-18T07:45:39+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Lluvia, nieve, viento y olas ponen hoy en aviso a la mayor parte de España, con A Coruña en nivel naranja",
+   "link": "https://www.infobae.com/america/agencias/2026/12/18/lluvia-nieve-viento-y-olas-ponen-hoy-en-aviso-a-la-mayor-parte-de-espana-con-a-coruna-en-nivel-naranja/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/LLDJMZRX4NEKDL5AGERDLJTLBY.jpg?auth=c61cfd5a4e284b41eaae936336d594d964cb06346b6f762f8a03855267a8663f&smart=true&width=1920&height=1280",
+   "date": "2026-12-18T07:45:32+00:00"
   }
  ]
 }
