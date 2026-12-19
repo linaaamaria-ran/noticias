@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:29:16.575048+00:00",
+ "generated_at": "2026-12-19T15:29:44.867037+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,54 @@
  "items": [
   {
    "source": "semana",
+   "title": "Presidente De La Espriella entregó balance del Plan Buenaventura Segura e impartió nueva orden",
+   "link": "https://www.semana.com/nacion/articulo/presidente-de-la-espriella-entrego-balance-del-plan-buenaventura-segura-e-impartio-nueva-orden/202653/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/22WQ2RA7F5DAHEK6Q2CQCLIOQ4.jpg?auth=170330102222aef3ccceed39be7a9b98b2b591faceb5f9ed12b97b3789a6ff87&smart=true&width=2000&height=1000",
+   "date": "2026-12-19T15:08:53+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Partido de las Estrellas: fecha, hora y estadio para el duelo estelar de James vs. Rodallega",
+   "link": "https://www.semana.com/deportes/articulo/partido-de-las-estrellas-fecha-hora-y-estadio-para-el-duelo-estelar-de-james-vs-rodallega/202644/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/2CMZPBHG5VD3PMZORQLWJ6FG6A.jpg?auth=1e108cfb89e0acffc3106a177aff1b81b6d36fa1799b9ee2990fcc5ff2621ac9&smart=true&width=1280&height=720",
+   "date": "2026-12-19T15:06:44+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Senador Alex Flórez de nuevo en líos; expareja le reclama el pago del colegio de su hijo: “Lástima tener que recurrir a esto”",
+   "link": "https://www.semana.com/politica/articulo/senador-alex-florez-de-nuevo-en-lios-expareja-le-reclama-el-pago-del-colegio-de-su-hijo-lastima-tener-que-recurrir-a-esto/202633/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/G6T6IQWNENEVHMP4KJFXDYOH3E.JPG?auth=1a6c3df4a9b0b7d306558dadce5d494112170c1716f525c1ecd49080f4b5bf92&smart=true&width=4861&height=3232",
+   "date": "2026-12-19T14:53:33+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Luz Stella Murgas reconoció gestión tras lograr que US$2.100 millones en exportaciones se lleven a EE. UU. sin arancel",
+   "link": "https://www.semana.com/economia/empresas/articulo/luz-stella-murgas-reconocio-gestion-tras-lograr-que-us2100-millones-en-exportaciones-se-lleven-a-ee-uu-sin-arancel/202606/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/T7GF3KNOIBGLVHFDG4RJY6CSZ4.jpg?auth=e476f96ec776878f7d8d2eab3603ae4e094fe4674d89d63dd2d39baecf34202e&smart=true&width=1280&height=720",
+   "date": "2026-12-19T14:45:06+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Lula le promete prótesis a una mujer en vivo y su respuesta se volvió viral: “En el 2025 me dijiste lo mismo”",
+   "link": "https://www.semana.com/mundo/articulo/lula-le-promete-protesis-a-una-mujer-en-vivo-y-su-respuesta-se-volvio-viral-en-el-2025-me-dijiste-lo-mismo/202621/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/UGYGSS36XZC7ZFTLYH7J276MEQ.jpg?auth=5bd4389c9103cc5dca3d6a9b6355317dad8417d13131ca68faee984e2a883908&smart=true&width=1024&height=682",
+   "date": "2026-12-19T14:35:21+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "“Me cautiva la inteligencia”: Felipe Zuleta habló de la pareja ideal y terminó reconociendo virtud de Gustavo Petro",
+   "link": "https://www.semana.com/gente/articulo/me-cautiva-la-inteligencia-felipe-zuleta-hablo-de-la-pareja-ideal-y-termino-reconociendo-virtud-de-gustavo-petro/202636/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SE4DTTVRSZAABENF2ONMDNZXLY.jpg?auth=b10741d3a2294e90b903630eca873ff5bf63e17b86c0cb91f3a4560765bc361d&smart=true&width=1280&height=720",
+   "date": "2026-12-19T14:28:52+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Policía se llevó tremenda sorpresa con lo que encontró en una piñatería de Bogotá: se encendieron las alarmas",
    "link": "https://www.semana.com/nacion/articulo/policia-se-llevo-tremenda-sorpresa-con-lo-que-encontro-en-una-pinateria-de-bogota-se-encendieron-las-alarmas/202643/",
    "summary": "",
@@ -97,52 +145,20 @@
    "date": "2026-12-19T14:00:00+00:00"
   },
   {
-   "source": "semana",
-   "title": "Médico Camilo Prieto le responde a Gustavo Petro por cifras de desnutrición en La Guajira que señalan al gobierno De La Espriella",
-   "link": "https://www.semana.com/nacion/articulo/medico-camilo-prieto-le-responde-a-gustavo-petro-por-cifras-de-desnutricion-en-la-guajira-que-senalan-al-gobierno-de-abelardo/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KVDREWMZ3JG43AQJ2VEBLEEHJU.jpg?auth=0946d65bf99c9d2e745cf8834c5fef492e5d72765c8ffc198e4c204ccadafd5b&smart=true&width=3264&height=1972",
-   "date": "2026-12-19T13:55:00+00:00"
+   "source": "eltiempo",
+   "title": "¿Qué le sucedió a Marly, la niña indígena de 2 años desaparecida en Dabeiba, Antioquia? Fue encontrada sin vida en un río",
+   "link": "https://www.eltiempo.com/colombia/medellin/que-le-sucedio-a-marly-la-nina-indigena-de-2-anos-desaparecida-en-dabeiba-antioquia-fue-encontrada-sin-vida-en-un-rio-3610615",
+   "summary": "El cuerpo de la niña vista por última vez el pasado 14 de diciembre en el sector La Coquera, fue hallado en un afluente.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/10/20/6715c489b6d4f.r_d.866-325-0.jpeg",
+   "date": "2026-12-19T15:09:39+00:00"
   },
   {
-   "source": "semana",
-   "title": "Luis Díaz reaccionó a su gol contra Werder Bremen: habló sobre la crisis del Bayern Múnich",
-   "link": "https://www.semana.com/deportes/articulo/luis-diaz-reacciono-a-su-gol-contra-werder-bremen-hablo-sobre-la-crisis-del-bayern-munich/202627/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/M6VMK627MVCYNM3F7SSBC7PMJE.jpg?auth=0a9c0b8115932bd7645804a75e63af5fff89ac3586e8e3c7deb29ed3fc6525b0&smart=true&width=1280&height=720",
-   "date": "2026-12-19T13:53:27+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Suben a 17 los migrantes muertos tras naufragio en la isla italiana de Lampedusa",
-   "link": "https://www.semana.com/mundo/articulo/suben-a-17-los-migrantes-muertos-tras-naufragio-en-la-isla-italiana-de-lampedusa/202628/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CWINUUDEK5GTJBCI3HGD23I2Z4.jpg?auth=c51a34e9e3389d32367cc0f8b95d7e47c59f6de2a219f68a96e1c1777e7bdadc&smart=true&width=1200&height=800",
-   "date": "2026-12-19T13:29:28+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "El auxilio de transporte, clave en el acuerdo salarial para 2027",
-   "link": "https://www.semana.com/economia/macroeconomia/articulo/el-auxilio-de-transporte-clave-en-el-acuerdo-salarial-para-2027/202626/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IULE4HEZFNENNINYSCEOGO7NPQ.jpg?auth=23cda1e340ffaf77fea0d140b18fad9513a9e0e014dba23ea74b84df4d24c206&smart=true&width=2000&height=1125",
-   "date": "2026-12-19T13:15:21+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Así reaccionó Abelardo De La Espriella a la portada de SEMANA que lo escogió como el personaje del año: “A Dios toda la gloria”",
-   "link": "https://www.semana.com/politica/articulo/asi-reacciono-abelardo-de-la-espriella-a-la-portada-de-semana-que-lo-escogio-como-el-personaje-del-ano-a-dios-toda-la-gloria/202616/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/X736RYNGPZEFNC24KP5AHE7GVI.jpg?auth=5f9207c0a9aa23f86ac69c4489553ce9f47c013393090e2dfd4d14d01d50f1c5&smart=true&width=1280&height=720",
-   "date": "2026-12-19T13:13:02+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "La nueva herramienta de Claude que podría ahorrarle tiempo al escribir correos, mensajes y documentos",
-   "link": "https://www.semana.com/tecnologia/articulo/la-nueva-herramienta-de-claude-que-podria-ahorrarle-tiempo-al-escribir-correos-mensajes-y-documentos/202634/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FHGWAXOYYBA4VECQ7HFR2O2XKA.png?auth=39f6d3ce2b49ed23732dc8d16d7d5f39ec1fb9fe8bd25db2da641ffd3f95d036&smart=true&width=531&height=354",
-   "date": "2026-12-19T13:10:34+00:00"
+   "source": "eltiempo",
+   "title": "Video | Momentos de miedo y zozobra por las llamas y gigantesca cortina de humo en la vía Panamericana tras incineración de tractomula con 9 carros",
+   "link": "https://www.eltiempo.com/colombia/cali/video-momentos-de-miedo-y-zozobra-por-las-llamas-y-gigantesca-cortina-de-humo-en-la-via-panamericana-tras-incineracion-de-tractomula-con-9-carros-3610611",
+   "summary": "Viajeros y motociclistas quedaron atrapados en jurisdicción de Mercaderes, Cauca, mientras hombres armados quemaban la carga y hurtaban otra niñera.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25a554e6c5d.jpeg",
+   "date": "2026-12-19T14:24:13+00:00"
   },
   {
    "source": "eltiempo",
@@ -162,15 +178,7 @@
   },
   {
    "source": "eltiempo",
-   "title": "Video | Momentos de miedo y zozobra por las llamas y gigantesca cortina de humo en la vía Panamericana tras incineración de tractomula con 9 carros",
-   "link": "https://www.eltiempo.com/colombia/cali/video-momentos-de-miedo-y-zozobra-por-las-llamas-y-gigantesca-cortina-de-humo-en-la-via-panamericana-tras-incineracion-de-tractomula-con-9-carros-3610611",
-   "summary": "Viajeros y motociclistas quedaron atrapados en jurisdicción de Mercaderes, Cauca, mientras hombres armados quemaban la carga y hurtaron otra niñera.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25a554e6c5d.jpeg",
-   "date": "2026-12-19T13:59:56+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Minuto a minuto del clima en Colombia este sábado 19 de diciembre: pronósticos del Ideam en Bogotá y otras regiones del país para el fin de semana",
+   "title": "Minuto a minuto del clima en Colombia este sábado 19 de diciembre: Ideam emite alerta roja por sensación térmica elevada en varias regiones del país",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/minuto-a-minuto-del-clima-en-colombia-este-sabado-19-de-diciembre-pronosticos-del-ideam-en-bogota-y-otras-regiones-del-pais-para-el-fin-de-semana-3610600",
    "summary": "El pronóstico para este sábado incluye lluvias en sectores de las regiones Pacífica, Andina y Amazonía.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b2676b985b16.png",
@@ -201,76 +209,68 @@
    "date": "2026-12-19T02:55:28+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Saade busca salir de prisión antes de su cumpleaños: familia de Nancy Mestre pide al Inpec frenar permiso y denuncia millonaria reparación pendiente",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/saade-busca-salir-de-prision-antes-de-su-cumpleanos-familia-de-nancy-mestre-pide-al-inpec-frenar-permiso-y-denuncia-millonaria-reparacion-pendiente-3610543",
-   "summary": "El condenado por el asesinato de la mujer en Barranquilla habría solicitado salir el 23 de diciembre, un día antes de cumplir 64 años.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/04/11/66182116a3109.jpeg",
-   "date": "2026-12-19T02:01:00+00:00"
+   "source": "infobae",
+   "title": "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular junto a Atucha",
+   "link": "https://www.infobae.com/economia/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha/",
+   "summary": "La convocatoria, que será publicada en el Boletín Oficial, exige financiación privada para una planta de entre 200 y 400 megavatios en Lima, Zárate, con apoyo técnico remunerado de la operadora",
+   "image": "https://www.infobae.com/resizer/v2/JKUW54UL4RCV5E3KDGLE3HHETI.jpg?auth=c8289fdc68ed3148d8608e454b34bff554edf9c97a4c36969697895b8695b1f8&smart=true&width=800&height=526",
+   "date": "2026-12-19T15:25:07+00:00"
   },
   {
    "source": "infobae",
-   "title": "EN VIVO | Clima CDMX y resto de México hoy sábado 19 de diciembre: se prevén lluvias intensas y nieve en seis estados",
-   "link": "https://www.infobae.com/mexico/2026/12/19/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-sabado-19-de-diciembre-se-preven-lluvias-intensas-y-nieve-en-seis-estados/",
-   "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-   "image": "https://www.infobae.com/resizer/v2/PZIK2FHP2BE4PLEEOVGIL6PCOI.jpg?auth=732939f6e326ec25ad912e5393216dbea99eb6b311ce109b627b43037ff901e5&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T14:27:06+00:00"
+   "title": "Hallan intacto en Estados Unidos un barco cargado con 2.000 barriles de pólvora hundido en 1880 en el lago Superior",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/19/hallan-intacto-en-estados-unidos-un-barco-cargado-con-2000-barriles-de-polvora-hundido-en-1880-en-el-lago-superior/",
+   "summary": "Una organización que buscaba un avión militar perdido en 1962 topó con la goleta de madera en el fondo del lago, casi 150 años después de su naufragio, con los mástiles erguidos y pintura aún visible en el casco",
+   "image": "https://www.infobae.com/resizer/v2/TA6R7UZ75ZBDPJ2QKBZGJBNBJI.jpg?auth=2a79495872657dfd533f06f976bea22816e7d6d70bb1c7d81019729d3a38ee3f&smart=true&width=620&height=349",
+   "date": "2026-12-19T15:25:04+00:00"
   },
   {
    "source": "infobae",
-   "title": "Final de Al Fondo Hay Sitio: Reyna Pachas reapareció y dos personajes quedaron al borde de la muerte",
-   "link": "https://www.infobae.com/peru/2026/12/19/final-de-al-fondo-hay-sitio-reyna-pachas-reaparecio-y-dos-personajes-quedaron-al-borde-de-la-muerte/",
-   "summary": "La ficción dejó escenas pendientes para su retorno en 2027, con Joel y Jaimito frente a una inesperada ausencia durante el velatorio de su padre",
-   "image": "https://www.infobae.com/resizer/v2/O7DNG572KJFADOYEPD5A2SXDO4.jpg?auth=39f01dacfc6495059ffcae72ad2ad554085200f37add0724557436d41892f5b3&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T14:27:06+00:00"
+   "title": "Hallaron 60 kilos de pólvora ocultos en una piñatería en el centro de Bogotá",
+   "link": "https://www.infobae.com/colombia/2026/12/19/hallaron-60-kilos-de-polvora-ocultos-en-una-pinateria-en-el-centro-de-bogota/",
+   "summary": "Las autoridades impusieron una medida correctiva al administrador del local. La sanción corresponde a una multa general tipo 4, contemplada en el artículo 30, numeral 1, de la Ley 1801 de 2016, por un valor de $933.816",
+   "image": "https://www.infobae.com/resizer/v2/R2DPAIMHHFD35CIDFSXIPRIVSE.jpeg?auth=66b1158ce72fb63f357c158acbc65e0a1bb315e62aeec6b204c01cf04858aa82&smart=true&width=1600&height=1088",
+   "date": "2026-12-19T15:24:45+00:00"
   },
   {
    "source": "infobae",
-   "title": "9 trucos de limpieza que profesionales recomiendan para ahorrar tiempo y esfuerzo",
-   "link": "https://www.infobae.com/tendencias/2026/12/19/9-trucos-de-limpieza-que-profesionales-recomiendan-para-ahorrar-tiempo-y-esfuerzo/",
-   "summary": "Pequeños cambios en el orden, los materiales y la frecuencia permiten mantener los ambientes en condiciones sin extender las tareas cotidianas",
-   "image": "https://www.infobae.com/resizer/v2/7WFL6UAHUVBIFCJBCA4TD7JIYY.png?auth=b43965ebb9e19989d606eaf77a1ac4e5ed1d6a310ec8476d71e59b2bebb9ef7c&smart=true&width=2752&height=1536",
-   "date": "2026-12-19T14:26:47+00:00"
+   "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy sábado 19 de diciembre: cerrada la circulación en Belisario Domínguez",
+   "link": "https://www.infobae.com/mexico/2026/12/19/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-sabado-19-de-diciembre/",
+   "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+   "image": "https://www.infobae.com/resizer/v2/HDMOYILQ3JBA5HERJL55LBVOWY.jpg?auth=34cea349940326c43264bbace8688473fe606f542d2ba4a87d2cbe7ac98fe535&smart=true&width=1920&height=1080",
+   "date": "2026-12-19T15:23:53+00:00"
   },
   {
    "source": "infobae",
-   "title": "Un ciberataque contra la empresa española de paquetería GLS deja expuestos nombres, teléfonos y direcciones de clientes y proveedores",
-   "link": "https://www.infobae.com/espana/2026/12/19/un-ciberataque-contra-la-empresa-espanola-de-paqueteria-gls-deja-expuestos-nombres-telefonos-y-direcciones-de-clientes-y-proveedores/",
-   "summary": "La compañía no ha mencionado en ningún momento que se hayan visto afectadas contraseñas ni información bancaria, y tampoco ha concretado cuántas personas han resultado perjudicadas por la filtración",
-   "image": "https://www.infobae.com/resizer/v2/WMCCZGX64JDT3JSTZHBJEURXYI.jpg?auth=69936b3301a11160806e067854e68c92eb4a79fc755eef44bcd3ebb80608c70e&smart=true&width=1200&height=675",
-   "date": "2026-12-19T14:26:20+00:00"
+   "title": "Un fósil de 30 millones de años hallado en Nueva Zelanda reescribe la historia evolutiva de los delfines",
+   "link": "https://www.infobae.com/america/mundo/2026/12/19/un-fosil-de-30-millones-de-anos-hallado-en-nueva-zelanda-reescribe-la-historia-evolutiva-de-los-delfines/",
+   "summary": "El espécimen, bautizado con un nombre maorí en honor al pueblo indígena de la zona, sitúa a la especie cerca de la base del árbol genealógico de los cetáceos y desafía lo que se sabía sobre su distribución en el Pacífico",
+   "image": "https://www.infobae.com/resizer/v2/TJN5LCZFJJGHVPOVLSYV3R3HPU.png?auth=b73022529411d3c6b4063f56af2eb4d76f225b7344b1dc16ed81ff0e30c2738a&smart=true&width=2752&height=1536",
+   "date": "2026-12-19T15:22:41+00:00"
   },
   {
    "source": "infobae",
-   "title": "Crisis de feminicidios en Tlalpan (CDMX): desaparece estudiante del CCH Sur Akari Yatezi, ahí han hallado asesinadas a varias jóvenes",
-   "link": "https://www.infobae.com/mexico/2026/12/19/crisis-de-feminicidios-en-tlalpan-cdmx-desaparece-estudiante-del-cch-sur-akari-yatezi-ahi-han-hallado-asesinadas-a-varias-jovenes/",
-   "summary": "En sus cuentas de redes el CCH Sur pidió la colaboración del alumnado para obtener información respecto a su desaparición o paradero",
-   "image": "https://www.infobae.com/resizer/v2/ZHUOWOCMQNHD7NLOWSHJMELEWE.jpg?auth=606572b64ddf96f346c8d2f057aabaa00250f6fcbb83b7b38264dd31d6f68213&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T14:26:07+00:00"
+   "title": "Lula prepara cambios en su gabinete para asumir su cuarto mandato como presidente de Brasil",
+   "link": "https://www.infobae.com/america/america-latina/2026/12/19/lula-prepara-cambios-en-su-gabinete-para-asumir-su-cuarto-mandato-como-presidente-de-brasil/",
+   "summary": "El mandatario, que iniciará su nueva gestión el 5 de enero, diseña su próximo equipo de trabajo con una mezcla de confianza política y señales hacia los mercados. El canciller tendría otro destino, según pudo saber Infobae",
+   "image": "https://www.infobae.com/resizer/v2/PNSBJKMAB5EHJKGLTFQMGYSTL4.JPG?auth=9cdd95806e6326f2effab6eea04e2c2b00149e770a2ecd460e4ffb838f7d0aac&smart=true&width=2000&height=1333",
+   "date": "2026-12-19T15:21:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "Nueva ley ambiental en México: colectivos alertan sobre beneficios a empresas y riesgos para los ecosistemas",
-   "link": "https://www.infobae.com/mexico/2026/12/19/nueva-ley-ambiental-en-mexico-colectivos-alertan-sobre-beneficios-a-empresas-y-riesgos-para-los-ecosistemas/",
-   "summary": "Organizaciones ambientalistas denuncian una consulta pública simulada y advierten que el Congreso eliminó disposiciones clave para regular plaguicidas, minería y desarrollos inmobiliarios",
-   "image": "https://www.infobae.com/resizer/v2/IBE3VYDDRJCG5J3XTT4H3UN3MY.jpg?auth=8e77a9a7b1255bc4a15e6c692b9c385ee1ed33fd576de23c2703949121c2ab59&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T14:25:59+00:00"
+   "title": "Una mujer de 34 años da a luz en el portal de su casa en Ciudad Lineal (Madrid): “Tanto la mamá como el bebé están muy bien”",
+   "link": "https://www.infobae.com/espana/2026/12/19/una-mujer-de-34-anos-da-a-luz-en-el-portal-de-su-casa-en-ciudad-lineal-madrid-tanto-la-mama-como-el-bebe-estan-muy-bien/",
+   "summary": "Los sanitarios han completado las últimas maniobras para asistir al nacimiento y ambos han sido trasladados estables al hospital",
+   "image": "https://www.infobae.com/resizer/v2/FAMMRP3MDBASZKFKTYIEQXEUIE.jpg?auth=9c27d55e7310989695c52c5ea809f3281794bf3d7f34c26ebab20d6c90a69537&smart=true&width=2048&height=1536",
+   "date": "2026-12-19T15:18:58+00:00"
   },
   {
    "source": "infobae",
-   "title": "Ni vinagre ni clavo de olor: EsSalud advierte que remedios caseros no protegen contra el zancudo del dengue",
-   "link": "https://www.infobae.com/peru/2026/12/19/ni-vinagre-ni-clavo-de-olor-essalud-advierte-que-remedios-caseros-no-protegen-contra-el-zancudo-del-dengue/",
-   "summary": "En redes sociales circulan consejos que prometen ahuyentar al mosquito transmisor del dengue con ingredientes que suelen encontrarse en casa. EsSalud explicó por qué estos no garantizan protección y qué medidas sí ayudan a prevenir las picaduras.",
-   "image": "https://www.infobae.com/resizer/v2/QWXGTOSO5VFHHHZ3XK6BEDK3VU.jpg?auth=fcda71e5a2eace2b8a3061fe2a598233ca94df2190cdf426728e7c55ae0a1635&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T14:24:57+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Nieve y hasta -15 °C en México hoy 19 de diciembre: lista de estados con heladas severas y lluvias por río atmosférico",
-   "link": "https://www.infobae.com/mexico/2026/12/19/nieve-y-hasta-15-c-en-mexico-hoy-19-de-diciembre-lista-de-estados-con-heladas-severas-y-lluvias-por-rio-atmosferico/",
-   "summary": "En la CDMX las temperaturas mínimas serán de 8 a 10 °C y las máximas alcanzarán entre 22 y 24 °C",
-   "image": "https://www.infobae.com/resizer/v2/TJTH6RSPFFFVBICH7HYT26ZER4.jpg?auth=44334731e3d161fa94d4c953b1edd2aa9fa637672d35dcc6bffb08a4aa139c15&smart=true&width=1920&height=1341",
-   "date": "2026-12-19T14:20:32+00:00"
+   "title": "Once Caldas vs. América - EN VIVO la gran final de la Copa BetPlay: minuto a minuto del partido en Palogrande",
+   "link": "https://www.infobae.com/colombia/deportes/2026/12/19/once-caldas-vs-america-en-vivo-la-gran-final-de-la-copa-betplay-minuto-a-minuto-del-partido-en-palogrande/",
+   "summary": "La \"Mechita\" se llevó la ventaja en el juego de ida disputado en Cali y ahora tendrá que viajar a Manizales para jugar ante un \"Blanco Blanco\" con la necesidad de empatar la serie y la motivación de su gente",
+   "image": "https://www.infobae.com/resizer/v2/AJCQLGOYCZFODIV36B5M22GNI4.jpg?auth=a91e8be4d725a347e16fda3ac334a7975883e82ecdf7e379c4b36f52d0973945&smart=true&width=900&height=601",
+   "date": "2026-12-19T15:17:09+00:00"
   }
  ]
 }
