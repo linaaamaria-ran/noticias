@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:27:47.477909+00:00",
+ "generated_at": "2026-12-19T18:34:46.266298+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,54 @@
  "items": [
   {
    "source": "semana",
+   "title": "Abelardo De La Espriella pide al Inpec que traslade a Sneyder Pinilla a la cárcel de máxima seguridad de Cómbita",
+   "link": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-pide-al-inpec-que-traslade-a-sneyder-pinilla-a-la-carcel-de-maxima-seguridad-de-combita/202605/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FQOG3O35RBFJ3DOWBTHZVDREMU.jpg?auth=cacb0da664982efef292ffa5223c25865d52530f62585d2fddbdb93b783f5e58&smart=true&width=1280&height=720",
+   "date": "2026-12-19T18:29:05+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Alberto Gamero se pronunció sobre el futuro de Rodrigo Ureña y la oferta de Universitario",
+   "link": "https://www.semana.com/deportes/articulo/alberto-gamero-se-pronuncio-sobre-el-futuro-de-rodrigo-urena-y-la-oferta-de-universitario/202608/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CPLMN6443BHF3KGJW7EDG4K4ZA.jpg?auth=625d421cbaba044fdc54591c1a3cb0879fec24c014d822aaa63f444d16759f8c&smart=true&width=1280&height=720",
+   "date": "2026-12-19T18:09:08+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Pronto llegará el eclipse solar más largo, que oscurecerá el día durante varios minutos: fecha, países y hora para verlo",
+   "link": "https://www.semana.com/tecnologia/articulo/pronto-llegara-el-eclipse-solar-mas-largo-que-oscurecera-el-dia-durante-varios-minutos-fecha-paises-y-hora-para-verlo/202616/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6DQUBCVEJBGHFATCQZI6K4UL5Q.jpg?auth=0135b37f92dd1e2014b6a11ac52dcaa3f6ef8e2eeb951e265ea8415135384b0e&smart=true&width=1920&height=1080",
+   "date": "2026-12-19T18:07:16+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Ministerio de Agricultura confirma que acompañará a cultivadores en proceso de adopción de acuerdo recíproco con EE. UU.",
+   "link": "https://www.semana.com/nacion/articulo/ministerio-de-agricultura-confirma-que-acompanara-a-cultivadores-en-proceso-de-adopcion-de-acuerdo-reciproco-con-ee-uu/202651/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/J5KBDYGV5VHYHJOY6EI2NWR4NE.png?auth=4d77acc777c9e5ae6e0484e8de05e0f3f4f6ab083bb0915936f6b7bed938b160&smart=true&width=402&height=226",
+   "date": "2026-12-19T18:02:51+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "El apodo que le puso Hugo Rodallega a Pablo Repetto, a pesar de salir campeones con Santa Fe",
+   "link": "https://www.semana.com/deportes/articulo/el-apodo-que-le-puso-hugo-rodallega-a-pablo-repetto-a-pesar-de-salir-campeones-con-santa-fe/202634/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MJU2U5WIPBBGFN5O6R7FXQYNCU.jpg?auth=0c611e9c262a40965b809c513ab63acaef4b668745a6d8e69b14a8b70debaac9&smart=true&width=900&height=600",
+   "date": "2026-12-19T17:57:34+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Jarlan Barrera sale del Real Cartagena y este sería su nuevo equipo: “Tiene un preacuerdo”",
+   "link": "https://www.semana.com/deportes/articulo/jarlan-barrera-sale-del-real-cartagena-y-este-seria-su-nuevo-equipo-tiene-un-preacuerdo/202627/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MLYZALN5AVHM5B53C5L45ZMGUE.jpg?auth=e2e62140c86659f7ad85641c22aecc7b8fc6309a692053350cdceb8bf6d13d27&smart=true&width=1280&height=720",
+   "date": "2026-12-19T17:25:27+00:00"
+  },
+  {
+   "source": "semana",
    "title": "No aguantó el calor: la curiosa escena de un reportero de Noticias Caracol en el Simón Bolívar",
    "link": "https://www.semana.com/gente/articulo/no-aguanto-el-calor-la-curiosa-escena-de-un-reportero-de-noticias-caracol-en-el-simon-bolivar/202608/",
    "summary": "",
@@ -97,60 +145,12 @@
    "date": "2026-12-19T17:14:29+00:00"
   },
   {
-   "source": "semana",
-   "title": "TransMilenio por la Av. 68 es una realidad: así quedó la movilidad en Bogotá con la apertura de cuatro nuevas estaciones",
-   "link": "https://www.semana.com/vehiculos/articulo/transmilenio-por-la-av-68-es-una-realidad-asi-quedo-la-movilidad-en-bogota-con-la-apertura-de-cuatro-nuevas-estaciones/202619/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MQ6554W4GFBJDDBN7UJY5V3M2M.jpeg?auth=d83a0b53d50364c1f8d2438222b04e8b26ef81e755853634388d3c297629dac3&smart=true&width=1600&height=900",
-   "date": "2026-12-19T17:01:19+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Juzgado ordena al general (r) William Rincón rectificar afirmaciones contra el general (r) William René Salamanca",
-   "link": "https://www.semana.com/nacion/articulo/juzgado-ordena-al-general-r-william-rincon-rectificar-afirmaciones-contra-el-general-r-william-rene-salamanca/202622/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7HMGFGEOMVHQPFNNEZPYNDSNEI.jpg?auth=5f5db3c9bd3739c937d8a443215a679f1da89293cf69d35475d65e3f0aca005f&smart=true&width=1280&height=720",
-   "date": "2026-12-19T16:57:22+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Aplazamiento de nuevo marco tarifario de aseo por parte de la CRA le alegró la Navidad a Andesco",
-   "link": "https://www.semana.com/economia/empresas/articulo/aplazamiento-de-nuevo-marco-tarifario-de-aseo-por-parte-de-la-cra-le-alegro-la-navidad-a-andesco/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YBGEJFOIZVFCBBYF7QTT6QNC3Y.png?auth=710163ee93b047f3238e16806e94afd1b1737953a617ab9f8fae242a44182fa2&smart=true&width=779&height=534",
-   "date": "2026-12-19T16:47:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Condenado el soldado de EE. UU. que ganó millonaria suma en apuestas sobre la captura de Maduro",
-   "link": "https://www.semana.com/mundo/articulo/condenado-el-soldado-de-ee-uu-que-gano-millonaria-suma-en-apuestas-sobre-la-captura-de-maduro/202646/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/M3KSSIH5IJEMRPWCMCP7EP4DZY.jpg?auth=30563bcd6a6e2ef259c4c764f5fc05808af480ce7ff85d31bb31ea94fd0e7c34&smart=true&width=1289&height=729",
-   "date": "2026-12-19T16:41:46+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Claudia Bahamón habló sin rodeos sobre su futuro en ‘MasterChef Celebrity’ y señaló cuál sería su reemplazo: “Es superespontánea”",
-   "link": "https://www.semana.com/gente/articulo/claudia-bahamon-hablo-sin-rodeos-sobre-su-futuro-en-masterchef-celebrity-y-senalo-cual-seria-su-reemplazo-es-superespontanea/202640/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/PXPKK34ZKVG37FUXZGUKKQHCSY.jpg?auth=05b4678296e255fd3d79ac18614668049fcd04c30f7cb5b7df71be70a80dcee6&smart=true&width=1640&height=924",
-   "date": "2026-12-19T16:30:40+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Gobierno desmiente afirmaciones del expresidente Petro sobre Mariluz Montoya Tovar: “Las palabras son importantes”",
-   "link": "https://www.semana.com/politica/articulo/gobierno-desmiente-afirmaciones-del-expresidente-petro-sobre-mariluz-montoya-tovar-las-palabras-son-importantes/202613/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6ILNR7WEHJDLTLOAVBT6XMNBXE.jpg?auth=ab62b01b944ece10b17c3fd4a911ba531f66d90f3766609007faf01ee7e6fc20&smart=true&width=1280&height=720",
-   "date": "2026-12-19T16:24:13+00:00"
-  },
-  {
    "source": "eltiempo",
    "title": "El pueblo que quedó completamente inhabitado: 110 familias campesinas huyeron de sus hogares por grupos armados en Valdivia, Antioquia",
    "link": "https://www.eltiempo.com/colombia/medellin/el-pueblo-que-quedo-completamente-inhabitado-340-campesinos-huyeron-de-sus-hogares-por-grupos-armados-en-valdivia-antioquia-3610638",
    "summary": "Consejo de seguridad confirmó que 110 familias abandonaron la zona tras los combates entre 'clan del Golfo', el Eln y disidencias.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1ae183b5e39.jpeg",
-   "date": "2026-12-19T17:17:31+00:00"
+   "date": "2026-12-19T18:00:39+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Nueva junta directiva de Ecopetrol respalda auditoría por inconsistencias en millonaria compra de Brava Energy que selló el gobierno Petro",
-   "link": "https://www.infobae.com/colombia/2026/12/19/nueva-junta-directiva-de-ecopetrol-respalda-auditoria-por-inconsistencias-en-millonaria-compra-de-brava-energy-que-sello-el-gobierno-petro/",
-   "summary": "La operación apuntaba a incorporar cerca de 202 millones de barriles de reservas probadas y a elevar el índice de reposición de reservas de 56% a más de 131%",
-   "image": "https://www.infobae.com/resizer/v2/ETZROGN2YBDEVAJZRVN5UNN64Q.JPG?auth=4b41b03a22c3db51c223bc33b02194a33f19e73b776db92c68dd4f22a33ac606&smart=true&width=4000&height=2526",
-   "date": "2026-12-19T17:24:52+00:00"
+   "title": "Declararon apto para ser juzgado al acusado de apuñalar a una mujer en una librería mientras compraba regalos de Navidad",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/19/declararon-apto-para-ser-juzgado-al-acusado-de-apunalar-a-una-mujer-en-una-libreria-mientras-compraba-regalos-de-navidad/",
+   "summary": "El juez Donald Hafele resolvió que Antonio Moore, de 41 años, comprende los cargos y puede colaborar con su defensa en el caso por la muerte de Rita Loncharich en Florida",
+   "image": "https://www.infobae.com/resizer/v2/FHSGYDQRYFAAHOEXRWVKEKDTAY.jpg?auth=b9c5139ff5cb8967e956fa1b35d505dadc84344de04c19f3d0f33cbd09505499&smart=true&width=1920&height=1080",
+   "date": "2026-12-19T18:27:25+00:00"
   },
   {
    "source": "infobae",
-   "title": "Magnífica pared y un pase quirúrgico al gol: la asistencia clave de Enzo Fernández para el gol de Haaland en el triunfo 2-1 del Manchester City",
-   "link": "https://www.infobae.com/deportes/2026/12/19/magnifica-pared-y-un-pase-quirurgico-al-gol-la-asistencia-clave-de-enzo-fernandez-para-el-gol-de-haaland-en-el-triunfo-2-1-del-manchester-city/",
-   "summary": "El mediocampista argentino armó una jugada brillante para facilitar un tanto vital en la victoria de los Ciudadanos",
-   "image": "https://www.infobae.com/resizer/v2/423XQYUSCZHA5A2SKWVW4ZLQXY.JPG?auth=6ed741847513fcd0b8c79409168d0a10d1317db40c084ee8d5c3bd71763a9f4a&smart=true&width=1409&height=793",
-   "date": "2026-12-19T17:24:33+00:00"
+   "title": "Once Caldas vs. América - EN VIVO la gran final de la Copa BetPlay: minuto a minuto del partido en Palogrande",
+   "link": "https://www.infobae.com/colombia/deportes/2026/12/19/once-caldas-vs-america-en-vivo-la-gran-final-de-la-copa-betplay-minuto-a-minuto-del-partido-en-palogrande/",
+   "summary": "La \"Mechita\" se llevó la ventaja en el juego de ida disputado en Cali y ahora tendrá que viajar a Manizales para jugar ante un \"Blanco Blanco\" con la necesidad de empatar la serie y la motivación de su gente",
+   "image": "https://www.infobae.com/resizer/v2/AJCQLGOYCZFODIV36B5M22GNI4.jpg?auth=a91e8be4d725a347e16fda3ac334a7975883e82ecdf7e379c4b36f52d0973945&smart=true&width=900&height=601",
+   "date": "2026-12-19T18:27:15+00:00"
   },
   {
    "source": "infobae",
-   "title": "Los fuertes vientos obligan a interrumpir la circulación de trenes entre Madrid y Andalucía por falta de tensión en la catenaria",
-   "link": "https://www.infobae.com/espana/2026/12/19/los-fuertes-vientos-obligan-a-interrumpir-la-circulacion-de-trenes-entre-madrid-y-andalucia-por-falta-de-tension-en-la-catenaria/",
-   "summary": "La avería paraliza los servicios de Alta Velocidad, Larga y Media Distancia en ambas vías a la altura de Toledo",
-   "image": "https://www.infobae.com/resizer/v2/XULXPDZUCZB3LGIHMVXKXEUCU4.jpg?auth=d5c2b0109319c18c094c3bfe31499bdaf8aaba22f0ce333e4d7d2befbc155b41&smart=true&width=1920&height=1280",
-   "date": "2026-12-19T17:23:20+00:00"
+   "title": "España vs. Bélgica: hora y dónde ver en Colombia los cuartos del final del Mundial 2026",
+   "link": "https://www.infobae.com/colombia/deportes/2026/07/09/espana-vs-belgica-hora-y-donde-ver-en-colombia-los-cuartos-del-final-del-mundial-2026/",
+   "summary": "Las ocho mejores selecciones del mundo comenzarán a medir sus condiciones de favoritos a llevarse el trofeo en el Metlife Stadium",
+   "image": "https://www.infobae.com/resizer/v2/FAYYYDTCWVDSXISXXLDHUFWAP4.jpg?auth=de2cc86bdb4fc8dde7be4bf7ca0476640de5ecd66d65da405d0959f7cc93508c&smart=true&width=3264&height=2066",
+   "date": "2026-12-19T18:25:33+00:00"
   },
   {
    "source": "infobae",
-   "title": "Franco Velazco desmintió a Adrián Gilabert y reveló motivo de su salida de Universitario: “Solicitó tener protagonismo en decisiones deportivas”",
-   "link": "https://www.infobae.com/peru/deportes/2026/12/19/franco-velazco-desmintio-a-adrian-gilabert-y-revelo-motivo-de-su-salida-de-universitario-solicito-tener-protagonismo-en-decisiones-deportivas/",
-   "summary": "El administrador de la ‘U’ también se pronunció sobre la renuncia del gerente legal con contundentes declaraciones. También precisó quién será el nuevo abogado de los ‘cremas’",
-   "image": "https://www.infobae.com/resizer/v2/OTCSMFIKHJCUPMYCCYGCES36LE.jpg?auth=1753f68480424dac5a1206b122386ea5632cdb0f84255950c96b3ccc6f753d30&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T17:22:34+00:00"
+   "title": "Guty Carrera afirmó que no quería pasar su vida en Esto es Guerra y cuestiona a los concursantes históricos: “Ya hagan otra cosa”",
+   "link": "https://www.infobae.com/peru/2026/12/19/guty-carrera-afirmo-que-no-queria-pasar-su-vida-en-esto-es-guerra-y-cuestiona-a-los-concursantes-historicos-ya-hagan-otra-cosa/",
+   "summary": "Tras ganar Top Chef famoso, el ex chico reality recordó por qué decidió alejarse del formato y habló de su etapa junto a Nicola Porcella y Yaco Eskenazi",
+   "image": "https://www.infobae.com/resizer/v2/MQ53M5IRURBXZKRCYB4XKG45SQ.jpg?auth=981be0e7a64f916a7ebba63af08d8cc14ddca013ac5601247dcfb1c4e55b9cde&smart=true&width=1920&height=1080",
+   "date": "2026-12-19T18:24:08+00:00"
   },
   {
    "source": "infobae",
-   "title": "María Clara Posada pidió la eliminación del impuesto al patrimonio para apoyar la Ley de Rescate Económico, que irá a conciliación: “No tiene sentido”",
-   "link": "https://www.infobae.com/colombia/2026/12/19/maria-clara-posada-pidio-la-eliminacion-del-impuesto-al-patrimonio-para-apoyar-la-ley-de-rescate-economico-que-ira-a-conciliacion-no-tiene-sentido/",
-   "summary": "La senadora antioqueña del Centro Democrático advirtió que su colectividad debería retirar respaldo a la iniciativa si la negociación conserva el tributo votado por la Cámara de Representantes",
-   "image": "https://www.infobae.com/resizer/v2/VAG4SAM2YJGF3EUSMB5VGSR5AY.png?auth=eb0a13a2264ce40155740975cbe41829db9617338fffe448490ea4b308b66812&smart=true&width=1536&height=1024",
-   "date": "2026-12-19T17:22:17+00:00"
+   "title": "TransMilenio estrenó un nuevo tramo de la Avenida 68, así fueron los primeros recorridos y la habilitación de estaciones",
+   "link": "https://www.infobae.com/colombia/2026/12/19/transmilenio-estreno-un-nuevo-tramo-de-la-avenida-68-asi-fueron-los-primeros-recorridos-y-la-habilitacion-de-estaciones/",
+   "summary": "Los primeros articulados ya conectan Las Américas con la calle 26, mientras seis grupos de la obra continúan pendientes de entrega para 2027",
+   "image": "https://www.infobae.com/resizer/v2/2VSAKKR3TZBO5BNPFITJHYPIIA.jpeg?auth=d95a5a02afac080928738940da975550229fef105e1236a00dd788711b8c14a5&smart=true&width=1600&height=900",
+   "date": "2026-12-19T18:23:09+00:00"
   },
   {
    "source": "infobae",
-   "title": "La divertida foto de Wanda Nara con Martín Migueles y sus galanes de MasterChef, Grego Rossello y Nazareno Casero",
-   "link": "https://www.infobae.com/teleshow/2026/12/19/la-divertida-foto-de-wanda-nara-con-martin-migueles-y-sus-galanes-de-masterchef-grego-rossello-y-nazareno-casero/",
-   "summary": "La conductora celebró su cumpleaños número 40 en el Palacio Sans Souci y lo hizo rodeada de 200 invitados, entre los que estuvieron mezclados amigos, familia y famosos",
-   "image": "https://www.infobae.com/resizer/v2/PF3I6KYOCFETTOPPEK5HCGHWNQ.png?auth=cee0fb8dcabb796e6b67c5afeb8033fea5220acf970c90cde57e8f97b0385638&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T17:21:38+00:00"
+   "title": "México construye la desaladora más grande de América: abastecerá de agua potable a tres municipios de Baja California",
+   "link": "https://www.infobae.com/mexico/2026/12/19/mexico-construye-la-desaladora-mas-grande-de-america-abastecera-de-agua-potable-a-tres-municipios-de-baja-california/",
+   "summary": "La presidenta Claudia Sheinbaum indicó que el gobierno estatal estará encargada de la distribución del agua",
+   "image": "https://www.infobae.com/resizer/v2/MZN5STLYKZB2BIZLHEP2MMM5JA.png?auth=0c7955966b23acfc075f0ac394af00605a34cf4a7310cf657d3c5174f01647a3&smart=true&width=2752&height=1536",
+   "date": "2026-12-19T18:23:08+00:00"
   },
   {
    "source": "infobae",
-   "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy sábado 19 de diciembre: cerrada la circulación en Belisario Domínguez",
-   "link": "https://www.infobae.com/mexico/2026/12/19/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-sabado-19-de-diciembre/",
-   "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-   "image": "https://www.infobae.com/resizer/v2/HDMOYILQ3JBA5HERJL55LBVOWY.jpg?auth=34cea349940326c43264bbace8688473fe606f542d2ba4a87d2cbe7ac98fe535&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T17:20:34+00:00"
+   "title": "Noruega vs. Inglaterra: hora y dónde ver en Colombia los cuartos de final del Mundial 2026",
+   "link": "https://www.infobae.com/colombia/deportes/2026/07/10/noruega-vs-inglaterra-hora-y-donde-ver-en-colombia-los-cuartos-de-final-del-mundial-2026/",
+   "summary": "Los “Vikingos” y los “Tres Leones” buscarán instalarse entre los cuatro mejores equipos del planeta en la cita que se lleva a cabo en Norteamérica, México y Canadá",
+   "image": "https://www.infobae.com/resizer/v2/4EWNSWXJRNHMFARFVHC54Q42NM.jpg?auth=5cd08c6be8603ad10921f84bede556c9c5af47976abace66c5788d4e76d26df3&smart=true&width=3264&height=2066",
+   "date": "2026-12-19T18:22:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Conductor de Los Mochis lleva la Navidad a su microbús: instala luces de colores y un árbol navideño",
-   "link": "https://www.infobae.com/mexico/2026/12/19/conductor-de-los-mochis-lleva-la-navidad-a-su-microbus-instala-luces-de-colores-y-un-arbol-navideno/",
-   "summary": "La decoración del transporte público conquistó TikTok y generó comentarios de personas que reconocieron el espíritu navideño del chofer",
-   "image": "https://www.infobae.com/resizer/v2/AQX3XSLBANAHJCA7GP5TR6IOIE.jpg?auth=dbdfb7a63abfcd0206169417a37bc3ed0ace61c72272a96e9d646a5afb594747&smart=true&width=1920&height=1080",
-   "date": "2026-12-19T17:19:59+00:00"
+   "title": "La Superintendencia de Industria y Comercio limitó el uso obligatorio del reconocimiento facial en los conjuntos residenciales",
+   "link": "https://www.infobae.com/colombia/2026/12/19/la-superintendencia-de-industria-y-comercio-limito-el-uso-obligatorio-del-reconocimiento-facial-en-los-conjuntos-residenciales/",
+   "summary": "La SIC señaló que los administradores deben garantizar mecanismos alternativos de acceso para quienes no autoricen la entrega de información biométrica personal, sin imponer barreras ni condiciones desproporcionadas para entrar a sus viviendas",
+   "image": "https://www.infobae.com/resizer/v2/PKVQCUQTMNHDNNQHZ54MBGVFS4.png?auth=8f31b4b13dba277f4a063aa5d17bb864001161112b687b3512560fe6db79ea42&smart=true&width=1536&height=1024",
+   "date": "2026-12-19T18:22:10+00:00"
   }
  ]
 }
