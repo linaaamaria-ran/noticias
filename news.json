@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:32:36.913348+00:00",
+ "generated_at": "2026-12-20T10:29:54.212526+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "¿Quién quiere asesinar al presidente Abelardo De La Espriella?",
+   "link": "https://www.semana.com/opinion/articulo/quien-quiere-asesinar-al-presidente-abelardo-de-la-espriella/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5WVXZP76AVC6NIUPOPSNBVMQKU.jpeg?auth=209a69b12696e393c37bc28a7c2b4d640f849672e3898d2a299224c5e911b702&smart=true&width=2452&height=1380",
+   "date": "2026-12-20T10:10:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "¿Liderar con humanidad se convirtió en una debilidad?",
+   "link": "https://www.semana.com/opinion/articulo/liderar-con-humanidad-se-convirtio-en-una-debilidad/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HXBCB6YSXFFMNBPD3U6LMKQR54.jpg?auth=8ba2dc7b6b8398a9bf6a26fb9bc1a5814af9499e18f80afc29c48b0adb62b619&smart=true&width=2452&height=1380",
+   "date": "2026-12-20T10:00:00+00:00"
+  },
+  {
+   "source": "semana",
    "title": "TransMilenio anunció cambios en varias rutas desde este sábado: estos servicios modificarán sus recorridos",
    "link": "https://www.semana.com/vehiculos/articulo/transmilenio-anuncio-cambios-en-varias-rutas-desde-este-sabado-estos-servicios-modificaran-sus-recorridos/202617/",
    "summary": "",
@@ -127,22 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NIGMIXGT6BCL3LICP6PTVFVKFM.png?auth=4a6c87da69f24149b2ec26b4fef2fcb44325bb96efbcc625010644c0a8936787&smart=true&width=2048&height=1366",
    "date": "2026-12-20T02:08:08+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Miller Soto, vocero presidencial, dijo quién es “el personaje del daño” de 2026",
-   "link": "https://www.semana.com/confidenciales/articulo/miller-soto-vocero-presidencial-dijo-quien-es-el-personaje-del-dano-de-2026/202639/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SEJ72DQJ7FARLMKHMUFSFM3QJ4.jpg?auth=bd86caa24ca42a812a3df3bfdab23dbd042317dd5c5218af34c4f23de0395c2e&smart=true&width=1170&height=644",
-   "date": "2026-12-20T01:43:39+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“No puedo ver a mi hijo ni hablar con él”: el reclamo del senador Álex Flórez tras controversia por gastos escolares",
-   "link": "https://www.semana.com/nacion/articulo/no-puedo-ver-a-mi-hijo-ni-hablar-con-el-el-reclamo-del-senador-alex-florez-tras-controversia-por-gastos-escolares/202656/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TMRU3E26XVGZFGCQ2KVVIMRM6U.png?auth=3e51a8f96984787bef48409d62218235123e7249fa4b2c441f3c19babd20e26c&smart=true&width=992&height=600",
-   "date": "2026-12-20T01:24:56+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Tenga en cuenta: Así se regirá el Pico y placa en Medellín hoy, domingo 20 de diciembre de 2026",
-   "link": "https://www.infobae.com/colombia/2026/12/20/tenga-en-cuenta-asi-se-regira-el-pico-y-placa-en-medellin-hoy-domingo-20-de-diciembre-de-2026/",
-   "summary": "Esto le interesa si va a manejar en la ciudad",
-   "image": "https://www.infobae.com/resizer/v2/XQHXJ6V6TNC3TESJV7CPSNXV7A.jpg?auth=a5db4ca4259c7202d0d8bfac27c4b447fd05626f7a283afe7e94d95a522a77a7&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T09:20:50+00:00"
+   "title": "\"Me estoy ahogando\": hallaron muerta en un estanque a la mujer que desapareció en Florida días después de escribirle a su familia",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/20/me-estoy-ahogando-hallaron-muerta-en-un-estanque-a-la-mujer-que-desaparecio-en-florida-dias-despues-de-escribirle-a-su-familia/",
+   "summary": "La víctima tenía el equipaje listo para un crucero familiar; las inundaciones en Sanford habrían vuelto indistinguibles los caminos y los estanques",
+   "image": "https://www.infobae.com/resizer/v2/XME2QO5YH5EKPOM5M2BRJO564I.png?auth=589e09cc22c075b71eac3e8b8b5f96c4a3a6254c79adc93c85dfe11c7a4e8f57&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T10:22:39+00:00"
   },
   {
    "source": "infobae",
-   "title": "Tres detenidos en el aeropuerto de Murcia con 6 kilos de hachís ingerido en 529 bellotas",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/tres-detenidos-en-el-aeropuerto-de-murcia-con-6-kilos-de-hachis-ingerido-en-529-bellotas/",
+   "title": "Posible estación del Tren Suburbano en Teoloyucan, Edomex",
+   "link": "https://www.infobae.com/mexico/2026/12/20/posible-estacion-del-tren-suburbano-en-teoloyucan-edomex/",
+   "summary": "El alcalde Luis Domingo Zenteno Santaella informó que el nuevo Plan de Desarrollo Urbano se encuentra en su última etapa de consulta y contempla diversas obras de movilidad",
+   "image": "https://www.infobae.com/resizer/v2/7JOCQ5IV6BGGVATVGP2RTSZXHA.jpg?auth=4c2797863736e53ce99a369ac53af12d13ea1a16080dd163a93e0a191ebd1f57&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T10:20:58+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "'Señales', de Daniel Rodríguez Moya, explora la resistencia frente al totalitarismo",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/senales-de-daniel-rodriguez-moya-explora-la-resistencia-frente-al-totalitarismo/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T09:17:27+00:00"
+   "date": "2026-12-20T10:17:04+00:00"
   },
   {
    "source": "infobae",
-   "title": "Ocho muertos por \"un fajo de billetes\", el incendio que Almería intentó olvidar en los 80",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/ocho-muertos-por-un-fajo-de-billetes-el-incendio-que-almeria-intento-olvidar-en-los-80/",
+   "title": "Aviso rojo por olas de 12 m en el noroeste, naranja por nieve en Pirineos y Valle de Arán",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/aviso-rojo-por-olas-de-12-m-en-el-noroeste-naranja-por-nieve-en-pirineos-y-valle-de-aran/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T09:17:10+00:00"
+   "date": "2026-12-20T10:16:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "2026, el salto de la IA generativa a los agentes autónomos capaces de resolver tareas",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/2026-el-salto-de-la-ia-generativa-a-los-agentes-autonomos-capaces-de-resolver-tareas/",
+   "title": "Precios de la gasolina hoy en Jalisco: Litro de Magna, Premium y Diésel este sábado 19 de diciembre",
+   "link": "https://www.infobae.com/mexico/2026/12/20/precios-de-la-gasolina-hoy-en-jalisco-litro-de-magna-premium-y-diesel-este-sabado-19-de-diciembre/",
+   "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el costo de las gasolinas en el país",
+   "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T10:16:40+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Desarticulada una organización que blanqueaba capitales con la compra de metales preciosos",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/desarticulada-una-organizacion-que-blanqueaba-capitales-con-la-compra-de-metales-preciosos/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T09:16:53+00:00"
+   "date": "2026-12-20T10:16:31+00:00"
   },
   {
    "source": "infobae",
-   "title": "Yan Geling publica en español 'El banquetista', una sátira del hambre y el poder en China",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/yan-geling-publica-en-espanol-el-banquetista-una-satira-del-hambre-y-el-poder-en-china/",
+   "title": "Ciudad de México: así quedó el precio de la gasolina hoy sábado 19 de diciembre",
+   "link": "https://www.infobae.com/mexico/2026/12/20/ciudad-de-mexico-asi-quedo-el-precio-de-la-gasolina-hoy-sabado-19-de-diciembre/",
+   "summary": "La Comisión Nacional de Energía es la entidad responsable de informar todos los días el precio de las gasolinas en México",
+   "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T10:16:23+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Ucrania reitera su esperanza para otro canje de 700 soldados antes de fin de año",
+   "link": "https://www.infobae.com/america/agencias/2026/12/20/ucrania-reitera-su-esperanza-para-otro-canje-de-700-soldados-antes-de-fin-de-ano/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T09:16:37+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Las empresas se enfrentan a sanciones si no cuentan con un plan de movilidad sostenible",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/las-empresas-se-enfrentan-a-sanciones-si-no-cuentan-con-un-plan-de-movilidad-sostenible/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-20T09:16:20+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Eisenkot advierte de que no permitirá la violencia en las calles por motivos políticos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/20/eisenkot-advierte-de-que-no-permitira-la-violencia-en-las-calles-por-motivos-politicos/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-20T09:16:02+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Felipe VI iguala a Juan Carlos I en consultas de investidura pero en un tercio del tiempo: once en poco más de doce años",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/felipe-vi-iguala-a-juan-carlos-i-en-consultas-de-investidura-pero-en-un-tercio-del-tiempo-once-en-poco-mas-de-doce-anos/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/6SF5FCQOCRD25B5UVWTQGHY6MY.jpg?auth=0a633fea25da07e56d0fa2cdac38fe71c2e239168fa473985302f3d346197bcb&smart=true&width=1600&height=1067",
-   "date": "2026-12-20T09:15:54+00:00"
+   "date": "2026-12-20T10:16:14+00:00"
   }
  ]
 }
