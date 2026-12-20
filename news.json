@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:38:09.996841+00:00",
+ "generated_at": "2026-12-20T03:38:17.334748+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,38 @@
  "items": [
   {
    "source": "semana",
+   "title": "TransMilenio anunció cambios en varias rutas desde este sábado: estos servicios modificarán sus recorridos",
+   "link": "https://www.semana.com/vehiculos/articulo/transmilenio-anuncio-cambios-en-varias-rutas-desde-este-sabado-estos-servicios-modificaran-sus-recorridos/202617/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IF6BWMVG7JGE5GZQAK3IW2WQKA.jpg?auth=a2ebc2250c612aca1e9a1afd7b75859788d65ea4743532a00ddd4f09a7861dff&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T03:01:17+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Anuncian la apertura del primer club animalista público en Bogotá; estas son sus características",
+   "link": "https://www.semana.com/4patas/articulo/anuncian-la-apertura-del-primer-club-animalista-publico-en-bogota-estas-son-sus-caracteristicas/202642/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/R75FKO5EHZF67LL7SST6NDMUVQ.jpg?auth=8e9d1c34974ad36fae4fb9335e0c750ce5ec31d8668b3eb9f2e149daa36b1f25&smart=true&width=1050&height=551",
+   "date": "2026-12-20T02:43:42+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Presidente Abelardo De La Espriella reportó golpe al narcotráfico en aguas del Pacífico colombiano",
+   "link": "https://www.semana.com/confidenciales/articulo/presidente-abelardo-de-la-espriella-reporto-golpe-al-narcotrafico-en-aguas-del-pacifico-colombiano/202652/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/H32SBJVJDRF3NN33SSKPTCVCGI.jpg?auth=b1d82f1d01ac0d423b6a93a2e82d1b907d918aa04519bdfc44acdc50fb4092a3&smart=true&width=1280&height=720",
+   "date": "2026-12-20T02:38:52+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "David González habló sobre su futuro en el América de Cali: “Va a influir mucho en la decisión”",
+   "link": "https://www.semana.com/deportes/articulo/david-gonzalez-hablo-sobre-su-futuro-en-el-america-de-cali-va-a-influir-mucho-en-la-decision/202611/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QULLOZXXHBEYJMKVSPDSLNJD3Y.jpeg?auth=9fb058c90b736d2e0bee2fd613e264a0f6a033cc3b960164668df9df416db25d&smart=true&width=1234&height=702",
+   "date": "2026-12-20T02:36:11+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Abelardo De La Espriella envía mensaje a cabecilla del ELN: “Le espera el infierno”",
    "link": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-envia-mensaje-a-cabecilla-del-eln-le-espera-el-infierno/202653/",
    "summary": "",
@@ -113,36 +145,12 @@
    "date": "2026-12-20T01:24:56+00:00"
   },
   {
-   "source": "semana",
-   "title": "Choque entre Álvaro Uribe y Mauricio Toro por impuesto del 16 % a plataformas como Airbnb",
-   "link": "https://www.semana.com/confidenciales/articulo/choque-entre-alvaro-uribe-y-mauricio-toro-por-impuesto-del-16-a-plataformas-como-airbnb/202650/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/LTAAY4SAWRHGHODCVDAQITVBCA.jpg?auth=646594b65deae271eb7e6c17341143913fdcaa4445a575e8b01185e0a83ebae2&smart=true&width=1280&height=720",
-   "date": "2026-12-20T01:15:50+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Denuncian ataque con drones a la estación de Policía de Arenal del Sur, Bolívar",
-   "link": "https://www.semana.com/nacion/articulo/denuncian-ataque-con-drones-a-la-estacion-de-policia-de-arenal-del-sur-bolivar/202651/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SRU7AZNWJ5FTNDQDBJZDTD2FOU.jpg?auth=ff6eb686a27b24da9dfe0eed8ec14dfe0143fd0907fe16bfc0caa71b06ae58bd&smart=true&width=567&height=250",
-   "date": "2026-12-20T01:10:51+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "‘Sin Miedo por Cali’: una iniciativa ciudadana que busca poner sobre la mesa las preocupaciones de los caleños",
-   "link": "https://www.semana.com/confidenciales/articulo/sin-miedo-por-cali-una-iniciativa-ciudadana-que-busca-poner-sobre-la-mesa-las-preocupaciones-de-los-calenos/202658/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CGNGUDFMMJFBVP54CAV7GN5PPA.jpeg?auth=7ce55e146c257eaa6cb1b9efe985a59bf80ce7f475ab88b2bac1c5ff5a5b24e4&smart=true&width=1600&height=900",
-   "date": "2026-12-20T00:58:58+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Piden trasladar a la Comisión de Ética “show mediático” con billetes de mentira en la plenaria de la Cámara de Representantes",
-   "link": "https://www.semana.com/confidenciales/articulo/piden-trasladar-a-la-comision-de-etica-show-mediatico-con-billetes-de-mentira-en-la-plenaria-de-la-camara-de-representantes/202612/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QN6KJDLZJBECZB6Q7DBYWKP2EA.jpg?auth=fb301d1dc5280b50bb951be5d1ded167611ffad721aac2760b515a93b267a2c9&smart=true&width=1280&height=720",
-   "date": "2026-12-20T00:21:12+00:00"
+   "source": "eltiempo",
+   "title": "Los otros hechos que fueron noticia en el país",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/los-otros-hechos-que-fueron-noticia-en-el-pais-3610654",
+   "summary": "Desde escándalos de corrupción en el gobierno Petro, tragedias como la del avión Hércules y masacres, hasta Colombia como centro de espectáculos.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26dd06d3213.r_d.1009-419-0.jpeg",
+   "date": "2026-12-20T03:05:00+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-19T20:29:24+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Atentado con explosivo contra empresa acuícola en Campoalegre, Huila: gremio alerta por aumento de amenazas y extorsiones contra productores",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivo-contra-empresa-acuicola-en-campoalegre-huila-gremio-alerta-por-aumento-de-amenazas-y-extorsiones-contra-productores-3610657",
-   "summary": "Fedeacua advirtió que los hechos de violencia ponen en riesgo la producción, los empleos y la seguridad alimentaria. El ataque no dejó heridos.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26db951c451.png",
-   "date": "2026-12-19T19:45:14+00:00"
-  },
-  {
    "source": "infobae",
    "title": "FAS vs. Inter Tecla - EN VIVO la gran final del fútbol salvadoreño: minuto a minuto",
    "link": "https://www.infobae.com/el-salvador/2026/12/20/fas-vs-inter-tecla-en-vivo-la-gran-final-del-futbol-salvadoreno-minuto-a-minuto/",
    "summary": "FAS e Inter Tecla se enfrenta este sábado en el estadio Jorge “El Mágico” González por el campeonato del Torneo Apertura 2026 del fútbol salvadoreño",
    "image": "https://www.infobae.com/resizer/v2/UKR65JPZD5HDLO2OC6SBYGP2OI.jpeg?auth=7347aa5e5e22fc0ab549ae69e5fa4fcff2ae3a5a066b076fd409a5da736a5d6a&smart=true&width=1600&height=893",
-   "date": "2026-12-20T02:35:13+00:00"
+   "date": "2026-12-20T03:31:40+00:00"
   },
   {
    "source": "infobae",
-   "title": "Universitario vs San Martín EN VIVO HOY: punto a punto del partidazo por fecha 11 de la Liga Peruana de Vóley 2026-27",
-   "link": "https://www.infobae.com/peru/deportes/2026/12/19/universitario-vs-san-martin-en-vivo-hoy-punto-a-punto-partido-fecha-11-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-   "summary": "Se juega el segundo set. Las ‘pumas’ se ven obligadas a ganar luego del triunfazo de Circolo Sportivo Italiano ante Regatas Lima, con el objetivo de recuperar el cuarto lugar de la tabla. Sigue todas las incidencias",
-   "image": "https://www.infobae.com/resizer/v2/A6ACXRS5SFGRLKU3CJPVTQVNVE.jpg?auth=b04558672e74f7c3b9a94f24bc075e05f3e9433e35aa62b42eec2b178eff2d17&smart=true&width=1201&height=629",
-   "date": "2026-12-20T02:34:13+00:00"
+   "title": "Clima en Barcelona: cuál será la temperatura máxima y mínima este 20 de diciembre",
+   "link": "https://www.infobae.com/espana/2026/12/20/clima-en-barcelona-cual-sera-la-temperatura-maxima-y-minima-este-20-de-diciembre/",
+   "summary": "Los fenómenos meteorológicos y análisis de probabilidad permiten dar información sobre la temperatura, lluvias y vientos para las próximas horas",
+   "image": "https://www.infobae.com/resizer/v2/B6IIPE4MN5EEVDO7Z2ZPJWTA7I.png?auth=2ea8e4bb362734e21be948f2970c283fc6410785658b01c5121ab6fe5e6e78b2&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T03:31:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "La dura confesión de Lucas Martínez Quarta tras la coronación de River: “Después del Superclásico se me cruzó dejar de jugar”",
-   "link": "https://www.infobae.com/deportes/2026/12/20/la-dura-confesion-de-lucas-martinez-quarta-tras-la-coronacion-de-river-despues-del-superclasico-se-me-cruzo-dejar-de-jugar/",
-   "summary": "El defensor atravesó un momento de reflexión después de la goleada del Millonario ante Belgrano y analizó su futuro en el equipo para la siguiente temporada",
-   "image": "https://www.infobae.com/resizer/v2/A45KLHI5TRGDDFJ6A7YIASDURI.JPG?auth=0a0ce999756adb6e22ec60e5acfa921fe4880634c216befb140e41bed8de91f9&smart=true&width=4669&height=2626",
-   "date": "2026-12-20T02:31:57+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Eisenkot y bin Zayed abordan la cooperación en su primera conversación tras la investidura en Israel",
-   "link": "https://www.infobae.com/america/agencias/2026/12/20/eisenkot-y-bin-zayed-abordan-la-cooperacion-en-su-primera-conversacion-tras-la-investidura-en-israel/",
+   "title": "Zar de la frontera de EE.UU. advierte que intensificarán las deportaciones en 2027",
+   "link": "https://www.infobae.com/america/agencias/2026/12/20/zar-de-la-frontera-de-eeuu-advierte-que-intensificaran-las-deportaciones-en-2027/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/BMSIJZTBVZCIXC4E7BERASLMHQ.jpg?auth=432f441fb210db8c06aad635161853ada0bbbe43482c564ba8c8ad9ea4ec2d9e&smart=true&width=1280&height=746",
-   "date": "2026-12-20T02:30:42+00:00"
+   "image": null,
+   "date": "2026-12-20T03:30:35+00:00"
   },
   {
    "source": "infobae",
-   "title": "Seis llaves y conexiones que debes cerrar antes de salir en vacaciones: evitan siniestros y bajan 18% tu recibo de CFE",
-   "link": "https://www.infobae.com/mexico/2026/12/20/seis-llaves-y-conexiones-que-debes-cerrar-antes-de-salir-en-vacaciones-evitan-siniestros-y-bajan-18-tu-recibo-de-cfe/",
-   "summary": "Antes de un viaje, cortar el paso de agua y gas, desconectar aparatos eléctricos y revisar el cableado ayuda a prevenir fugas, cortocircuitos e incendios en un hogar",
-   "image": "https://www.infobae.com/resizer/v2/DCDDK56CYBEERB5FMTHFTWFSYE.png?auth=8fcebbd180e7288c80b32604e7609759664d1cf654e759380ac68263fb16b677&smart=true&width=2752&height=1536",
-   "date": "2026-12-20T02:26:00+00:00"
+   "title": "Martín López Zavaleta, fiscal general de CABA: “Escuchar a la víctima es más que tomarle declaración, es comprender qué espera”",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/20/martin-lopez-zavaleta-fiscal-general-de-caba-escuchar-a-la-victima-es-mas-que-tomarle-declaracion-es-comprender-que-espera/",
+   "summary": "En una entrevista con Infobae, el jefe de fiscales de la Ciudad repasó los principales desafíos que enfrenta en su gestión y describió el mapa de delitos en el territorio porteño. Cuáles son los seis ejes que se propuso profundizar al frente del Ministerio Público Fiscal",
+   "image": "https://www.infobae.com/resizer/v2/PV7VEP7FIRC5DOTLAV35YRLETA.jpg?auth=d07b15da58131483893d2dca8bc1bd37886c929d5145fed2d494d8ff9ea93399&smart=true&width=1920&height=1280",
+   "date": "2026-12-20T03:30:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "¿Compraste un departamento o un auto? Sunat puede pedirte que sustentes el origen del dinero",
-   "link": "https://www.infobae.com/peru/2026/12/20/compraste-un-departamento-o-un-auto-sunat-puede-pedirte-que-sustentes-el-origen-del-dinero/",
-   "summary": "El organismo tributario puede detectar inconsistencias entre los ingresos declarados y el patrimonio de una persona. Un especialista explica qué operaciones generan alertas y qué documentos permiten justificar los recursos utilizados",
-   "image": "https://www.infobae.com/resizer/v2/YPD4FXUSPRFPVB55ZWBNSRQLZU.jpg?auth=57395f510097ce61b0485645c5530f36d01a2b84243d9e4370f9ee3047d0de5b&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T02:24:44+00:00"
+   "title": "“Queremos que el algoritmo te invite a visitar el Prado sin viajar a Madrid”: así trabaja el equipo digital de uno de los museos más famosos del mundo",
+   "link": "https://www.infobae.com/cultura/2026/12/20/queremos-que-el-algoritmo-te-invite-a-visitar-el-prado-sin-viajar-a-madrid-asi-trabaja-el-equipo-digital-de-uno-de-los-museos-mas-famosos-del-mundo/",
+   "summary": "Bernardo Pajares, autor de los videos para reels y TikToks, y Juanra Sanz, jefe de exposiciones, están en Buenos Aires para brindar una charla sobre su exitosa gestión: solo en Argentina tienen 370 mil seguidores",
+   "image": "https://www.infobae.com/resizer/v2/A52PH322AJEQVF7TTZYOGYVOJE.jpg?auth=67aafb5f51151475204d41d4a88612b499b62034ca73bf945832cea0f99d7193&smart=true&width=3750&height=3000",
+   "date": "2026-12-20T03:30:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Desarrollan músculos artificiales impresos en 3D para que robots se muevan como animales acuáticos",
-   "link": "https://www.infobae.com/tecno/2026/12/20/desarrollan-musculos-artificiales-impresos-en-3d-para-que-robots-se-muevan-como-animales-acuaticos/",
-   "summary": "Investigadores de la Universidad Northwestern los crearon a partir de fibras de silicona rellenas de líquido",
-   "image": "https://www.infobae.com/resizer/v2/VF7P2VHD5JBOTJUMDX355YBZWM.png?auth=c6b3b5ff22849f71fd86dcecfd18de94fe1d09781d3267774f9ebff2fc8b3e64&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T02:20:16+00:00"
+   "title": "Por qué el nuevo cupo para que entren autos sin arancel cambiará el mercado local y cómo impacta en las marcas y los precios",
+   "link": "https://www.infobae.com/economia/2026/12/20/por-que-el-nuevo-cupo-para-que-entren-autos-sin-arancel-cambiara-el-mercado-local-y-como-impacta-en-las-marcas-y-los-precios/",
+   "summary": "La modificación de los valores máximos permitidos modifica el mapa de las importaciones. Los autos híbridos y eléctricos pasarán a ser el diferencial entre ganar o perder mercado en el año que comienza. La receta que miran todos",
+   "image": "https://www.infobae.com/resizer/v2/MXRSQMEGKVGOPH5YOGE6FYI5RA.jpg?auth=8c8626978030def3b37214affd0c0b74316184d0ada3789cc6ed04d45098e58e&smart=true&width=800&height=548",
+   "date": "2026-12-20T03:29:48+00:00"
   },
   {
    "source": "infobae",
-   "title": "Así fue la boda de Paulo Londra y Martina Quetglas: de la propuesta en un yate en Ibiza al altar",
-   "link": "https://www.infobae.com/teleshow/2026/12/20/asi-fue-la-boda-de-paulo-londra-y-martina-quetglas-de-la-propuesta-en-un-yate-en-ibiza-al-altar/",
-   "summary": "El cantante y su pareja sellaron su amor en una íntima ceremonia al aire libre, en la que las hijas del cordobés tuvieron un rol estelar",
-   "image": "https://www.infobae.com/resizer/v2/NRBT5IMKRRH27BDECAWQSAOQVI.png?auth=2d7679d1d58632d9a8d2940b82f98e7f5f1bef64bf6e819ae68801b55accec35&smart=true&width=1280&height=720",
-   "date": "2026-12-20T02:15:51+00:00"
+   "title": "A 25 años del derrumbe económico de 2001: Cavallo, el “no” del FMI, el corralito y otras postales de un diciembre trágico",
+   "link": "https://www.infobae.com/economia/2026/12/20/a-25-anos-del-derrumbe-economico-de-2001-cavallo-el-no-del-fmi-el-corralito-y-otras-postales-de-un-diciembre-tragico/",
+   "summary": "El año se inició tras el anuncio de un blindaje y terminó en una hecatombe económica, política y social, al cabo de varios intentos de salvar la fórmula que había sido la estrella de la década previa. El contexto internacional y el clima interno",
+   "image": "https://www.infobae.com/resizer/v2/OJPXJQKKTVGHTHKS35AV7SLZLQ.jpg?auth=8874308c1473e1e499dab4177a20528bf840cdb556051fc546dd14d380b44082&smart=true&width=2037&height=1375",
+   "date": "2026-12-20T03:29:22+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Los desafíos de una transformación todavía incompleta",
+   "link": "https://www.infobae.com/opinion/2026/12/20/los-desafios-de-una-transformacion-todavia-incompleta/",
+   "summary": "Tres años de gestión dejaron a la Argentina con logros macroeconómicos reales y con asignaturas pendientes que el éxito de la primera etapa no alcanza para cubrir. La pregunta es qué se hace con lo que se construyó",
+   "image": "https://www.infobae.com/resizer/v2/D757F3ZFFJGPHHORFWFGEGBC5Y.jpg?auth=fb57ea729f771e0bb52fb6ad1fefbb9ab5e590d7244ace9ef2a31e8bc0f1b5a0&smart=true&width=2048&height=1275",
+   "date": "2026-12-20T03:28:49+00:00"
   }
  ]
 }
