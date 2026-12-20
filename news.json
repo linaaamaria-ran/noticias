@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:44:12.414211+00:00",
+ "generated_at": "2026-12-20T19:37:51.729264+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "Gemini Notebook tendrá resúmenes de audio personalizados: así funcionará la nueva herramienta de Google",
+   "link": "https://www.semana.com/tecnologia/articulo/gemini-notebook-tendra-resumenes-de-audio-personalizados-asi-funcionara-la-nueva-herramienta-de-google/202620/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WCBJKT7D5ZGYFGT6YXQCF44RJQ.jpg?auth=a9f7ff069fda9b92befa148661d30432e696744f8a9e88b50129862f4d27a732&smart=true&width=5568&height=3712",
+   "date": "2026-12-20T19:04:20+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Presidente De La Espriella ordena reforzar la seguridad en el Catatumbo tras múltiples explosiones con drones",
+   "link": "https://www.semana.com/nacion/articulo/presidente-de-la-espriella-ordena-reforzar-seguridad-en-el-catatumbo-tras-multiples-explosiones-con-drones/202620/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4KU267DIHNCJXD7ON6CS4SV2CY.jpg?auth=e118191a105b2c4f22c4add7d221e0bd40b02edffe13fba9a075ad47f71677d3&smart=true&width=1260&height=740",
+   "date": "2026-12-20T19:03:03+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Trucos para aprovechar la cámara del celular y conseguir mejores fotos durante Navidad y Año Nuevo",
+   "link": "https://www.semana.com/tecnologia/articulo/trucos-para-aprovechar-la-camara-del-celular-y-conseguir-mejores-fotos-durante-navidad-y-ano-nuevo/202621/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MY4LDMU3PJDBBBMGLVSPOUT4HM.jpg?auth=1a9e512033923f2c955569383e0084391191bd7e2ef065a0850cc459ba886f1f&smart=true&width=5500&height=3667",
+   "date": "2026-12-20T18:44:21+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Desaparece joven de 22 años en la localidad de Puente Aranda, en Bogotá",
    "link": "https://www.semana.com/nacion/articulo/desaparece-joven-de-22-anos-en-la-localidad-de-puente-aranda-en-bogota/202625/",
    "summary": "",
@@ -121,36 +145,28 @@
    "date": "2026-12-20T18:03:16+00:00"
   },
   {
-   "source": "semana",
-   "title": "Joven colombiano está desaparecido en Alemania: su padre dio detalles de lo sucedido",
-   "link": "https://www.semana.com/mundo/articulo/joven-colombiano-se-encuentra-desaparecido-en-alemania-su-padre-dio-detalles-de-lo-sucedido/202624/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/64TGI3DMVRBFJGILUEVHHSFO3Q.jpg?auth=29aa142c59ffd85fed52ea1dc4902d43f6d40614f747736a53fa028d16ba7518&smart=true&width=1289&height=756",
-   "date": "2026-12-20T17:59:24+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“Me queda un sinsabor”: Linda Palma confirma su salida de Show Caracol tras 10 años y cuenta qué fue lo que más le dolió",
-   "link": "https://www.semana.com/gente/articulo/me-queda-un-sinsabor-linda-palma-confirma-su-salida-de-show-caracol-tras-10-anos-y-cuenta-que-fue-lo-que-mas-le-dolio/202624/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/IX2RSNI23BBKZPXGXIAAXAYDYE.jpg?auth=2a502cb636b264993f988d5d31dffecfac5b587b6b93e872a01b1aba1c45e404&smart=true&width=1640&height=924",
-   "date": "2026-12-20T17:44:24+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "La Nasa captó imágenes de las gemínidas, la lluvia de meteoros más impresionante de diciembre: así fue el espectáculo",
-   "link": "https://www.semana.com/tecnologia/articulo/nasa-capto-imagenes-de-las-geminidas-la-lluvia-de-meteoros-mas-impresionante-de-diciembre-asi-fue-el-espectaculo/202657/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4BVO53EMHZBTHGLKBXXE46DTEI.jpg?auth=ed48782ba4fdd0a511a7a9601877008100f8c28c9392ef8381f426cb3f93af99&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T17:39:57+00:00"
+   "source": "eltiempo",
+   "title": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
+   "link": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
+   "summary": "El presidente Abelardo De La Espriella explicó que el vehículo se desactivó en el corregimiento de Chiles.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280a5f7bdcd.r_d.356-175-1.jpeg",
+   "date": "2026-12-20T18:58:37+00:00"
   },
   {
    "source": "eltiempo",
-   "title": "Gobierno ofrece $ 60 millones de recompensa por el paradero de los autores de la masacre de Quinchía, Risaralda, que dejó 8 jóvenes muertos",
+   "title": "'La estación de Policía está blindada, pero la Alcaldía no y vamos a seguir siendo víctimas; esta guerra no es nuestra': alcalde de Inzá tras ataque",
+   "link": "https://www.eltiempo.com/colombia/cali/la-estacion-de-policia-esta-blindada-pero-la-alcaldia-no-y-vamos-a-seguir-siendo-victimas-esta-guerra-no-es-nuestra-alcalde-de-inza-tras-ataque-3610738",
+   "summary": "El alcalde Delio Hernán Trujillo califica de desmedido el atentado cometido contra más de 3.000 personas en el parque principal de Inzá.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b27dca18d854.png",
+   "date": "2026-12-20T18:51:28+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Gobernación ofrece $ 60 millones de recompensa por el paradero de los autores de la masacre de Quinchía, Risaralda, que dejó 8 jóvenes muertos",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobierno-ofrece-60-millones-de-recompensa-por-el-paradero-de-los-autores-de-la-masacre-de-quinchia-risaralda-que-dejo-8-jovenes-muertos-3610768",
-   "summary": "Entre las víctimas hay dos menores de edad, cinco personas más que resultaron heridas, luchan por sus vidas en centros hospitalarios.",
+   "summary": "Entre las víctimas hay dos menores de edad; cinco personas más resultaron heridas y fueron trasladados a centros hospitalarios.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b281b7d7923b.jpeg",
-   "date": "2026-12-20T18:22:28+00:00"
+   "date": "2026-12-20T18:32:23+00:00"
   },
   {
    "source": "eltiempo",
@@ -159,14 +175,6 @@
    "summary": "A las 12:09 p. m. del 20 de diciembre, el gobernador Andrés Julián Rendón se pronunció, lamentando el asesinato del soldado.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2815359bc29.r_d.710-312-0.jpeg",
    "date": "2026-12-20T18:15:48+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Frustran ataque terrorista con un carro bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
-   "link": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-   "summary": "El presidente Abelardo De La Espriella explicó que el vehículo se desactivó en el corregimiento de Chiles.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280a5f7bdcd.r_d.356-175-1.jpeg",
-   "date": "2026-12-20T17:43:37+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-20T14:56:34+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Masacre en Quinchía, Risaralda: ocho personas fueron asesinadas en medio de un ataque armado en el corregimiento de Irra",
-   "link": "https://www.eltiempo.com/colombia/medellin/alarma-por-masacre-en-irra-risaralda-que-habria-dejado-ocho-personas-asesinadas-y-varios-heridos-en-la-via-manizales-medellin-3610743",
-   "summary": "Las autoridades investigan lo ocurrido en el corregimiento de Irra. La Defensoría del Pueblo había advertido sobre riesgos para la población civil.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b27e3ababe8b.png",
-   "date": "2026-12-20T14:27:23+00:00"
+   "source": "infobae",
+   "title": "Las seis reglas no escritas del mundo laboral que la Generación Z cuestiona",
+   "link": "https://www.infobae.com/salud/2026/12/20/las-seis-reglas-no-escritas-del-mundo-laboral-que-la-generacion-z-cuestiona/",
+   "summary": "Distintas encuestas y testimonios de especialistas reflejan cómo las expectativas de los trabajadores jóvenes desafían las convenciones empresariales y modifican la concepción del profesionalismo",
+   "image": "https://www.infobae.com/resizer/v2/XOSDWIDFBBGTNC2WSDF6VDC2WA.png?auth=df760d1ccd8741208dca037d51f6dfce23c37442261b1f5143d07b589c8ad13a&smart=true&width=2752&height=1536",
+   "date": "2026-12-20T19:35:14+00:00"
   },
   {
    "source": "infobae",
-   "title": "Beca Rita Cetina: quien cobra del lunes 21 al miércoles 23 de diciembre, última semana de pagos",
-   "link": "https://www.infobae.com/mexico/2026/12/20/beca-rita-cetina-quien-cobra-del-lunes-21-al-miercoles-23-de-diciembre-ultima-semana-de-pagos/",
-   "summary": "La dispersión se realiza en las tarjetas del Banco del Bienestar conforme a la primera letra del primer apellido de la persona titular",
-   "image": "https://www.infobae.com/resizer/v2/77EBLVX5TFBRXAXMN7U4LKREBI.jpg?auth=fc0f2674be7b101ce863cd23f8841ae429936c7b84ede4f126a808c8d6bf1bba&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T18:35:49+00:00"
+   "title": "Día 5 de la Novena de Aguinaldos 2026: oraciones, gozos y villancicos completos del domingo 20 de diciembre",
+   "link": "https://www.infobae.com/colombia/2026/12/19/dia-5-de-la-novena-de-aguinaldos-2026-oraciones-gozos-y-villancicos-completos-del-domingo-20-de-diciembre/",
+   "summary": "En el quinto día de la celebración popular, las familias se congregan con fe y alegría para continuar su preparación hacia la Navidad. La reflexión se centra en la espera amorosa y el anhelo de la Virgen María por contemplar el rostro de Dios encarnado",
+   "image": "https://www.infobae.com/resizer/v2/WVJ3GFG3BRDNTBBRRMX2J7SWZI.png?auth=4b61043c4ab484944e2af22408c60d64eb840919cd6a9291c87a630035172ca5&smart=true&width=1536&height=1024",
+   "date": "2026-12-20T19:34:54+00:00"
   },
   {
    "source": "infobae",
-   "title": "Shriners El Salvador llevó la magia de la Navidad a los niños que pasarán las fiestas internados en el Hospital Bloom",
-   "link": "https://www.infobae.com/el-salvador/2026/12/20/shriners-el-salvador-llevo-la-magia-de-la-navidad-a-los-ninos-que-pasaran-las-fiestas-internados-en-el-hospital-bloom/",
-   "summary": "En el Hospital Benjamín Bloom, decenas de menores pasan las fiestas lejos de casa y en medio de tratamientos médicos. Shriners El Salvador recorrió sus pasillos con regalos, refrigerios y personajes navideños para cambiarles el día.",
-   "image": "https://www.infobae.com/resizer/v2/V3WJE6QGHJDYPG362NFD2RPLIQ.jpg?auth=a17112d007876b0df089681358970c1d9e984bbff8ad97db05fda49ecabe3873&smart=true&width=1440&height=808",
-   "date": "2026-12-20T18:34:08+00:00"
+   "title": "Antes de Navidad: La Marina asegura más de 71 mil juguetes y pilas presuntamente piratas",
+   "link": "https://www.infobae.com/mexico/2026/12/20/antes-de-navidad-la-marina-asegura-mas-de-71-mil-juguetes-y-pilas-presuntamente-piratas/",
+   "summary": "Dos contenedores procedentes de Hong Kong y China fueron revisados por Marina, ANAM, SSPC, FGR e IMPI; la Fiscalía y el Instituto definirán la situación jurídica de la mercancía",
+   "image": "https://www.infobae.com/resizer/v2/IVH6YW6FURBPJB2WA4KEUMYZBU.jpeg?auth=ee03e0734036c3cb42693cfd087d2785f4d501350e055b430f106b75f29d5141&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T19:34:20+00:00"
   },
   {
    "source": "infobae",
-   "title": "Apagones limitaron la vigilancia sísmica durante un temblor de magnitud 4,8 en Cuba",
-   "link": "https://www.infobae.com/cuba/2026/12/20/apagones-limitaron-la-vigilancia-sismica-durante-un-temblor-de-magnitud-48-en-cuba/",
-   "summary": "El Centro Nacional de Investigaciones Sismológicas determinó el movimiento del sábado con señales de solo dos estaciones, una restricción operativa que condicionó la definición de sus parámetros técnicos principales",
-   "image": "https://www.infobae.com/resizer/v2/LYHNZ4HCRFB63A4TCMERORZUAY.png?auth=335e57563b43b592fb9aa41e8c87651846ce3bcad00779899a5e73ec82be8782&smart=true&width=452&height=321",
-   "date": "2026-12-20T18:33:19+00:00"
+   "title": "Triplex de la Once sorteo 4: Resultados de hoy 20 diciembre",
+   "link": "https://www.infobae.com/espana/2026/12/20/triplex-de-la-once-sorteo-4-resultados-de-hoy-20-diciembre/",
+   "summary": "Con las loterías de Juegos Once no solo tienes la opción de ganar varios euros en premios, sino que parte del dinero recaudado se destina a beneficios sociales",
+   "image": "https://www.infobae.com/resizer/v2/M4IGPZPSXRGJDHCD6HBQ6NGUL4.jpg?auth=b3b89ae6d4fa300f3bea8a5e1d0e68038a5ee2172547da08bd47332f48408e1e&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T19:31:09+00:00"
   },
   {
    "source": "infobae",
-   "title": "Panamá avanza hacia un sistema de transferencias de dinero inmediatas y gratuitas",
-   "link": "https://www.infobae.com/panama/2026/12/20/panama-avanza-hacia-un-sistema-de-transferencias-de-dinero-inmediatas-y-gratuitas/",
-   "summary": "Un acuerdo interinstitucional busca conectar a bancos, cooperativas, fintechs y otros proveedores de servicios financieros mediante una plataforma administrada por el Banco Nacional.",
-   "image": "https://www.infobae.com/resizer/v2/SKTHOSWKCVB27M26TWBRD3MQCY.png?auth=69d4c159f9804dc4c370b21a78d5fc84b288f9c8d9f3fa09f6178b229391dea7&smart=true&width=2752&height=1536",
-   "date": "2026-12-20T18:32:28+00:00"
+   "title": "Apoyo para personas de 18 a 60 años: requisitos para recibir 10 mil pesos en el programa Chambéale con Amor",
+   "link": "https://www.infobae.com/mexico/2026/12/20/chambeale-con-amor-para-personas-de-18-a-60-anos-requisitos-para-recibir-hasta-10-mil-pesos-y-como-funciona-el-apoyo/",
+   "summary": "Para aplicar se necesita vivir en Cuauhtémoc, tener entre 18 y 60 años con 11 meses, al menos un dependiente económico y no recibir otro apoyo del gobierno",
+   "image": "https://www.infobae.com/resizer/v2/O74K7DTBPBHJNMMJCQTHZT7POI.jpeg?auth=a14e50881313a24d6b3ccb50dfb36d2922a7125f288f60bbda08e0357a6962e2&smart=true&width=1280&height=853",
+   "date": "2026-12-20T19:31:05+00:00"
   },
   {
    "source": "infobae",
-   "title": "Álvaro Uribe alertó que los costos laborales y tributarios pueden alejar capitales de Colombia: “Que el país no los siga echando”",
-   "link": "https://www.infobae.com/colombia/2026/12/20/alvaro-uribe-alerto-que-los-costos-laborales-y-tributarios-pueden-alejar-capitales-de-colombia-que-el-pais-no-los-siga-echando/",
-   "summary": "El expresidente colombiano afirmó que el aumento de costos laborales y fiscales puede reducir los incentivos para invertir, contratar y repatriar capitales",
-   "image": "https://www.infobae.com/resizer/v2/OXYAI3ACMNGALPI4FQGUC6WJB4.jpg?auth=b3daf6c101bbfc8ed756e45d30f48405fbdff7d6c552fd4463bd577dd2bfc5d3&smart=true&width=5472&height=3648",
-   "date": "2026-12-20T18:32:17+00:00"
+   "title": "Presidente dominicano defendió la amistad y la solidaridad entre vecinos en actividad navideña",
+   "link": "https://www.infobae.com/republica-dominicana/2026/12/20/presidente-dominicano-defendio-la-amistad-y-la-solidaridad-entre-vecinos-en-actividad-navidena/",
+   "summary": "La comunidad de La Trinitaria se reunió en una jornada que combinó presentaciones artísticas y entrega de juguetes.",
+   "image": "https://www.infobae.com/resizer/v2/IX6CHW26IFFMBFRI57OQHGB3JA.jpg?auth=7f31e43a9cce0c266f9b2a621076fc9e2c0d480f63da504a98663da41e7bf13e&smart=true&width=4160&height=3132",
+   "date": "2026-12-20T19:29:12+00:00"
   },
   {
    "source": "infobae",
-   "title": "El velatorio de Luis Landriscina: la emotiva despedida de sus familiares, amigos y su entrañable público",
-   "link": "https://www.infobae.com/teleshow/2026/12/20/comenzo-el-velatorio-a-luis-landriscina-la-emotiva-despedida-de-sus-familiares-amigos-y-su-entranable-publico/",
-   "summary": "El círculo cercano del reconocido humorista se acercó a la sede del Automóvil Club Argentino, en el barrio porteño de Palermo, para darle el último adiós al artista que falleció el sábado, el mismo día en que cumplía 91 años",
-   "image": "https://www.infobae.com/resizer/v2/CYVP6PNT6NDANE35GU7EQATQEE.jpg?auth=75d0b0687beb600d78deb04bf15366e74d465dcd270396b731018e284f026f87&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T18:32:05+00:00"
+   "title": "Honduras intensifica la búsqueda de integrantes de “Los Pelones” tras capturas de altos mandos de la organización",
+   "link": "https://www.infobae.com/honduras/2026/12/20/honduras-intensifica-la-busqueda-de-integrantes-de-los-pelones-tras-capturas-de-altos-mandos-de-la-organizacion/",
+   "summary": "Las autoridades hondureñas mantienen operativos en los departamentos de Choluteca y Valle para capturar a los integrantes que permanecen prófugos de la organización criminal “Los Pelones”, después de detener a 20 de sus presuntos miembros",
+   "image": "https://www.infobae.com/resizer/v2/YB6M5CLVO5CF3FITNN5XAHIWYY.jpeg?auth=20a697da27d0c4cf098ef20daa44d8a3429c10b247c9a1502d6b81167697c35d&smart=true&width=1745&height=1200",
+   "date": "2026-12-20T19:28:02+00:00"
   },
   {
    "source": "infobae",
-   "title": "Murió el cantante Raúl Padovani",
-   "link": "https://www.infobae.com/teleshow/2026/12/20/murio-el-cantante-raul-padovani/",
-   "summary": "Se hizo famoso a comienzos de la década del ‘70 como una de las figuras de Música en libertad. Y consolidó su popularidad con “Una noche excepcional”, de Palito Ortega. Tenía 76 años",
-   "image": "https://www.infobae.com/resizer/v2/SGP5PGRANVDUFNMXZHNSZ633YQ.jpg?auth=2981f730a250a21b66c2668b1e643120a1872a044b77aaf61c3b4aef2fb4957f&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T18:31:53+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Este es el top 10 de las canciones de K-pop más sonadas del momento en iTunes Perú",
-   "link": "https://www.infobae.com/peru/2026/12/20/este-es-el-top-10-de-las-canciones-de-k-pop-mas-sonadas-del-momento-en-itunes-peru/",
-   "summary": "La industria del K-pop representa ingresos multimillonarios para Corea del Sur y ha impulsado de manera significativa las exportaciones tanto musicales como televisivas del país",
-   "image": "https://www.infobae.com/resizer/v2/3IAJK7RY5NDWLPZ37FSDZLQ7NA.jpg?auth=7994ca0b1d72baebe16133e190087d0972232a76ac7cdc8a6bef4e85e67d64a6&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T18:31:35+00:00"
+   "title": "El Salvador: Buque llega al puerto de Acajutla con zapatos y cuadernos destinados a los paquetes escolares de 2027",
+   "link": "https://www.infobae.com/el-salvador/2026/12/20/el-salvador-buque-llega-al-puerto-de-acajutla-con-zapatos-y-cuadernos-destinados-a-los-paquetes-escolares-de-2027/",
+   "summary": "Las autoridades salvadoreñas continúan la recepción de materiales para los paquetes escolares del siguiente año",
+   "image": "https://www.infobae.com/resizer/v2/LLBC2CN5MRFVZM7UKLUP7BOREY.jpeg?auth=d72d371d24af24a6c44f1d8a36a1d0226f9c0b46577eec36ddf25229ff9ff5e7&smart=true&width=1200&height=900",
+   "date": "2026-12-20T19:26:17+00:00"
   }
  ]
 }
