@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:44:25.145686+00:00",
+ "generated_at": "2026-12-20T02:38:09.996841+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,30 @@
  "items": [
   {
    "source": "semana",
+   "title": "Abelardo De La Espriella envía mensaje a cabecilla del ELN: “Le espera el infierno”",
+   "link": "https://www.semana.com/nacion/articulo/abelardo-de-la-espriella-envia-mensaje-a-cabecilla-del-eln-le-espera-el-infierno/202653/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/G6J4QIO5A5CC5AHOONWYBMVGOY.jpg?auth=41904ea3a384e0c49682db0a20ffb9fcf72fe1f1ef1ea468a3c52968547048d9&smart=true&width=1200&height=750",
+   "date": "2026-12-20T02:13:53+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Abelardo De La Espriella protagoniza la inauguración del Supermetro: Dedicó palabras a ‘Teo’ Gutiérrez",
+   "link": "https://www.semana.com/deportes/articulo/abelardo-de-la-espriella-protagoniza-la-inauguracion-del-supermetro-dedico-palabras-a-teo-gutierrez/202608/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NIGMIXGT6BCL3LICP6PTVFVKFM.png?auth=4a6c87da69f24149b2ec26b4fef2fcb44325bb96efbcc625010644c0a8936787&smart=true&width=2048&height=1366",
+   "date": "2026-12-20T02:08:08+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Miller Soto, vocero presidencial, dijo quién es “el personaje del daño” de 2026",
+   "link": "https://www.semana.com/confidenciales/articulo/miller-soto-vocero-presidencial-dijo-quien-es-el-personaje-del-dano-de-2026/202639/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SEJ72DQJ7FARLMKHMUFSFM3QJ4.jpg?auth=bd86caa24ca42a812a3df3bfdab23dbd042317dd5c5218af34c4f23de0395c2e&smart=true&width=1170&height=644",
+   "date": "2026-12-20T01:43:39+00:00"
+  },
+  {
+   "source": "semana",
    "title": "“No puedo ver a mi hijo ni hablar con él”: el reclamo del senador Álex Flórez tras controversia por gastos escolares",
    "link": "https://www.semana.com/nacion/articulo/no-puedo-ver-a-mi-hijo-ni-hablar-con-el-el-reclamo-del-senador-alex-florez-tras-controversia-por-gastos-escolares/202656/",
    "summary": "",
@@ -121,28 +145,12 @@
    "date": "2026-12-20T00:21:12+00:00"
   },
   {
-   "source": "semana",
-   "title": "Brasília, la única ciudad moderna declarada Patrimonio de la Humanidad, se prepara para recibir al mundo",
-   "link": "https://www.semana.com/turismo/articulo/brasilia-la-unica-ciudad-moderna-declarada-patrimonio-de-la-humanidad-se-prepara-para-recibir-al-mundo/202646/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HYAQACZ6CFHZNB6Y6IBN3MXYUQ.jpg?auth=6d54a86c22f6c14fdd769ecb1b612c150f8a5b55294d2ae62b2da11f854bce39&smart=true&width=1023&height=576",
-   "date": "2026-12-20T00:20:46+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "En plenas tensiones con Cuba, EE. UU. pone restricciones en su espacio aéreo: esto se sabe",
-   "link": "https://www.semana.com/mundo/articulo/en-plenas-tensiones-con-cuba-ee-uu-pone-restricciones-en-su-espacio-aereo-esto-se-sabe/202625/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/PWWCVST2PRGN5HWAVKIBTBMYRM.jpg?auth=4cf6e7f77fa7b1fa728694d8d30c9be6b338ee41df9ab196e75b20451c4f98b4&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T00:16:25+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Centro Democrático dice qué hará durante la conciliación de la Ley de Rescate",
-   "link": "https://www.semana.com/confidenciales/articulo/centro-democratico-dice-que-hara-durante-la-conciliacion-de-la-ley-de-rescate/202633/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SO4HJ2CZDBG3FKQFDSVEV5PCYQ.jpg?auth=06aa1dc99b670baf320c591536b84ad48a0bbd7127d7ea509844e8bf330e5eec&smart=true&width=3749&height=1877",
-   "date": "2026-12-20T00:14:33+00:00"
+   "source": "eltiempo",
+   "title": "El Presidente de la República pidió respeto por la Policía Nacional tras choque entre alcaldesa de San Onofre y uniformados, en carretera de Sucre",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-de-la-republica-pidio-respeto-por-la-policia-nacional-tras-choque-entre-alcaldesa-de-san-onofre-y-uniformados-en-carretera-de-sucre-3610688",
+   "summary": "Video: La funcionaria Marta Cantillo anunció escalar el hecho a la Fiscalía y la Procuraduría.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/05/29/6a19a378b1261.r_d.449-367-1.jpeg",
+   "date": "2026-12-20T01:59:02+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-19T19:45:14+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "El pueblo que quedó completamente inhabitado: 110 familias campesinas huyeron de sus hogares por grupos armados en Valdivia, Antioquia",
-   "link": "https://www.eltiempo.com/colombia/medellin/el-pueblo-que-quedo-completamente-inhabitado-340-campesinos-huyeron-de-sus-hogares-por-grupos-armados-en-valdivia-antioquia-3610638",
-   "summary": "Consejo de seguridad confirmó que 110 familias abandonaron la zona tras los combates entre 'clan del Golfo', el Eln y disidencias.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1ae183b5e39.jpeg",
-   "date": "2026-12-19T18:34:19+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Sonora eleva a 750 cabezas diarias el envío de ganado a EEUU tras superar el cierre por gusano barrenador",
-   "link": "https://www.infobae.com/mexico/2026/12/20/sonora-eleva-a-750-cabezas-diarias-el-envio-de-ganado-a-eeuu-tras-superar-el-cierre-por-gusano-barrenador/",
-   "summary": "El estado gobernado por Alfonso Durazo reinició el envío de cabezas de ganado en agosto de este año",
-   "image": "https://www.infobae.com/resizer/v2/QTIOP7XH25HLNMXXBDQRAZKERE.png?auth=4cfc5d1419884df24aa43549244d2d96f0608d8d38dc6a26747e07358dd99844&smart=true&width=1280&height=720",
-   "date": "2026-12-20T01:39:28+00:00"
-  },
-  {
    "source": "infobae",
    "title": "FAS vs. Inter Tecla - EN VIVO la gran final del fútbol salvadoreño: minuto a minuto",
    "link": "https://www.infobae.com/el-salvador/2026/12/20/fas-vs-inter-tecla-en-vivo-la-gran-final-del-futbol-salvadoreno-minuto-a-minuto/",
    "summary": "FAS e Inter Tecla se enfrenta este sábado en el estadio Jorge “El Mágico” González por el campeonato del Torneo Apertura 2026 del fútbol salvadoreño",
    "image": "https://www.infobae.com/resizer/v2/UKR65JPZD5HDLO2OC6SBYGP2OI.jpeg?auth=7347aa5e5e22fc0ab549ae69e5fa4fcff2ae3a5a066b076fd409a5da736a5d6a&smart=true&width=1600&height=893",
-   "date": "2026-12-20T01:38:55+00:00"
+   "date": "2026-12-20T02:35:13+00:00"
   },
   {
    "source": "infobae",
    "title": "Universitario vs San Martín EN VIVO HOY: punto a punto del partidazo por fecha 11 de la Liga Peruana de Vóley 2026-27",
    "link": "https://www.infobae.com/peru/deportes/2026/12/19/universitario-vs-san-martin-en-vivo-hoy-punto-a-punto-partido-fecha-11-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-   "summary": "Se juega el primer set. Las ‘pumas’ se ven obligadas a ganar luego del triunfazo de Circolo Sportivo Italiano ante Regatas Lima, con el objetivo de recuperar el cuarto lugar de la tabla. Sigue todas las incidencias",
-   "image": "https://www.infobae.com/resizer/v2/5G6HNZQAMNC7NNOXM6V5KIW6WY.jpg?auth=b1bca7362f224721e6669759baa495fa97cc36db5822caf9e80db2b251427e9c&smart=true&width=1201&height=629",
-   "date": "2026-12-20T01:38:18+00:00"
+   "summary": "Se juega el segundo set. Las ‘pumas’ se ven obligadas a ganar luego del triunfazo de Circolo Sportivo Italiano ante Regatas Lima, con el objetivo de recuperar el cuarto lugar de la tabla. Sigue todas las incidencias",
+   "image": "https://www.infobae.com/resizer/v2/A6ACXRS5SFGRLKU3CJPVTQVNVE.jpg?auth=b04558672e74f7c3b9a94f24bc075e05f3e9433e35aa62b42eec2b178eff2d17&smart=true&width=1201&height=629",
+   "date": "2026-12-20T02:34:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "Confecámaras respaldó la reducción progresiva en el costo de la matrícula mercantil aprobada en la Cámara de Representantes: “Es posible hacerlo”",
-   "link": "https://www.infobae.com/colombia/2026/12/20/confecamaras-respaldo-la-reduccion-progresiva-en-el-costo-de-la-matricula-mercantil-aprobada-en-la-camara-de-representantes-es-posible-hacerlo/",
-   "summary": "La Confederación Colombiana de Cámaras de Comercio aseguró que esa disminución paulatina no debilita la institucionalidad, contrario a una propuesta aprobada en el Senado que establece una reducción del 12%",
-   "image": "https://www.infobae.com/resizer/v2/HKUJLKOS5BBZHBLODQKU4VDJ5E.jpg?auth=8e833ef33e3319e28bd4891c6d9544c8439fa447aba067d64ff573ca50450391&smart=true&width=710&height=552",
-   "date": "2026-12-20T01:35:18+00:00"
+   "title": "La dura confesión de Lucas Martínez Quarta tras la coronación de River: “Después del Superclásico se me cruzó dejar de jugar”",
+   "link": "https://www.infobae.com/deportes/2026/12/20/la-dura-confesion-de-lucas-martinez-quarta-tras-la-coronacion-de-river-despues-del-superclasico-se-me-cruzo-dejar-de-jugar/",
+   "summary": "El defensor atravesó un momento de reflexión después de la goleada del Millonario ante Belgrano y analizó su futuro en el equipo para la siguiente temporada",
+   "image": "https://www.infobae.com/resizer/v2/A45KLHI5TRGDDFJ6A7YIASDURI.JPG?auth=0a0ce999756adb6e22ec60e5acfa921fe4880634c216befb140e41bed8de91f9&smart=true&width=4669&height=2626",
+   "date": "2026-12-20T02:31:57+00:00"
   },
   {
    "source": "infobae",
-   "title": "Así quedó el palmarés de campeones de la Copa Colombia tras la victoria de Once Caldas: hay un nuevo equipo en el listado",
-   "link": "https://www.infobae.com/colombia/deportes/2026/12/20/asi-quedo-el-palmares-de-campeones-de-la-copa-colombia-tras-la-victoria-de-once-caldas-hay-un-nuevo-equipo-en-el-listado/",
-   "summary": "Con el título del Blanco Blanco en Manizales, se sumó el décimo equipo que celebra el trofeo del segundo torneo en importancia en el fútbol colombiano",
-   "image": "https://www.infobae.com/resizer/v2/OG6VIZGDUNAXJMSZNST6QY4VBA.png?auth=a6aaf10b19dd47807c357f27ebe01bb89e17167b7ee20f200e2c50931bd0a7ee&smart=true&width=1490&height=860",
-   "date": "2026-12-20T01:35:16+00:00"
+   "title": "Eisenkot y bin Zayed abordan la cooperación en su primera conversación tras la investidura en Israel",
+   "link": "https://www.infobae.com/america/agencias/2026/12/20/eisenkot-y-bin-zayed-abordan-la-cooperacion-en-su-primera-conversacion-tras-la-investidura-en-israel/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/BMSIJZTBVZCIXC4E7BERASLMHQ.jpg?auth=432f441fb210db8c06aad635161853ada0bbbe43482c564ba8c8ad9ea4ec2d9e&smart=true&width=1280&height=746",
+   "date": "2026-12-20T02:30:42+00:00"
   },
   {
    "source": "infobae",
-   "title": "Stefano Di Carlo habló tras la victoria de River Plate en el Trofeo de Campeones: “Este es el punto de partida, ahora hay que ir por la Copa”",
-   "link": "https://www.infobae.com/deportes/2026/12/20/stefano-di-carlo-hablo-tras-la-victoria-de-river-plate-en-el-trofeo-de-campeones-este-es-el-punto-de-partida-ahora-hay-que-ir-por-la-copa/",
-   "summary": "El presidente del Millonario celebró la consagración ante Belgrano y aseguró que la conquista en Córdoba marca el inicio de nuevos desafíos para el club",
-   "image": "https://www.infobae.com/resizer/v2/NGYLBZFSQFBKNFSXK7SGTIRRSU.png?auth=58efc75fe931bae0a3270d9999d306206dd749bd057292b55a49978b39d4ae02&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T01:35:07+00:00"
+   "title": "Seis llaves y conexiones que debes cerrar antes de salir en vacaciones: evitan siniestros y bajan 18% tu recibo de CFE",
+   "link": "https://www.infobae.com/mexico/2026/12/20/seis-llaves-y-conexiones-que-debes-cerrar-antes-de-salir-en-vacaciones-evitan-siniestros-y-bajan-18-tu-recibo-de-cfe/",
+   "summary": "Antes de un viaje, cortar el paso de agua y gas, desconectar aparatos eléctricos y revisar el cableado ayuda a prevenir fugas, cortocircuitos e incendios en un hogar",
+   "image": "https://www.infobae.com/resizer/v2/DCDDK56CYBEERB5FMTHFTWFSYE.png?auth=8fcebbd180e7288c80b32604e7609759664d1cf654e759380ac68263fb16b677&smart=true&width=2752&height=1536",
+   "date": "2026-12-20T02:26:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "Checo Pérez provocó náuseas a Lily Collins tras cinco vueltas a toda velocidad en Mónaco: “Pensé que saldría volando”",
-   "link": "https://www.infobae.com/mexico/2026/12/20/checo-perez-provoco-nauseas-a-lily-collins-tras-cinco-vueltas-a-toda-velocidad-en-monaco-pense-que-saldria-volando/",
-   "summary": "La actriz recordó cómo Checo Pérez la llevó al límite durante las grabaciones de la serie Emily en París en el circuito de Montecarlo",
-   "image": "https://www.infobae.com/resizer/v2/7UX225AFZNAFBIOKFRV3LCUB34.png?auth=4ee1d1c74cc090b3d071febbdb549390a9c8f8cef69fe33b600b728685fdc68f&smart=true&width=2752&height=1536",
-   "date": "2026-12-20T01:33:49+00:00"
+   "title": "¿Compraste un departamento o un auto? Sunat puede pedirte que sustentes el origen del dinero",
+   "link": "https://www.infobae.com/peru/2026/12/20/compraste-un-departamento-o-un-auto-sunat-puede-pedirte-que-sustentes-el-origen-del-dinero/",
+   "summary": "El organismo tributario puede detectar inconsistencias entre los ingresos declarados y el patrimonio de una persona. Un especialista explica qué operaciones generan alertas y qué documentos permiten justificar los recursos utilizados",
+   "image": "https://www.infobae.com/resizer/v2/YPD4FXUSPRFPVB55ZWBNSRQLZU.jpg?auth=57395f510097ce61b0485645c5530f36d01a2b84243d9e4370f9ee3047d0de5b&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T02:24:44+00:00"
   },
   {
    "source": "infobae",
-   "title": "La ruta oculta hacia EE. UU.: por qué cada vez más cubanos cruzan por la deshabitada Isla de Mona",
-   "link": "https://www.infobae.com/cuba/2026/12/20/la-ruta-oculta-hacia-ee-uu-por-que-cada-vez-mas-cubanos-cruzan-por-la-deshabitada-isla-de-mona/",
-   "summary": "La inhóspita reserva de Mona recibe a decenas de personas que intentan escapar de la precariedad económica, aprovechando ventajas normativas concedidas a quienes tocan suelo estadounidense",
-   "image": "https://www.infobae.com/resizer/v2/UARCOQJVPRBNPFVXCHIO22X77U.jpg?auth=c914ce7312d7effe824b286517c93270f316bc18b0fd3e789982e0b8524a0518&smart=true&width=1366&height=1010",
-   "date": "2026-12-20T01:32:28+00:00"
+   "title": "Desarrollan músculos artificiales impresos en 3D para que robots se muevan como animales acuáticos",
+   "link": "https://www.infobae.com/tecno/2026/12/20/desarrollan-musculos-artificiales-impresos-en-3d-para-que-robots-se-muevan-como-animales-acuaticos/",
+   "summary": "Investigadores de la Universidad Northwestern los crearon a partir de fibras de silicona rellenas de líquido",
+   "image": "https://www.infobae.com/resizer/v2/VF7P2VHD5JBOTJUMDX355YBZWM.png?auth=c6b3b5ff22849f71fd86dcecfd18de94fe1d09781d3267774f9ebff2fc8b3e64&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T02:20:16+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Así fue la boda de Paulo Londra y Martina Quetglas: de la propuesta en un yate en Ibiza al altar",
+   "link": "https://www.infobae.com/teleshow/2026/12/20/asi-fue-la-boda-de-paulo-londra-y-martina-quetglas-de-la-propuesta-en-un-yate-en-ibiza-al-altar/",
+   "summary": "El cantante y su pareja sellaron su amor en una íntima ceremonia al aire libre, en la que las hijas del cordobés tuvieron un rol estelar",
+   "image": "https://www.infobae.com/resizer/v2/NRBT5IMKRRH27BDECAWQSAOQVI.png?auth=2d7679d1d58632d9a8d2940b82f98e7f5f1bef64bf6e819ae68801b55accec35&smart=true&width=1280&height=720",
+   "date": "2026-12-20T02:15:51+00:00"
   }
  ]
 }
