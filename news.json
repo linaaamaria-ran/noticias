@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:43:56.301696+00:00",
+ "generated_at": "2026-12-20T13:50:32.471663+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,62 @@
  "items": [
   {
    "source": "semana",
+   "title": "Luis Quiñones le respondió a Junior: despejó su futuro tras perder la final con América",
+   "link": "https://www.semana.com/deportes/articulo/luis-quinones-le-respondio-a-junior-despejo-su-futuro-tras-perder-la-final-con-america/202625/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/G36WS3ESXBENHO2H3GKOA23C7Q.jpg?auth=44123e48007c6b457b41f8c37a8ba69a988bd57c0d64e9e43c83de9cf2503f05&smart=true&width=1280&height=720",
+   "date": "2026-12-20T13:42:25+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Luto en el cine colombiano: falleció pieza clave de MinCulturas; exministra pide revisar condiciones laborales",
+   "link": "https://www.semana.com/nacion/articulo/luto-en-el-cine-colombiano-fallecio-pieza-clave-de-minculturas-exministra-pide-revisar-condiciones-laborales/202615/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YPYSTPSWWZAEZIZF2SK7VQM4OQ.webp?auth=1d8456b1f98097f25302102b3bc24726e7de5878a3eb48be8fc6fc36a1018b5f&smart=true&width=480&height=270",
+   "date": "2026-12-20T13:27:52+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Edificios Ana Pilar y Multifamiliar Laureles en Cali serán implosionados este domingo: Alcaldía confirmó detalles",
+   "link": "https://www.semana.com/nacion/cali/articulo/edificios-ana-pilar-y-multifamiliar-laureles-en-cali-seran-implosionados-este-domingo-alcaldia-confirmo-detalles/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ZYJRI66BO5BC3N3KQ6OHDSAAFM.jpg?auth=6a82816e46a4b0963f9ee46c9417e878cb913bb27b0c8159e07830d5ab59472c&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T13:23:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Álvaro Uribe advierte sobre el impacto económico de las cargas laborales y tributarias en los empleadores de Colombia",
+   "link": "https://www.semana.com/politica/articulo/alvaro-uribe-advierte-sobre-el-impacto-economico-de-las-cargas-laborales-y-tributarias-en-los-empleadores-de-colombia/202638/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/3PW6C3VXYZCQ5H3A37FGD7CMAY.jpg?auth=9ef7807a05ff7d77e283a568f8cde1b92e4c42af2b8dade8bcb71b37e173019d&smart=true&width=900&height=601",
+   "date": "2026-12-20T13:20:38+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Senado de Estados Unidos rechaza a Nate Morris como embajador en Colombia",
+   "link": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/senado-de-estados-unidos-rechaza-a-nate-morris-como-embajador-en-colombia/202657/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/COTDK4WUORDPLDDBUMSSWAZ4YU.png?auth=7306d6fd1fa5e365d7ea7097e3101372143764a2e2f953b915ddd45dee7b9748&smart=true&width=926&height=410",
+   "date": "2026-12-20T13:09:57+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Mi ‘mindset’ para 2027: ser feliz y vivir en modo creación",
+   "link": "https://www.semana.com/mujeres/opinion/articulo/mi-mindset-para-2027-ser-feliz-y-vivir-en-modo-creacion/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CDZAKWHJZNDRTBBNM2V5WK6RSE.jpg?auth=b292fcb33c120617687f5a5ff875d59701c8ff49ade321f91d453b73839c2347&smart=true&width=2452&height=1380",
+   "date": "2026-12-20T13:00:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Erika Zapata reveló el motivo de peso por el que no planea tener hijos: un complejo diagnóstico",
+   "link": "https://www.semana.com/gente/articulo/erika-zapata-revelo-el-motivo-de-peso-por-el-que-no-planea-tener-hijos-tiene-un-complejo-diagnostico/202607/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KMBQZOCGWZFFJDZOTCFX7TEBXI.jpg?auth=4cbbe19261c067b55fded8f1e57041fa7d41872138dec0f69021d5647e339227&smart=true&width=568&height=319",
+   "date": "2026-12-20T12:56:12+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Así se terminó la carrera de Teófilo Gutiérrez: dos goles, lágrimas y emotivas palabras",
    "link": "https://www.semana.com/deportes/articulo/asi-se-termino-la-carrera-de-teofilo-gutierrez-dos-goles-lagrimas-y-emotivas-palabras/202625/",
    "summary": "",
@@ -89,60 +145,12 @@
    "date": "2026-12-20T12:37:25+00:00"
   },
   {
-   "source": "semana",
-   "title": "Objetivos de alto valor para De la Espriella: los criminales que el presidente expone en redes y por quienes ofrece recompensas",
-   "link": "https://www.semana.com/nacion/barranquilla/articulo/objetivos-de-alto-valor-para-de-la-espriella-los-criminales-que-el-presidente-expone-en-redes-y-por-quienes-ofrece-recompensas/202636/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/F3ZLP4UMBVDJJISWIGSGR7TUGY.jpg?auth=32292b4606bf8f2ee432662e717a3abeb67276b9ac80944cf66012e83b790d73&smart=true&width=2000&height=1125",
-   "date": "2026-12-20T12:35:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Tembló en Colombia durante la madrugada de este domingo, 20 de diciembre: SGC confirmó magnitud y epicentro",
-   "link": "https://www.semana.com/nacion/articulo/temblo-en-colombia-durante-la-madrugada-de-este-domingo-20-de-diciembre-sgc-confirmo-magnitud-y-epicentro/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/E2NMXQUDDRAJNFHOWJTEEHV7MA.jpg?auth=917aa3745339fb02457488c42d729cf44c8b653e32552240adcf093345c96ad2&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T12:32:20+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Marco Rubio sorprende con declaraciones sobre inmunidad de Maduro: habló sobre su juicio en plena entrevista",
-   "link": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/marco-rubio-sorprende-con-declaraciones-sobre-inmunidad-de-maduro-hablo-sobre-su-juicio-en-plena-entrevista/202614/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CPHSWROTANFP7LQH5PCSPUWBDQ.jpg?auth=8432508f2466355e2d3f1c632849adc0bfa6d766a83154a8acb3d0cfe68cc4e2&smart=true&width=1280&height=720",
-   "date": "2026-12-20T12:26:14+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“Nadie se lo ha prohibido”: las pruebas que compartió expareja de Álex Flórez tras reclamo del senador por las visitas a su hijo",
-   "link": "https://www.semana.com/nacion/articulo/nadie-se-lo-ha-prohibido-las-pruebas-que-compartio-expareja-de-alex-florez-tras-reclamo-del-senador-por-las-visitas-a-su-hijo/202606/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/A7DA6QR7PRDFZA5TPURF3KVEQY.jpg?auth=c3b674de75947db986759bba07187f945804c7db0ef791676176b560c7620974&smart=true&width=3264&height=2007",
-   "date": "2026-12-20T12:13:11+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "DT del Manchester United declara la guerra en la Premier League: “Es más atractivo que 90% de clubes del mundo”",
-   "link": "https://www.semana.com/deportes/articulo/dt-del-manchester-united-declara-la-guerra-en-la-premier-league-es-mas-atractivo-que-90-de-clubes-del-mundo/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SRJU2U4HBNAMDGCFF6MP2MZA4I.jpg?auth=b74af415cbc8534ab9930d54e4767eaabb4847f547218e2329640a81d5789824&smart=true&width=1166&height=822",
-   "date": "2026-12-20T12:00:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Implementos deportivos ganan terreno como el regalo perfecto para la Navidad, ¿por qué?",
-   "link": "https://www.semana.com/hablan-las-marcas/articulo/implementos-deportivos-ganan-terreno-como-el-regalo-perfecto-para-la-navidad-por-que/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SIP7MRYY5NGKZBN5PNXOHENGZM.png?auth=87fa31d3280123a9d8045c00faaace4630597ff6ead04aa3d7344ac578d1d118&smart=true&width=4000&height=2250",
-   "date": "2026-12-20T12:00:00+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Alias Nacho entra en la lista de los más buscados del presidente Abelardo De La Espriella: ofrecen millonaria recompensa",
-   "link": "https://www.semana.com/nacion/articulo/alias-nacho-entra-en-la-lista-de-los-mas-buscados-del-presidente-abelardo-de-la-espriella-ofrecen-millonaria-recompensa/202622/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CE247WIDDBEIFN26M3O73CSRTI.jpeg?auth=3d7feb9150dd58fcbeaee349527f0cf74b047bb87b79dc180d7e6a2e04480580&smart=true&width=1600&height=899",
-   "date": "2026-12-20T11:59:22+00:00"
+   "source": "eltiempo",
+   "title": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
+   "link": "https://www.eltiempo.com/colombia/cali/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
+   "summary": "El sismo del 10 de agosto de 7,4, el de mayor magnitud en 47 años, dejó 358 fallecidos y más de 778.000 damnificados en 16 departamentos.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26f7a0ed3eb.jpeg",
+   "date": "2026-12-20T12:58:12+00:00"
   },
   {
    "source": "eltiempo",
@@ -178,14 +186,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
-   "summary": "El sismo del 10 de agosto de 7,4, el de mayor magnitud en 47 años, dejó 358 fallecidos y más de 778.000 damnificados en 16 departamentos.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26f7a0ed3eb.jpeg",
-   "date": "2026-12-20T04:01:00+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Los otros hechos que fueron noticia en el país",
    "link": "https://www.eltiempo.com/colombia/otras-ciudades/los-otros-hechos-que-fueron-noticia-en-el-pais-3610654",
    "summary": "Desde escándalos de corrupción en el gobierno Petro, tragedias como la del avión Hércules y masacres, hasta Colombia como centro de espectáculos.",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Patrimonio Nacional: Perú repatrió 501 piezas arqueológicas de seis países mientras Paiján abrió un museo con 100 piezas",
-   "link": "https://www.infobae.com/peru/2026/12/20/patrimonio-nacional-peru-repatrio-501-piezas-arqueologicas-de-seis-paises-mientras-paijan-abrio-un-museo-con-100-piezas/",
-   "summary": "La restitución incluyó objetos arqueológicos procedentes de seis países. En La Libertad, el nuevo espacio municipal exhibe vestigios de las culturas Mochica, Chimú, Cupisnique y Virú",
-   "image": "https://www.infobae.com/resizer/v2/HT3S33VJZFGKRGY3RQCI4PURPA.png?auth=a5348f6c651c3adf242682bbc8c00f787a7b6b1873f25b6a918672d4f7772191&smart=true&width=2752&height=1536",
-   "date": "2026-12-20T12:40:00+00:00"
+   "title": "Detroit Lions vs Minnesota Vikings: cuándo y dónde ver en México el encuentro de la Semana 15 de la NFL",
+   "link": "https://www.infobae.com/mexico/deportes/2026/12/20/detroit-lions-vs-minnesota-vikings-cuando-y-donde-ver-en-mexico-el-encuentro-de-la-semana-15-de-la-nfl/",
+   "summary": "Con la derrota de Bears ante Bills, el ganador de este enfrentamiento alcanzará la marca de los Osos de Chicago en la pelea por el liderato de la NFC Norte",
+   "image": "https://www.infobae.com/resizer/v2/HRHS3JWACBARHDAETBOQCUJDD4.JPG?auth=e8b129c842d9e9dfa2ca50a61a6dc10fbd0b22930a390cc62ebbf34d63372da6&smart=true&width=6117&height=4235",
+   "date": "2026-12-20T13:40:09+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Eddie Fleischman anuncia su salida de Panamericana TV: “No pudimos llegar a un acuerdo”",
+   "link": "https://www.infobae.com/peru/2026/12/20/eddie-fleischman-anuncia-su-salida-de-panamericana-tv-no-pudimos-llegar-a-un-acuerdo/",
+   "summary": "El periodista y conductor de 24 Horas Mediodía compartió un extenso mensaje en sus redes sociales contando la razón de esta decisión",
+   "image": "https://www.infobae.com/resizer/v2/CQ2OAZCDIVC2ZF7XLVETFB6YL4.jpg?auth=4e905e7d636d900f95414b052c7cff6c2673bd86a5d685017395099aa672b454&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T13:39:23+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "WhatsApp prepara nuevo teclado para encontrar emojis, GIF y stickers",
+   "link": "https://www.infobae.com/tecno/2026/12/20/whatsapp-prepara-nuevo-teclado-para-encontrar-emojis-gif-y-stickers/",
+   "summary": "La aplicación de mensajería reorganiza sus recursos multimedia para acelerar la localización de elementos concretos y facilitar el envío de imágenes animadas durante cualquier conversación",
+   "image": "https://www.infobae.com/resizer/v2/3O24IJBXKZFAPGY3XF54HBRRZI.JPG?auth=0838450aa966b8f0d356c179e18d9f65d6d10302f97a480e35f028fbc4461c16&smart=true&width=3500&height=2334",
+   "date": "2026-12-20T13:39:08+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Carlos Antonio Vélez destacó el título de Once Caldas en la Copa BetPlay ante América de Cali y lanzó pulla a David González: “Una final más perdida”",
+   "link": "https://www.infobae.com/colombia/deportes/2026/12/20/carlos-antonio-velez-destaco-el-titulo-de-once-caldas-en-la-copa-betplay-ante-america-de-cali-y-lanzo-pulla-a-david-gonzalez-una-final-mas-perdida/",
+   "summary": "Once Caldas se coronó campeón de la Copa BetPlay tras vencer 4-3 a América de Cali en la definición por penales en el estadio Palogrande",
+   "image": "https://www.infobae.com/resizer/v2/TWWJHLD43RGDHB44DYGYOWBQWU.jpg?auth=335fd33eecbae6d03086c61544cf7057f9fe5d383b190277298476007acee2f0&smart=true&width=2752&height=1536",
+   "date": "2026-12-20T13:38:36+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Cuentas de Navidad",
+   "link": "https://www.infobae.com/mexico/2026/12/20/cuentas-de-navidad/",
+   "summary": "La Navidad invita a reflexionar sobre nuestras prioridades, el valor del tiempo y la importancia de administrar mejor los recursos",
+   "image": "https://www.infobae.com/resizer/v2/WWCNS6ZRLJHQ3IV2CTLXQS5GZU.jpg?auth=667507107bb3b58f4229e5bec444474fd1e6a7d3dc4147cffe2a0eff0a90ac75&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T13:36:49+00:00"
   },
   {
    "source": "infobae",
    "title": "Estados Unidos designa al \"Maniac Murder Cult\" como organización terrorista tras vincularlo a un tiroteo escolar y un complot con caramelos envenenados",
    "link": "https://www.infobae.com/estados-unidos/2026/12/20/estados-unidos-designa-al-maniac-murder-cult-como-organizacion-terrorista-tras-vincularlo-a-un-tiroteo-escolar-y-un-complot-con-caramelos-envenenados/",
    "summary": "El Departamento de Estado aplicó una doble sanción al grupo neonazi, que opera principalmente en internet y recluta menores para cometer actos de violencia",
-   "image": "https://www.infobae.com/resizer/v2/7OJPVJ5RRBABZBD2HFJLUSNW2I.JPG?auth=ea35106a57402eb111130103534bcb2f855eaa3774e16b030236e9b2288f4e18&smart=true&width=5201&height=2926",
-   "date": "2026-12-20T12:39:57+00:00"
+   "image": "https://www.infobae.com/resizer/v2/IO4LSFKTZZA4BCPBJ7GF4Y5MII.JPG?auth=2f0ec8c5c00f2b51308487cd155aa71b48a2183c6453c2988ff8ec6d769983ad&smart=true&width=6213&height=3495",
+   "date": "2026-12-20T13:34:51+00:00"
   },
   {
    "source": "infobae",
-   "title": "Antes de casarse le preguntó a su ex si se oponía y, años después, deseó que su hija fuera de él: la historia de un amor que no olvida",
-   "link": "https://www.infobae.com/amores-reales/2026/12/20/antes-de-casarse-le-pregunto-a-su-ex-si-se-oponia-y-anos-despues-deseo-que-su-hija-fuera-de-el-la-historia-de-un-amor-que-no-olvida/",
-   "summary": "A los 19 años, Yamila sintió que había encontrado al hombre con quien quería compartir su vida. Un embarazo, una decisión que todavía le duele, matrimonios con otras personas y años de contactos intermitentes marcaron el recorrido. Ella nunca dejó de buscarlo, aun cuando él parecía tomar otro camino",
-   "image": "https://www.infobae.com/resizer/v2/36FQB77QANDNDIMGKYYNTKTLAI.jpeg?auth=4a9e6db73f590f6bfcc75789da7e5e1c0f3cfbd68fc165bbfd849d80a5e2ef0f&smart=true&width=2720&height=1530",
-   "date": "2026-12-20T12:39:43+00:00"
+   "title": "\"El abrazo zapatista a las familias buscadoras ya es un acto político\": activista europeo acompaña a las familias buscadoras en México",
+   "link": "https://www.infobae.com/mexico/2026/12/20/el-abrazo-zapatista-a-las-familias-buscadoras-ya-es-un-acto-politico-activista-europeo-acompana-a-las-familias-buscadoras-en-mexico/",
+   "summary": "Bahram, simpatizante del movimiento zapatista viajó desde Europa para respaldar al encuentro entre el EZLN y madres buscadoras",
+   "image": "https://www.infobae.com/resizer/v2/ZYCK5XL7I5HKDBTM7FTFFVE6MU.JPG?auth=0e760ca79b48ea7e590dfefeb93e634e8225bbffffc0bc500c8ef4b5cc83f2c8&smart=true&width=5500&height=3446",
+   "date": "2026-12-20T13:34:49+00:00"
   },
   {
    "source": "infobae",
-   "title": "Padres del joven Olín Hernando Vargas participan en marcha de zapatistas y madres buscadoras",
-   "link": "https://www.infobae.com/mexico/2026/12/20/padres-del-joven-olin-hernando-vargas-participan-en-marcha-de-zapatillas-y-madres-buscadoras/",
-   "summary": "El joven estudiante de la UNAM fue hallado sin vida en Tlalpan el pasado 17 de diciembre",
-   "image": "https://www.infobae.com/resizer/v2/WEE2PZ54JFAAVM7NYF5L5TYFIM.jpg?auth=542e026649d967924e02df17cbb24aff49145e7dea4a7cb80dcccd38efdad671&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T12:39:39+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El cheque de Bessent y el fin de las PASO le dan un gran impulso al Gobierno para enfrentar el año electoral",
-   "link": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/",
-   "summary": "El cierre de diciembre muestra al oficialismo fortalecido, pero todavía lejos de asegurar una victoria en los próximos comicios. Consolidar la estabilidad financiera y crecer aunque sea poco serán claves para mantener el repunte",
-   "image": "https://www.infobae.com/resizer/v2/NCKRWZLTJ5EC7NS6BPN2FAEEEM.jpeg?auth=bb5456ac1209ca6fb5d2d2206e8c1e38b3059b968c9a3c9aa297f095ac97e07e&smart=true&width=2048&height=1181",
-   "date": "2026-12-20T12:38:58+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Video | Mujer colapsó durante un operativo de tránsito en Yopal; redes cuestionan la actuación policial",
-   "link": "https://www.infobae.com/colombia/2026/12/20/video-mujer-colapso-durante-un-operativo-de-transito-en-yopal-redes-cuestionan-la-actuacion-policial/",
-   "summary": "El episodio abrió discusiones en redes sociales sobre las inmovilizaciones de vehículos y la actuación de las autoridades",
-   "image": "https://www.infobae.com/resizer/v2/4CQQPY6LKJGQFPC7XK5RTPJSEE.jpg?auth=476a9a96b8dd5580a62997796a589e8d492bc9c1e2e8c4f9ee5820ff99ca5997&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T12:37:33+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Steam tiene cuatro juegos gratis para PC con zombis, mercenarios y desafíos",
-   "link": "https://www.infobae.com/tecno/2026/12/20/steam-tiene-cuatro-juegos-gratis-para-pc-con-zombis-mercenarios-y-desafios/",
-   "summary": "Las propuestas incluyen supervivencia, carreras, cartas y estrategia competitiva, con modalidades individuales, cooperativas y multijugador que permiten elegir experiencias según las preferencias de cada usuario",
-   "image": "https://www.infobae.com/resizer/v2/53EXSNRI65E55C7H6XNZ4FOHFA.jpg?auth=5040f1d8935f2bb34404c26f88cade85ceeb84ec1c940903ae0d24191d42a5be&smart=true&width=1920&height=960",
-   "date": "2026-12-20T12:37:07+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Precio del GNV, GLP, diésel y gasolina en Perú para hoy, domingo 20 de diciembre de 2026",
-   "link": "https://www.infobae.com/peru/2026/12/20/precio-del-gnv-glp-diesel-y-gasolina-en-peru-para-hoy-domingo-20-de-diciembre-de-2026/",
-   "summary": "Los montos declarados en Facilito de Osinergmin muestran brechas de hasta S/ 10,94 por galón entre grifos de Lima. La Molina registró el mayor valor de gasohol premium y el Rímac, el de diésel B5 S-50 UV",
-   "image": "https://www.infobae.com/resizer/v2/KFG6Y6VXLJCZBKBPNJIUB53QQI.png?auth=ce78e3c1896ca6f1bcd3e774595c3eab8f5f9bdba35f2facfeacf0340744ab54&smart=true&width=2752&height=1536",
-   "date": "2026-12-20T12:32:30+00:00"
+   "title": "Frenar la IA por falta de comprensión humana “es una mirada poco común de prudencia”: Dario Amodei, CEO Anthropic",
+   "link": "https://www.infobae.com/tecno/2026/12/20/frenar-la-ia-por-falta-de-comprension-humana-es-una-mirada-poco-comun-de-prudencia-dario-amodei-ceo-anthropic/",
+   "summary": "El ejecutivo señalo que las empresas tech deben priorizar barreras frente a amenazas de ciberseguridad, armas biológicas y automatización de empleos",
+   "image": "https://www.infobae.com/resizer/v2/INM4IO4EZZEHVA5G2ZGESGK3SY.JPG?auth=ce0cb9bb925f2e19a6cffad1a49b199683333a792bdcdceb2e733dd0ada08976&smart=true&width=1830&height=1030",
+   "date": "2026-12-20T13:33:32+00:00"
   }
  ]
 }
