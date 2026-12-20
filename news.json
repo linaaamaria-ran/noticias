@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:47:55.634005+00:00",
+ "generated_at": "2026-12-20T08:39:59.183191+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -146,6 +146,14 @@
   },
   {
    "source": "eltiempo",
+   "title": "Emergencia en el Catatumbo por ataques con drones cargados de explosivos en Tibú y El Tarra: reportan varios heridos",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/emergencia-en-el-catatumbo-por-ataques-con-drones-cargados-de-explosivos-en-tibu-y-el-tarra-reportan-varios-heridos-3610722",
+   "summary": "Reportes preliminares señalan afectaciones a civiles y mantienen en alerta a las autoridades.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b278a0f5854a.r_d.1060-121-0.jpeg",
+   "date": "2026-12-20T08:05:41+00:00"
+  },
+  {
+   "source": "eltiempo",
    "title": "Noches de Feria 2026: El InterContinental Cali vuelve a ser el epicentro del lujo, la salsa y la tradición decembrina",
    "link": "https://www.eltiempo.com/colombia/noches-de-feria-2026-el-intercontinental-cali-vuelve-a-ser-el-epicentro-del-lujo-la-salsa-y-la-tradicion-decembrina-3610720",
    "summary": "Del 26 al 30 de diciembre, la ciudad se prepara para cuatro veladas temáticas con un cartel de lujo que reúne a leyendas de la salsa y tropical.",
@@ -201,76 +209,68 @@
    "date": "2026-12-19T23:32:28+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
-   "link": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672",
-   "summary": "La celebración se realizó en las instalaciones del Club de Leones, espacio que acoge a los menores tras los daños por el terremoto.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26fd285e1d6.jpeg",
-   "date": "2026-12-19T22:06:31+00:00"
+   "source": "infobae",
+   "title": "La borrasca Diane aún trae vientos muy fuertes, lluvia y frío en gran parte del país este domingo: ya ha causado cientos de incidentes atendidos por los bomberos",
+   "link": "https://www.infobae.com/espana/2026/12/20/la-borrasca-diane-aun-trae-vientos-muy-fuertes-lluvia-y-frio-en-gran-parte-del-pais-este-domingo-ya-ha-causado-cientos-de-incidentes-atendidos-por-los-bomberos/",
+   "summary": "El episodio también dejará tormentas en los Pirineos y el Cantábrico, además de un descenso generalizado de las temperaturas máximas",
+   "image": "https://www.infobae.com/resizer/v2/CH2FOZHRYNHUPFYWFSKS2LC6NY.jpg?auth=f2b56534aa9d1a27ceb4d116a41c87cb3efb336866078c67d8a054c170aabdd0&smart=true&width=1920&height=1355",
+   "date": "2026-12-20T08:33:47+00:00"
   },
   {
    "source": "infobae",
-   "title": "Gadi Eisenkot conversó con el presidente Emiratos Árabes Unidos y acordaron desarrollar la cooperación en seguridad y tecnología",
-   "link": "https://www.infobae.com/america/mundo/2026/12/20/gadi-eisenkot-converso-con-el-presidente-emiratos-arabes-unidos-y-acordaron-desarrollar-la-cooperacion-en-seguridad-y-tecnologia/",
-   "summary": "El jefe de Gobierno israelí elogió durante la llamada la “decisión histórica” del líder emiratí de suscribir los Acuerdos de Abraham y ratificó su intención de fortalecer el vínculo entre los dos Estados",
-   "image": "https://www.infobae.com/resizer/v2/KA2NOEEMU5HFZBYD7HQV74HMT4.jpg?auth=dec3550bbb7ab64d130c8e47b6c5f4401cc48d430fced382c08458a15634a8ec&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T07:34:16+00:00"
+   "title": "Triplex de la Once sorteo 5: Resultados de hoy 20 diciembre",
+   "link": "https://www.infobae.com/espana/2026/12/20/triplex-de-la-once-sorteo-5-resultados-de-hoy-20-diciembre/",
+   "summary": "Con las loterías de Juegos Once no solo tienes la opción de ganar varios euros en premios, sino que parte del dinero recaudado se destina a beneficios sociales",
+   "image": "https://www.infobae.com/resizer/v2/M4IGPZPSXRGJDHCD6HBQ6NGUL4.jpg?auth=b3b89ae6d4fa300f3bea8a5e1d0e68038a5ee2172547da08bd47332f48408e1e&smart=true&width=1920&height=1080",
+   "date": "2026-12-20T08:31:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "El rescate en la mina de la India cumple una semana sin hallar aún nuevos supervivientes",
-   "link": "https://www.infobae.com/america/agencias/2026/12/20/el-rescate-en-la-mina-de-la-india-cumple-una-semana-sin-hallar-aun-nuevos-supervivientes/",
+   "title": "Controlan un incendio en el Puerto de Gijón por el temporal que afectó a coches eléctricos",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/controlan-un-incendio-en-el-puerto-de-gijon-por-el-temporal-que-afecto-a-coches-electricos/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T07:30:36+00:00"
+   "date": "2026-12-20T08:30:41+00:00"
   },
   {
    "source": "infobae",
-   "title": "Un terremoto de magnitud 5,7 causa cinco heridos en el este de Turquía",
-   "link": "https://www.infobae.com/america/agencias/2026/12/20/un-terremoto-de-magnitud-57-causa-cinco-heridos-en-el-este-de-turquia/",
+   "title": "Irán busca rutas alternativas para exportar petróleo ante el bloqueo naval de EEUU",
+   "link": "https://www.infobae.com/america/agencias/2026/12/20/iran-busca-rutas-alternativas-para-exportar-petroleo-ante-el-bloqueo-naval-de-eeuu/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T07:30:19+00:00"
+   "date": "2026-12-20T08:30:22+00:00"
   },
   {
    "source": "infobae",
-   "title": "Un eclipse anular de Sol y otro penumbral de Luna marcan el invierno que comienza mañana",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/un-eclipse-anular-de-sol-y-otro-penumbral-de-luna-marcan-el-invierno-que-comienza-manana/",
+   "title": "Vecinos de la provincia de Valladolid se movilizan contra una planta de biometano en plena Ribera del Duero: “Se está sacrificando a la España vaciada”",
+   "link": "https://www.infobae.com/espana/2026/12/19/vecinos-de-la-provincia-de-valladolid-se-movilizan-contra-una-planta-de-biometano-en-plena-ribera-del-duero-se-esta-sacrificando-a-la-espana-vaciada/",
+   "summary": "La empresa Nortiben Green Energy XIII proyecta una instalación entre Fompedraza y Campaspero con capacidad para tratar 75 toneladas diarias de residuos agroganaderos. Los vecinos temen un aumento del tráfico pesado, malos olores y daños sobre las aguas subterráneas",
+   "image": "https://www.infobae.com/resizer/v2/5GQC3OXTQBCQTJLNTCFX7AHYVY.jpg?auth=efed2c5259553db37c722ec6b59bf49c49769acf423fbb189ac4756193f4d01d&smart=true&width=1200&height=900",
+   "date": "2026-12-20T08:27:27+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El jamón para Navidad llegó con el \"Black Friday\" para salvar repuntes en el precio",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/el-jamon-para-navidad-llego-con-el-black-friday-para-salvar-repuntes-en-el-precio/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T07:18:34+00:00"
+   "date": "2026-12-20T08:16:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Ari Telch habla tras ser detenido nuevamente por un conflicto vecinal en Cuernavaca",
-   "link": "https://www.infobae.com/mexico/2026/12/20/ari-telch-habla-tras-ser-detenido-nuevamente-por-un-conflicto-vecinal-en-cuernavaca/",
-   "summary": "El actor confirmó su arresto en redes sociales y aseguró que el conflicto con el administrador de su condominio continúa",
-   "image": "https://www.infobae.com/resizer/v2/2V6OIVL4FZC5XHTOCV3PREV4OE.jpg?auth=a3f3c27831d5b6c1174b4def72c0901ee2e8f69e405eba0c080ddf9d13577d31&smart=true&width=1920&height=1080",
-   "date": "2026-12-20T07:18:22+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Las curiosidades de la Lotería de Navidad que no todos conocen",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/las-curiosidades-de-la-loteria-de-navidad-que-no-todos-conocen/",
+   "title": "El proceso de investidura se abre paso con la constitución este miércoles de las Cortes",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/20/el-proceso-de-investidura-se-abre-paso-con-la-constitucion-este-miercoles-de-las-cortes/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T07:18:18+00:00"
+   "date": "2026-12-20T08:16:02+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Govern catalán impulsa una ley antiburocracia para conceder licencias de obra en un mes",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/20/el-govern-catalan-impulsa-una-ley-antiburocracia-para-conceder-licencias-de-obra-en-un-mes/",
+   "title": "Portugal prepara plataforma de 'streaming' para difundir su patrimonio cinematográfico",
+   "link": "https://www.infobae.com/america/agencias/2026/12/20/portugal-prepara-plataforma-de-streaming-para-difundir-su-patrimonio-cinematografico/",
    "summary": "",
    "image": null,
-   "date": "2026-12-20T07:18:01+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Defensas antiaéreas rusas derriban casi medio millar de drones ucranianos",
-   "link": "https://www.infobae.com/america/agencias/2026/12/20/defensas-antiaereas-rusas-derriban-casi-medio-millar-de-drones-ucranianos/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-20T07:17:43+00:00"
+   "date": "2026-12-20T08:15:43+00:00"
   }
  ]
 }
