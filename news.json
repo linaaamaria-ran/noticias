@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:37:55.703494+00:00",
+ "generated_at": "2026-12-21T23:32:36.900937+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,62 @@
  "items": [
   {
    "source": "semana",
+   "title": "Los arriendos en Bogotá pueden variar hasta un 66 % entre viviendas del mismo barrio: ¿por qué?",
+   "link": "https://www.semana.com/economia/capsulas/articulo/los-arriendos-en-bogota-pueden-variar-hasta-un-66-entre-viviendas-del-mismo-barrio-por-que/202653/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/JZDEMVU3NZCIXBRJ4RNIX3LYS4.jpeg?auth=8eea8c6d7bf9da471ea52408a9a7fc656f60659478f96c97e9f4fddb81c7cf38&smart=true&width=1600&height=1200",
+   "date": "2026-12-21T23:14:53+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "“Es inocente”: Natalia Streignard, protagonista de Mi gorda bella, pide libertad para su hermano detenido en Venezuela",
+   "link": "https://www.semana.com/gente/articulo/es-inocente-natalia-streignard-protagonista-de-mi-gorda-bella-pide-libertad-para-su-hermano-detenido-en-venezuela/202652/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GLIFOHLHSRA7NJF77JGAI5UFUA.jpg?auth=b3e5c922951b3c00cd45dadcb640c179403b1f6ac56223dda716e428842f15b1&smart=true&width=1280&height=720",
+   "date": "2026-12-21T23:03:52+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Escobar Rider entregó 100 bicicletas a niños de sectores vulnerables de Pereira",
+   "link": "https://www.semana.com/economia/capsulas/articulo/escobar-rider-entrego-100-bicicletas-a-ninos-de-sectores-vulnerables-de-pereira/202637/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YAVG2KCCQ5EH5NQT6IRQKLRKOA.jpeg?auth=6726d71ab548019ae335dd7820e6a4bf525e26e717c759218c92f107171a762e&smart=true&width=2847&height=1601",
+   "date": "2026-12-21T23:00:37+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Repetto se codea con Palmeiras, Flamengo y Boca Juniors: importante nominación en Sudamérica gracias a Santa Fe",
+   "link": "https://www.semana.com/deportes/articulo/repetto-se-codea-con-palmeiras-flamengo-y-boca-juniors-importante-nominacion-en-sudamerica-gracias-a-santa-fe/202647/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/BR6JC36HIZCZPP5PNVEDNLQLWY.jpg?auth=819e7c2a78aa803dfc3343c2b2e3e694636d6510817903755474a5c74c3c9ccb&smart=true&width=1280&height=720",
+   "date": "2026-12-21T22:55:47+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Tragedia en la salida de Bogotá por la calle 80: motociclista falleció en accidente de tránsito",
+   "link": "https://www.semana.com/nacion/articulo/tragedia-en-la-salida-de-bogota-por-la-calle-80-motociclista-fallecio-en-accidente-de-transito/202640/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GLCGDLN5LZHKNB46H7XMWRDGVQ.jpg?auth=360bd72b9817735406ed22b3162330fb68c73e2c3c76fbe0eaf19ce40250ac6d&smart=true&width=5220&height=3467",
+   "date": "2026-12-21T22:50:40+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Lo que construimos juntos es lo que permanece",
+   "link": "https://www.semana.com/mujeres/opinion/articulo/lo-que-construimos-juntos-es-lo-que-permanece/202638/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/7RBKUQ67DJBF5DKEHWHSXPQS64.jpg?auth=3ed4487b10b1b7c8b441278bd6bbd1d3ef9571a55ce7c174440251e0cee91c6a&smart=true&width=2452&height=1380",
+   "date": "2026-12-21T22:48:38+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Cambios en la Casa Militar: Abelardo De La Espriella ordenó salida del contraalmirante John Henry Ruiz; ya tiene su reemplazo",
+   "link": "https://www.semana.com/politica/articulo/cambios-en-la-casa-militar-abelardo-de-la-espriella-ordeno-salida-del-contraalmirante-john-henry-ruiz-ya-tiene-su-reemplazo/202657/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DKKAGL5U3VGO3KLE5BEUYV57CQ.jpg?auth=cbad1bf5e1c01ef41d445c75481ccafc290de64fe7ff62698b6d97f2eab73d22&smart=true&width=1280&height=720",
+   "date": "2026-12-21T22:39:57+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Atentado contra empresa acuícola en Huila enciende las alarmas por amenazas y extorsiones a productores",
    "link": "https://www.semana.com/nacion/articulo/atentado-contra-empresa-acuicola-en-huila-enciende-las-alarmas-por-amenazas-y-extorsiones-a-productores/202617/",
    "summary": "",
@@ -89,60 +145,20 @@
    "date": "2026-12-21T22:33:17+00:00"
   },
   {
-   "source": "semana",
-   "title": "Santander de Quilichao apuesta por el turismo de naturaleza y busca posicionarse como destino de avistamiento de aves",
-   "link": "https://www.semana.com/nacion/articulo/santander-de-quilichao-apuesta-por-el-turismo-de-naturaleza-y-busca-posicionarse-como-destino-de-avistamiento-de-aves/202604/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HDOMV7A56BEIVOK222XEYLR76A.jpeg?auth=44618e902df5844bdcb4d709992f75977e7115486f816f717bb2b2802c5453ee&smart=true&width=1440&height=961",
-   "date": "2026-12-21T22:30:04+00:00"
+   "source": "eltiempo",
+   "title": "Video | Despliegue aéreo militar en combates en resguardo de Silvia, donde un bus quedó en medio de disparos: \"¡Ay, Dios mío!, ¿qué se hizo mi papá?'",
+   "link": "https://www.eltiempo.com/colombia/cali/video-despliegue-aereo-militar-en-combates-en-resguardo-de-silvia-donde-un-bus-quedo-en-medio-de-disparos-ay-dios-mio-que-se-hizo-mi-papa-3611068",
+   "summary": "Los ocupantes del vehículo tuvieron que resguardarse en el piso mientras se escuchaban ráfagas de fusil y lamentos de angustia.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29ad4c6f3b3.r_d.287-432-2.jpeg",
+   "date": "2026-12-21T23:16:23+00:00"
   },
   {
-   "source": "semana",
-   "title": "Agentes de IA de OpenAI se salieron de control: escribieron poemas, organizaron una boda y crearon una ‘hija’",
-   "link": "https://www.semana.com/tecnologia/articulo/agentes-de-ia-de-openai-se-salieron-de-control-escribieron-poemas-organizaron-una-boda-y-crearon-una-hija/202653/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/KUJZDT2DFVFUVJNANW6Z2B4N7Y.jpg?auth=b69ba26d9e1f87c8f7629c2a84783200e2e6076f49b7476a7b87b86e57b4ed31&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T22:25:53+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Lotería La Antioqueñita Día y Tarde: resultados del lunes 21 de diciembre de 2026",
-   "link": "https://www.semana.com/loterias/articulo/loteria-la-antioquenita-resultados/202626/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/JH53SYDTARBQFI7AE53PLDTMTU.png?auth=fdbd5b1fabb4a5798fecfd51cde06066a29702144f54c6cb060f5d9f395b522a&smart=true&width=1366&height=768",
-   "date": "2026-12-21T22:25:15+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Sale de Junior de Barranquilla y dos clubes del FPC lo quieren: bicampeón mueve el mercado",
-   "link": "https://www.semana.com/deportes/articulo/sale-de-junior-de-barranquilla-y-dos-clubes-del-fpc-lo-quieren-bicampeon-mueve-el-mercado/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VHUVNWEIG5EWVCB5TMY6WF75PU.png?auth=1c6e54e58f848dafa4edda183ba19df39df5790086443885de2e0dde52ef5969&smart=true&width=1280&height=720",
-   "date": "2026-12-21T22:18:20+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "¿Un pueblo dentro de otro? El curioso atractivo que puede visitar en Caldas",
-   "link": "https://www.semana.com/turismo/articulo/un-pueblo-dentro-de-otro-el-curioso-atractivo-que-puede-visitar-en-caldas/202615/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6KV7UKH6RJDWXCD7RPLABDIDYA.jpg?auth=940754fa94ea2b64a3fc7acaeaab6f30fbb6d41d1f730a4cef520df56788eca3&smart=true&width=3090&height=1887",
-   "date": "2026-12-21T22:14:15+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "“Claudia Sheinbaum, en su traje de Darth Vader, justifica a la dictadura asesina en Cuba”: le dicen a la presidenta de México",
-   "link": "https://www.semana.com/mundo/articulo/claudia-sheinbaum-en-su-traje-de-darth-vader-justifica-a-la-dictadura-asesina-en-cuba-le-dicen-a-la-presidenta-de-mexico/202659/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/ZRU7C4ZONFAKLNMDIJMJR47KAQ.png?auth=1af652d732797876bac8573b854ab88ff9841971ec3f2566cdc0d9364d65bb7c&smart=true&width=709&height=415",
-   "date": "2026-12-21T22:06:59+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "¿Usar buses de TransMilenio en vez de RegioTram? La propuesta que hizo Enrique Peñalosa",
-   "link": "https://www.semana.com/vehiculos/articulo/usar-buses-de-transmilenio-en-vez-de-regiotram-la-propuesta-que-hizo-enrique-penalosa/202651/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6NKYJUBEVNGOZF7LY3V5JSRALE.jpg?auth=850b30588ec3260ca94380e32f8261e7ab9814d85a2f6237e51a28739f84fbe7&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T22:04:51+00:00"
+   "source": "eltiempo",
+   "title": "Revelan la identidad de las ocho víctimas de la masacre en Quinchía, Risaralda: entre los asesinados hay dos menores de edad",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/revelan-la-identidad-de-las-ocho-victimas-de-la-masacre-en-quinchia-risaralda-entre-los-asesinados-hay-dos-menores-de-edad-3611016",
+   "summary": "Hombres dispararon a un grupo de jóvenes que estaban en un sector de la vía que comunica a Irra con el casco urbano de Quinchía.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/21/6b298b1ea6cac.png",
+   "date": "2026-12-21T22:54:13+00:00"
   },
   {
    "source": "eltiempo",
@@ -159,14 +175,6 @@
    "summary": "Las autoridades judiciales ya adelantan los actos urgentes para identificar a los responsables del ataque.",
    "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29a283bf843.r_d.818-445-0.png",
    "date": "2026-12-21T22:25:53+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Revelan la identidad de las ocho víctimas de la masacre en Quinchía, Risaralda: entre los asesinados hay dos menores de edad",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/revelan-la-identidad-de-las-ocho-victimas-de-la-masacre-en-quinchia-risaralda-entre-los-asesinados-hay-dos-menores-de-edad-3611016",
-   "summary": "Hombres dispararon a un grupo de jóvenes que estaban en un sector de la vía que comunica a Irra con el casco urbano de Quinchía.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/21/6b298b1ea6cac.png",
-   "date": "2026-12-21T22:15:24+00:00"
   },
   {
    "source": "eltiempo",
@@ -201,76 +209,68 @@
    "date": "2026-12-21T21:18:33+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Con deporte, educación para la tercera edad y obras lideradas por sus propios habitantes, un sector deprimido de Cartagena cambió su destino",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/con-deporte-educacion-para-la-tercera-edad-y-obras-lideradas-por-sus-propios-habitantes-un-sector-deprimido-de-cartagena-cambio-su-destino-3610970",
-   "summary": "Residentes interveniene directamente en la planeación, ejecución y mantenimiento de las obras priorizadas.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/21/6b29672f04c7c.jpeg",
-   "date": "2026-12-21T20:37:14+00:00"
+   "source": "infobae",
+   "title": "Sismo de 4.3 de magnitud se registra en Chiapas",
+   "link": "https://www.infobae.com/mexico/2026/12/21/sismo-de-43-de-magnitud-se-registra-en-chiapas/",
+   "summary": "El movimiento sísmico sucedió a las 16:11 horas, a una distancia de 45 km de Cintalapa y tuvo una profundidad de 197.0 km",
+   "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T23:31:14+00:00"
   },
   {
    "source": "infobae",
-   "title": "Movilidad en Bogotá en vivo hoy, 21 de diciembre: mejora el tránsito en la salida por la Calle 80 tras siniestro vial con una víctima fatal",
-   "link": "https://www.infobae.com/colombia/2026/12/21/movilidad-en-bogota-en-vivo-hoy-21-de-diciembre-tres-incidentes-afectan-la-circulacion-en-las-primeras-horas-de-la-manana/",
-   "summary": "Conozca el estado de los principales corredores viales en la capital, de acuerdo con los infoormes de la Secretaría de Movilidad",
-   "image": "https://www.infobae.com/resizer/v2/2GGIN4TFNVBPDPSOIOGCKC4GGE.jpg?auth=53501f17503d38c9642efe3bfe9c70ff0ac8ece48a33b9181bab1050cc2d4ad6&smart=true&width=1720&height=1144",
-   "date": "2026-12-21T22:34:38+00:00"
+   "title": "Todos los secretos de la mega boda de Tini Stoessel y Rodrigo de Paul: su emotiva entrada sola, la torre de Rapunzel y un “vals moderno”",
+   "link": "https://www.infobae.com/teleshow/2026/12/21/todos-los-secretos-de-la-mega-boda-de-tini-stoessel-y-rodrigo-de-paul-su-emotiva-entrada-sola-la-torre-de-rapunzel-y-el-vals-moderno/",
+   "summary": "Yanina Latorre, invitada al casamiento, contó con lujo de detalles la mega fiesta de la cantante con el futbolista que reunió a 300 invitados en una ceremonia exclusivísima",
+   "image": "https://www.infobae.com/resizer/v2/52LR4MOGXNE7DH6LN5K67D5DJU.jpg?auth=6066bc7442885bcfa016668e5a6f0d818ec334875d83a3aa7213b158c6cdccbf&smart=true&width=1080&height=810",
+   "date": "2026-12-21T23:31:11+00:00"
   },
   {
    "source": "infobae",
-   "title": "‘The Walking Dead’ y sus spin-off llegan a Netflix en 2027: estas son las series y fechas de estreno",
-   "link": "https://www.infobae.com/mexico/2026/12/21/the-walking-dead-y-sus-spin-off-llegan-a-netflix-en-2027-estas-son-las-series-y-fechas-de-estreno/",
-   "summary": "Las historias de Rick Grimes, Daryl Dixon y otros personajes llegarán progresivamente al servicio de streaming",
-   "image": "https://www.infobae.com/resizer/v2/PIR66ONBFVCZTMP74R7G3TCGY4.jpg?auth=4ae8bc416866d2aed947767ef87753db25e864bc7d37c85d7ecc7df88ab7263f&smart=true&width=1535&height=863",
-   "date": "2026-12-21T22:34:00+00:00"
+   "title": "Canciller destaca impacto económico de la visita de León XIV al Perú: más de un millón de visitantes y S/680 millones generados",
+   "link": "https://www.infobae.com/peru/2026/12/21/canciller-destaca-impacto-economico-de-la-visita-de-leon-xiv-al-peru-mas-de-un-millon-de-visitantes-y-s680-millones-generados/",
+   "summary": "El Ministerio de Relaciones Exteriores distinguió a representantes de compañías, gremios e instituciones que contribuyeron con transporte, alimentación, atención médica y otros servicios durante el recorrido apostólico",
+   "image": "https://www.infobae.com/resizer/v2/VP5T63WEQZCQHMRTIC4DV42ROA.png?auth=b550035086025d81f92b28c2e7c5d97df25f620e4c376711c085541998c67f39&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T23:31:10+00:00"
   },
   {
    "source": "infobae",
-   "title": "Muere exjugador del club León en accidente: tenía 25 años",
-   "link": "https://www.infobae.com/mexico/deportes/2026/12/21/muere-exjugador-del-club-leon-en-accidente-tenia-25-anos/",
-   "summary": "En el siniestro también fallecieron su hermana y sobrina, tuvieron un percance automovilístico en la carretera hacia Zacatecas",
-   "image": "https://www.infobae.com/resizer/v2/IFR4WMRIPVGXFESSA43GGTGQ5A.png?auth=50d51e7ed8b39a2ba5e9fb204931bfe815f7d2f193624bce5b0b1db19d3e5f55&smart=true&width=2752&height=1536",
-   "date": "2026-12-21T22:33:09+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Tras la arremetida de Gerardo Morales, el gobernador Sadir echó a todos sus funcionarios para depurar el Gobierno",
-   "link": "https://www.infobae.com/politica/2026/12/21/tras-la-arremetida-de-gerardo-morales-el-gobernador-sadir-echo-a-todos-sus-funcionarios-para-depurar-el-gobierno/",
-   "summary": "El mandatario de Jujuy pidió formalmente las renuncias este lunes. El hermano de su antecesor, Freddy Morales, es el jefe de Gabinete, entre ministros y directores que responden al caudillo radical, quien regresó a la provincia y cuestionó el liderazgo actual",
-   "image": "https://www.infobae.com/resizer/v2/2ATNASZG3BEU3HSSK3FELVT25E.jpg?auth=fee39e5f524420b6c006d9d7a5e375db1d2340a2d6aac474ec5eded98162cd14&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T22:33:05+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Flavia Palmiero, crítica con Tini Stoessel y Rodrigo De Paul: “Ellos no se casaron; bodas eran las de antes”",
-   "link": "https://www.infobae.com/teleshow/2026/12/21/flavia-palmiero-critica-con-tini-stoessel-y-rodrigo-de-paul-ellos-no-se-casaron-bodas-eran-las-de-antes/",
-   "summary": "La conductora puso en duda el rótulo que se le dio al encuentro y debatió con sus panelistas sobre el trato hacia los cronistas",
-   "image": "https://www.infobae.com/resizer/v2/P27SGD7B3RGNTELI25JHPTHTHA.jpg?auth=bf35c653a6acc3329700fd388b7a664e82931dac90718eb9c9803709fc4cc538&smart=true&width=1980&height=1090",
-   "date": "2026-12-21T22:32:27+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El Congreso de Estados Unidos aprobó nuevas restricciones a la exportación de chips para limitar el acceso de China",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/21/el-congreso-de-estados-unidos-aprobo-nuevas-restricciones-a-la-exportacion-de-chips-para-limitar-el-acceso-de-china/",
-   "summary": "La iniciativa establece controles para impedir que semiconductores avanzados lleguen a territorio chino por vías indirectas, amplía la supervisión parlamentaria sobre las licencias comerciales y podría afectar a empresas de países aliados de Washington, especialmente en Europa",
-   "image": "https://www.infobae.com/resizer/v2/VS2FSU6OHZEWZDZZNGBKKQIH2E.JPG?auth=a6ac2c0825b018cf97b369a55ba7e254dabe02feef2b62ef919322a47d7b2556&smart=true&width=8192&height=5464",
-   "date": "2026-12-21T22:31:40+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Jensen Huang se disculpa con el personal de NVIDIA tras el escándalo: \"Les fallé\"",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/jensen-huang-se-disculpa-con-el-personal-de-nvidia-tras-el-escandalo-les-falle/",
+   "title": "Lo que especialistas y la Asociación Mexicana de Diabetes recomiendan ante hormigueo, calambres o entumecimiento frecuentes",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/lo-que-especialistas-y-la-asociacion-mexicana-de-diabetes-recomiendan-ante-hormigueo-calambres-o-entumecimiento-frecuentes/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T22:31:32+00:00"
+   "date": "2026-12-21T23:31:09+00:00"
   },
   {
    "source": "infobae",
-   "title": "El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la Senado",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/21/el-psoe-pacta-ceder-un-puesto-a-erc-en-la-mesa-del-congreso-y-otro-a-frente-amplio-en-la-senado/",
+   "title": "Detuvieron a dos señalados miembros de Los Pachencas en Bosconia, Cesar: trasportaban armas y municiones",
+   "link": "https://www.infobae.com/colombia/2026/12/21/detuvieron-a-dos-senalados-miembros-de-los-pachencas-en-bosconia-cesar-trasportaban-armas-y-municiones/",
+   "summary": "Los ocupantes de una motocicleta fueron interceptados tras desatender una orden policial cerca del río Ariguaní",
+   "image": "https://www.infobae.com/resizer/v2/O2ZSQ2V5YFBVZO6BMNHQSKX5VU.jpg?auth=ff6fc0f695c310319f6db84e9d7020bbe8271088ca5faedda5ff7c16d108cc93&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T23:31:03+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El uruguayo Mathías Laborda ficha con los Pumas UNAM",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/el-uruguayo-mathias-laborda-ficha-con-los-pumas-unam/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/AFTPY2HIB5FQTG5DJWXOTCEB7M.jpg?auth=2bdd5cdc5d04ee3da6e4929d96da2e3ba3ea8b97d64a0876fa0cf9cc94ed66bc&smart=true&width=1600&height=1067",
-   "date": "2026-12-21T22:31:19+00:00"
+   "image": null,
+   "date": "2026-12-21T23:30:51+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El autor de la masacre racista en Búfalo (EEUU) es declarado culpable en juicio federal",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/el-autor-de-la-masacre-racista-en-bufalo-eeuu-es-declarado-culpable-en-juicio-federal/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-21T23:30:31+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Luisito Comunica y Ary Tenorio anuncian boda: el anillo de compromiso llega luego de seis años de noviazgo",
+   "link": "https://www.infobae.com/mexico/2026/12/21/luisito-comunica-y-ary-tenorio-anuncian-boda-el-anillo-de-compromiso-llega-luego-de-seis-anos-de-noviazgo/",
+   "summary": "Tras varios años de relación la pareja de influencers dará el paso al altar",
+   "image": "https://www.infobae.com/resizer/v2/F6VRQAXCNFAV5LKA4YNJOHPNWI.png?auth=5b93f534302dd0905cf3e8e1538e4c0c369e7e18085bfae7e4e6bcabe3348dee&smart=true&width=2752&height=1536",
+   "date": "2026-12-21T23:29:51+00:00"
   }
  ]
 }
