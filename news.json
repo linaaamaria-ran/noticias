@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:20:49.191661+00:00",
+ "generated_at": "2026-12-21T08:56:17.754447+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,22 @@
  "items": [
   {
    "source": "semana",
+   "title": "Miguel Gómez Martínez celebra la aprobación de la Ley de Rescate: “Es un punto de inflexión”",
+   "link": "https://www.semana.com/politica/articulo/miguel-gomez-martinez-celebra-la-aprobacion-de-la-ley-de-rescate-es-un-punto-de-inflexion/202653/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WGOGQN5VRNC6TLFJ53UPUP7TBQ.jpg?auth=654c20a881eb3a765e0574274db89b24119248635cf2139a428a9842f942cf81&smart=true&width=2000&height=1125",
+   "date": "2026-12-21T07:47:53+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Abelardo De La Espriella celebra aprobación de la Ley de Rescate Fiscal: “Sin mermelada, sin puestos, sin contratos”",
+   "link": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-celebra-aprobacion-de-la-ley-de-rescate-fiscal-asi-prendemos-las-maquinas-de-la-economia/202617/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MNL4FAZLPVE4RIYG522L3DWIP4.jpg?auth=0be94f68e3034f5f589fbacc5ad70b60286556abf3034e2c14f959ac71286cb8&smart=true&width=1280&height=720",
+   "date": "2026-12-21T07:28:34+00:00"
+  },
+  {
+   "source": "semana",
    "title": "Congreso aprobó la Ley de Rescate Fiscal: conozca las claves de la iniciativa",
    "link": "https://www.semana.com/politica/articulo/congreso-aprobo-la-ley-de-rescate-fiscal-conozca-las-claves-de-la-iniciativa/202659/",
    "summary": "",
@@ -90,15 +106,7 @@
   },
   {
    "source": "semana",
-   "title": "Abelardo De La Espriella celebra aprobación de la Ley de Rescate Fiscal: “Así prendemos las máquinas de la economía”",
-   "link": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-celebra-aprobacion-de-la-ley-de-rescate-fiscal-asi-prendemos-las-maquinas-de-la-economia/202617/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MNL4FAZLPVE4RIYG522L3DWIP4.jpg?auth=0be94f68e3034f5f589fbacc5ad70b60286556abf3034e2c14f959ac71286cb8&smart=true&width=1280&height=720",
-   "date": "2026-12-21T07:12:17+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "🔴 EN VIVO | Ley de Rescate Económico: Senado y Cámara aprobaron informe de conciliación",
+   "title": "Ley de Rescate Económico: Senado y Cámara aprobaron informe de conciliación. Reviva el minuto a minuto de la jornada",
    "link": "https://www.semana.com/politica/articulo/en-vivo-conciliacion-de-la-ley-de-rescate-economico-siga-minuto-a-minuto-las-plenarias-de-camara-y-senado-hoy/202639/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FDVMSFBOSJGCTINKSDKDI7PR3A.jpg?auth=2ab70a1e35f847832527d75eb938dfc479d641d4a6157a20c64b0e2e5ebcdef9&smart=true&width=1200&height=800",
@@ -137,12 +145,36 @@
    "date": "2026-12-21T02:46:16+00:00"
   },
   {
-   "source": "semana",
-   "title": "La senadora Julia Correa le pide a la representante Catherine Juviano que “respete al Senado”; estos son los detalles",
-   "link": "https://www.semana.com/confidenciales/articulo/la-senadora-julia-correa-le-pide-a-la-representante-catherine-juviano-que-respete-al-senado-estos-son-los-detalles/202656/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VBTZFJCECFC7RFRYVLMSDQFMW4.jpg?auth=794b04df46347b0ab81c4c654fb7966a79f0e9e71c068dda4bfe67d5164ff9e4&smart=true&width=1280&height=720",
-   "date": "2026-12-21T02:43:56+00:00"
+   "source": "eltiempo",
+   "title": "Pico y placa en Bucaramanga para el lunes 21 de diciembre de 2026: horarios y placas con restricción",
+   "link": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-lunes-21-de-diciembre-de-2026-horarios-y-placas-con-restriccion-3610384",
+   "summary": "La medida estará vigente durante 14 horas continuas. Consulte las placas restringidas y la programación correspondiente a la semana de Navidad.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/11/6a7b4eef0af1c.r_d.274-349-0.png",
+   "date": "2026-12-21T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Pereira para el lunes 21 de diciembre de 2026: estos carros y motos no podrán circular",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-lunes-21-de-diciembre-de-2026-estos-carros-y-motos-no-podran-circular-3610379",
+   "summary": "La restricción estará vigente durante 14 horas continuas. Consulte las placas restringidas, los horarios y el calendario semanal de movilidad.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/03/20/65fae17c7a0b4.r_d.584-186-0.png",
+   "date": "2026-12-21T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Cali para el lunes 21 de diciembre de 2026: estos son los carros que no pueden circular",
+   "link": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-el-lunes-21-de-diciembre-de-2026-estos-son-los-carros-que-no-pueden-circular-3610319",
+   "summary": "La restricción estará vigente durante 13 horas continuas. Consulte las terminaciones de placa, los horarios y las sanciones por incumplir la medida.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/03/19/67db22373a74d.r_d.1151-114-0.png",
+   "date": "2026-12-21T07:30:00+00:00"
+  },
+  {
+   "source": "eltiempo",
+   "title": "Pico y placa en Medellín para el lunes 21 de diciembre de 2026: restricciones para carros, motos y taxis",
+   "link": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-21-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610311",
+   "summary": "Consulte las placas que tendrán restricciones este lunes, los horarios de circulación, las vías exentas y las multas por incumplir la medida.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2021/09/06/61365401d6f4a.jpeg",
+   "date": "2026-12-21T07:30:00+00:00"
   },
   {
    "source": "eltiempo",
@@ -170,14 +202,6 @@
   },
   {
    "source": "eltiempo",
-   "title": "Murió en Medellín el soldado vallecaucano Ricardo Suárez Orozco tras sufrir graves heridas en ataque con explosivos en Anorí, Antioquia",
-   "link": "https://www.eltiempo.com/colombia/cali/murio-en-medellin-el-soldado-vallecaucano-ricardo-suarez-orozco-tras-sufrir-graves-heridas-en-ataque-con-explosivos-en-anori-antioquia-3610766",
-   "summary": "A las 12:09 p. m. del 20 de diciembre, el gobernador Andrés Julián Rendón se pronunció, lamentando el asesinato del soldado.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2815359bc29.r_d.710-312-0.jpeg",
-   "date": "2026-12-20T22:36:07+00:00"
-  },
-  {
-   "source": "eltiempo",
    "title": "Crece misterio por muerte de niña indígena en Antioquia: ofrecen $ 200 millones, mientras otra menor de la zona y de mismo apellido sigue desaparecida",
    "link": "https://www.eltiempo.com/colombia/medellin/crece-misterio-por-muerte-de-nina-indigena-en-antioquia-ofrecen-200-millones-mientras-otra-menor-de-la-zona-y-de-mismo-apellido-sigue-desaparecida-3610777",
    "summary": "La pequeña de 2 años, perteneciente a la comunidad emberá, fue encontrada en un río entre Dabeiba y Mutatá cuatro días después de su desaparición.",
@@ -185,92 +209,68 @@
    "date": "2026-12-20T22:09:06+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Masacre en Risaralda: los asesinos llegaron en moto y con armas largas, luego obligaron a sus víctimas a acostarse en el piso",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-risaralda-los-asesinos-llegaron-en-moto-y-con-armas-largas-luego-obligaron-a-sus-victimas-a-acostarse-en-el-piso-3610780",
-   "summary": "Nuevos detalles del crimen de ocho jóvenes, entre los 18 y 23 años. También hay dos menores de edad entre las víctimas.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2848da61e46.r_d.734-362-0.jpeg",
-   "date": "2026-12-20T21:39:54+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
-   "link": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-   "summary": "El presidente Abelardo De La Espriella explicó que el vehículo se desactivó en el corregimiento de Chiles.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280a5f7bdcd.r_d.356-175-1.jpeg",
-   "date": "2026-12-20T18:58:37+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "Gobernación ofrece $ 60 millones de recompensa por el paradero de los autores de la masacre de Quinchía, Risaralda, que dejó 8 jóvenes muertos",
-   "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobierno-ofrece-60-millones-de-recompensa-por-el-paradero-de-los-autores-de-la-masacre-de-quinchia-risaralda-que-dejo-8-jovenes-muertos-3610768",
-   "summary": "Entre las víctimas hay dos menores de edad; cinco personas más resultaron heridas y fueron trasladados a centros hospitalarios.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b281b7d7923b.jpeg",
-   "date": "2026-12-20T18:32:23+00:00"
+   "source": "infobae",
+   "title": "Alberto González Amador recurrirá el indulto del ex fiscal general y obligará al Tribunal Supremo a examinar la decisión del Gobierno",
+   "link": "https://www.infobae.com/espana/2026/12/21/alberto-gonzalez-amador-recurrira-el-indulto-del-ex-fiscal-general-y-obligara-al-tribunal-supremo-a-examinar-la-decision-del-gobierno/",
+   "summary": "El empresario y expareja de Isabel Díaz Ayuso, perjudicado por el delito de revelación de secretos por el que fue condenado Álvaro García Ortiz, acudirá a la jurisdicción contencioso-administrativa para impugnar la medida de gracia",
+   "image": "https://www.infobae.com/resizer/v2/ZJCW3ICXF5F7RJD4HOVWWWAHYQ.jpg?auth=7a2dde7f927df97a8760716b2fbae9f63830dda992a8e9fedf8d92cfd80d7191&smart=true&width=1920&height=1280",
+   "date": "2026-12-21T08:47:19+00:00"
   },
   {
    "source": "infobae",
-   "title": "Dos eclipses, tres lunas llenas y lluvia de meteoros marcarán el invierno que comienza hoy",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/21/dos-eclipses-tres-lunas-llenas-y-lluvia-de-meteoros-marcaran-el-invierno-que-comienza-hoy/",
+   "title": "Los centros de datos usan ya menos agua, pero los ecologistas prevén más gasto de energía",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/los-centros-de-datos-usan-ya-menos-agua-pero-los-ecologistas-preven-mas-gasto-de-energia/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T07:16:54+00:00"
+   "date": "2026-12-21T08:46:45+00:00"
   },
   {
    "source": "infobae",
-   "title": "La Lotería de Navidad, a un ensayo de repartir la suerte",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/21/la-loteria-de-navidad-a-un-ensayo-de-repartir-la-suerte/",
+   "title": "'La bola negra', la película del año que ha logrado convertirse en un fenómeno social",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/la-bola-negra-la-pelicula-del-ano-que-ha-logrado-convertirse-en-un-fenomeno-social/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T07:16:38+00:00"
+   "date": "2026-12-21T08:46:29+00:00"
   },
   {
    "source": "infobae",
-   "title": "La borrasca Diane mantiene a 11 CCAA en aviso por olas de 8 metros, lluvia, viento o nieve",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/21/la-borrasca-diane-mantiene-a-11-ccaa-en-aviso-por-olas-de-8-metros-lluvia-viento-o-nieve/",
+   "title": "Acudir a una comisión paritaria y a actos de conciliación consume crédito horario sindical",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/acudir-a-una-comision-paritaria-y-a-actos-de-conciliacion-consume-credito-horario-sindical/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T07:16:21+00:00"
+   "date": "2026-12-21T08:46:12+00:00"
   },
   {
    "source": "infobae",
-   "title": "Lo que da de sí el Gordo de Navidad para comprar un piso: de 45 metros cuadrados en San Sebastián y 56 en Madrid a 200 en Zamora",
-   "link": "https://www.infobae.com/espana/2026/12/21/lo-que-da-de-si-el-gordo-de-navidad-para-comprar-un-piso-de-45-metros-cuadrados-en-san-sebastian-y-56-en-madrid-a-200-en-zamora/",
-   "summary": "Los 400.000 euros del primer premio permiten comprar una vivienda de unos 100 metros cuadrados de media en España",
-   "image": "https://www.infobae.com/resizer/v2/TRCZOE2E5FEWTELOQYN3HKZWGQ.jpg?auth=6095d6c8918b9b321ecdb617b3419cbab19e34012b056f2b70de60d23bc9303e&smart=true&width=1920&height=1581",
-   "date": "2026-12-21T07:16:10+00:00"
+   "title": "Precio del oro en España: la cotización máxima y mínima por gramo hoy 21 de diciembre",
+   "link": "https://www.infobae.com/espana/2026/12/21/precio-del-oro-en-espana-la-cotizacion-maxima-y-minima-por-gramo-hoy-21-de-diciembre/",
+   "summary": "El valor del metal precioso se mantiene en constante cambio ante los diferentes movimientos que se registraron en el mercado",
+   "image": "https://www.infobae.com/resizer/v2/BJXXW6W3E5AB7BMWCPYBLGQU7Q.png?auth=a4ca64e375fc430f83cd651800ae36f52160607661c562649f4966c0135e1b2a&smart=true&width=1456&height=816",
+   "date": "2026-12-21T08:46:01+00:00"
   },
   {
    "source": "infobae",
-   "title": "Albert Camus, filósofo: “No camines delante de mí, puede que no te siga; no camines detrás de mí, puede que no te guíe; camina junto a mí y sé mi amigo”",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/21/albert-camus-filosofo-no-camines-delante-de-mi-puede-que-no-te-siga-no-camines-detras-de-mi-puede-que-no-te-guie-camina-junto-a-mi-y-se-mi-amigo/",
-   "summary": "El autor de ‘El extranjero’ y ‘El mito de Sísifo’ reflexionó sobre la igualdad en las relaciones humanas y la importancia de compartir el camino sin imponer ni seguir a nadie",
-   "image": "https://www.infobae.com/resizer/v2/YYXEQEK2EBGBZHBIZSSI5VVXOE.jpg?auth=f7fa5d70412844f572a0e71ec2728088722681448e2a909caad3d317b3afe479&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T07:16:07+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Dos barcos se incendian tras ser alcanzados por proyectiles en Ormuz, según UKMTO",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/dos-barcos-se-incendian-tras-ser-alcanzados-por-proyectiles-en-ormuz-segun-ukmto/",
+   "title": "Rusia restablece el tránsito ferroviario por el puente de Crimea tras ataque ucraniano",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/rusia-restablece-el-transito-ferroviario-por-el-puente-de-crimea-tras-ataque-ucraniano/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T07:16:04+00:00"
+   "date": "2026-12-21T08:45:54+00:00"
   },
   {
    "source": "infobae",
-   "title": "Lotería Nacional: resultados de los sorteos Chispazo de este 20 de diciembre",
-   "link": "https://www.infobae.com/mexico/2026/12/21/loteria-nacional-resultados-de-los-sorteos-chispazo-de-este-20-de-diciembre/",
-   "summary": "Consulta los ganadores de los dos sorteos de Chispazo dados a conocer por la Lotería Nacional y descubra si ha sido uno de los ganadores",
-   "image": "https://www.infobae.com/resizer/v2/3KXQY5IA3BAAVP5W6DKVTWVE64.jpg?auth=d436a26edb668e24e69ba19f853667c77e5e754ca82fe2e4f3b1cccb23630112&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T07:16:02+00:00"
+   "title": "'Avengers: Doomsday' arrasa con una taquilla mundial de 975 millones de dólares",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/avengers-doomsday-arrasa-con-una-taquilla-mundial-de-975-millones-de-dolares/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-21T08:45:37+00:00"
   },
   {
    "source": "infobae",
-   "title": "El tope al alquiler frena los precios en Cataluña, pero el 54% de los contratos supera el límite: los grandes tenedores incumplen más",
-   "link": "https://www.infobae.com/espana/2026/12/21/el-tope-al-alquiler-frena-los-precios-en-cataluna-pero-el-54-de-los-contratos-supera-el-limite-los-grandes-tenedores-incumplen-mas/",
-   "summary": "Un estudio del Instituto de Investgación Urbana de Barcelona (IDRA) estima que los propietarios perciben 115 millones de euros anuales por encima de lo permitido",
-   "image": "https://www.infobae.com/resizer/v2/4T6JZ7RYAFGENB3B2GHTDHM4HY.jpg?auth=4df0f5a8c300f1b90679b98266709ad3956f656949949ec9d4944a58affeeb2a&smart=true&width=1920&height=1280",
-   "date": "2026-12-21T07:15:59+00:00"
+   "title": "Nextil cierra un acuerdo para comprar el 51% del grupo industrial portugués CBI por 2,8 millones de euros",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/nextil-cierra-un-acuerdo-para-comprar-el-51-del-grupo-industrial-portugues-cbi-por-28-millones-de-euros/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/2WP6RSJLNVDJVP6S4FPXBPIFWM.jpg?auth=d2c6587caca2705fa63212b48b67dc6e6992ab40c3727ce842e5a00a9aa2bcb8&smart=true&width=927&height=522",
+   "date": "2026-12-21T08:45:31+00:00"
   }
  ]
 }
