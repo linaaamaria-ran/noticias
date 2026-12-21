@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:58:19.950327+00:00",
+ "generated_at": "2026-12-21T07:20:49.191661+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,11 +82,27 @@
  "items": [
   {
    "source": "semana",
-   "title": "🔴 EN VIVO | Conciliación de la Ley de Rescate Económico: rechazan aplazar discusión y votación en el Senado y Cámara",
+   "title": "Congreso aprobó la Ley de Rescate Fiscal: conozca las claves de la iniciativa",
+   "link": "https://www.semana.com/politica/articulo/congreso-aprobo-la-ley-de-rescate-fiscal-conozca-las-claves-de-la-iniciativa/202659/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FDVMSFBOSJGCTINKSDKDI7PR3A.jpg?auth=2ab70a1e35f847832527d75eb938dfc479d641d4a6157a20c64b0e2e5ebcdef9&smart=true&width=1200&height=800",
+   "date": "2026-12-21T07:17:46+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Abelardo De La Espriella celebra aprobación de la Ley de Rescate Fiscal: “Así prendemos las máquinas de la economía”",
+   "link": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-celebra-aprobacion-de-la-ley-de-rescate-fiscal-asi-prendemos-las-maquinas-de-la-economia/202617/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MNL4FAZLPVE4RIYG522L3DWIP4.jpg?auth=0be94f68e3034f5f589fbacc5ad70b60286556abf3034e2c14f959ac71286cb8&smart=true&width=1280&height=720",
+   "date": "2026-12-21T07:12:17+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "🔴 EN VIVO | Ley de Rescate Económico: Senado y Cámara aprobaron informe de conciliación",
    "link": "https://www.semana.com/politica/articulo/en-vivo-conciliacion-de-la-ley-de-rescate-economico-siga-minuto-a-minuto-las-plenarias-de-camara-y-senado-hoy/202639/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GVPSXMJ2N5GPLP5VMY4QY63Y7Q.jpg?auth=d5ba64eba57393ddf83d315d1d9e78c929cae96b10c7d910ba4ad157e0ff044e&smart=true&width=680&height=454",
-   "date": "2026-12-21T05:54:06+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FDVMSFBOSJGCTINKSDKDI7PR3A.jpg?auth=2ab70a1e35f847832527d75eb938dfc479d641d4a6157a20c64b0e2e5ebcdef9&smart=true&width=1200&height=800",
+   "date": "2026-12-21T06:56:54+00:00"
   },
   {
    "source": "semana",
@@ -127,22 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/VBTZFJCECFC7RFRYVLMSDQFMW4.jpg?auth=794b04df46347b0ab81c4c654fb7966a79f0e9e71c068dda4bfe67d5164ff9e4&smart=true&width=1280&height=720",
    "date": "2026-12-21T02:43:56+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Luis Díaz aterriza en esta ciudad para Navidad tras cerrar 2026 con gol en Alemania",
-   "link": "https://www.semana.com/deportes/articulo/luis-diaz-aterriza-en-esta-ciudad-para-navidad-tras-cerrar-2026-con-gol-en-alemania/202620/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/F3ICZGJ57ZAZHBNCN4IX3YMGOQ.jpg?auth=f6a9fa75b4bcea4189ac06bede70f2f1d3736fd2cf6ec5fbf74fef70bfbd4129&smart=true&width=1838&height=1138",
-   "date": "2026-12-21T02:30:20+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "El presidente Abelardo De La Espriella destacó el rescate de Presto e invitó a los colombianos a comprar sus productos",
-   "link": "https://www.semana.com/politica/articulo/el-presidente-abelardo-de-la-espriella-destaco-el-rescate-de-presto-e-invito-a-los-colombianos-a-comprar-sus-productos/202623/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/5R444VG3MNEVVDHXCY2SALL3LA.jpg?auth=9c72b32f1425af45c54d76c2ec365f0e4bd88f33b72d84d494a79c4a7639f6a9&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T01:15:23+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Rescataron a un joven que cayó a un pozo de seis metros cerca de un río en Córdoba",
-   "link": "https://www.infobae.com/sociedad/2026/12/21/rescataron-a-un-joven-que-cayo-a-un-pozo-de-seis-metros-cerca-de-un-rio-en-cordoba/",
-   "summary": "La víctima sufrió escoriaciones cuando cedió la cobertura de una cavidad situada sobre calle Ejército Argentino del barrio San José de la localidad de Cura Brochero",
-   "image": "https://www.infobae.com/resizer/v2/KJD66CZ26RHNLGR3YRQTGS4SGQ.jpg?auth=8f71a9229679c67e195b64a95c427edd25f41056ae7bc87b59e9b6b3e2c4f098&smart=true&width=1919&height=1079",
-   "date": "2026-12-21T05:48:30+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Resultados Gana Diario: todos los números ganadores de este 20 de diciembre del 2026",
-   "link": "https://www.infobae.com/peru/2026/12/21/resultados-gana-diario-todos-los-numeros-ganadores-de-este-20-de-diciembre-del-2026/",
-   "summary": "¿Se rompió el pozo millonario este domingo? Revise si se convirtió en el afortunado ganador del último sorteo",
-   "image": "https://www.infobae.com/resizer/v2/NXBHX5RW6JB7TLMKRX4ISRHIDU.jpg?auth=3daf0ba4a72853b0f321d074af21cd18a1323e5ba988137f9235131da4d5bd12&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T05:46:18+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Rescatan a cerca de 250 migrantes, incluidos rohinyás, en islas de Tailandia",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/rescatan-a-cerca-de-250-migrantes-incluidos-rohinyas-en-islas-de-tailandia/",
+   "title": "Dos eclipses, tres lunas llenas y lluvia de meteoros marcarán el invierno que comienza hoy",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/dos-eclipses-tres-lunas-llenas-y-lluvia-de-meteoros-marcaran-el-invierno-que-comienza-hoy/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T05:45:40+00:00"
+   "date": "2026-12-21T07:16:54+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Consejo de Seguridad debatirá un relevo provisional de Guterres ante el disenso para un nuevo secretario general",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/el-consejo-de-seguridad-debatira-un-relevo-provisional-de-guterres-ante-el-disenso-para-un-nuevo-secretario-general/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/EI6CKFI6LNEDTEJLF2VO5ZTADA.jpg?auth=8a7c32faf3f8e4834671dbedcbf0d3e7a488cf10db2ee668cf2db6a3bf9f0a40&smart=true&width=1920&height=1280",
-   "date": "2026-12-21T05:45:36+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Llega a Alicante el último barco de la Vuelta al Mundo a Vela a casi un mes de la salida",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/21/llega-a-alicante-el-ultimo-barco-de-la-vuelta-al-mundo-a-vela-a-casi-un-mes-de-la-salida/",
+   "title": "La Lotería de Navidad, a un ensayo de repartir la suerte",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/la-loteria-de-navidad-a-un-ensayo-de-repartir-la-suerte/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T05:45:23+00:00"
+   "date": "2026-12-21T07:16:38+00:00"
   },
   {
    "source": "infobae",
-   "title": "Persiguió a un colectivo, se subió a la unidad y acusó al chofer de chocarlo: “Bajate y arreglá las cosas”",
-   "link": "https://www.infobae.com/sociedad/2026/12/21/persiguio-a-un-colectivo-se-subio-a-la-unidad-y-acuso-al-chofer-de-chocarlo-bajate-y-arregla-las-cosas/",
-   "summary": "El episodio ocurrió en Mar del Plata y fue filmado por pasajeros. El hombre reclamaba los datos del seguro por un presunto impacto, pero el trabajador negó haberlo provocado",
-   "image": "https://www.infobae.com/resizer/v2/E2ILGL5IIFHYHA5QI4Z2K3PDUA.png?auth=77179c4d843c0ddcadd0e794ed9c48ab7c8a5d5612f21971b86aa6a8ce243b6a&smart=true&width=1076&height=601",
-   "date": "2026-12-21T05:40:28+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Asesinaron a un hincha de un club de fútbol de Salta en un tiroteo y analizan una posible disputa de la barra",
-   "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/asesinaron-a-un-hincha-de-un-club-de-futbol-de-salta-en-un-tiroteo-y-analizan-una-posible-disputa-de-la-barra/",
-   "summary": "Santiago Bazán murió tras ser baleado cerca del estadio Delmi. Tres hombres fueron detenidos y la investigación busca determinar si el ataque estuvo ligado a una interna",
-   "image": "https://www.infobae.com/resizer/v2/E7V57SQUYFE4JEX6PJJYDX5GGA.png?auth=392ffcf8ff851afd9e34e1fd5bc2b101bd619fd7ea3c622f33dbca6310924ef8&smart=true&width=596&height=336",
-   "date": "2026-12-21T05:33:32+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Lanzamiento del programa bilingüe: Encuentros entre Oriente y Occidente",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/lanzamiento-del-programa-bilingue-encuentros-entre-oriente-y-occidente/",
+   "title": "La borrasca Diane mantiene a 11 CCAA en aviso por olas de 8 metros, lluvia, viento o nieve",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/la-borrasca-diane-mantiene-a-11-ccaa-en-aviso-por-olas-de-8-metros-lluvia-viento-o-nieve/",
    "summary": "",
    "image": null,
-   "date": "2026-12-21T05:30:42+00:00"
+   "date": "2026-12-21T07:16:21+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Lo que da de sí el Gordo de Navidad para comprar un piso: de 45 metros cuadrados en San Sebastián y 56 en Madrid a 200 en Zamora",
+   "link": "https://www.infobae.com/espana/2026/12/21/lo-que-da-de-si-el-gordo-de-navidad-para-comprar-un-piso-de-45-metros-cuadrados-en-san-sebastian-y-56-en-madrid-a-200-en-zamora/",
+   "summary": "Los 400.000 euros del primer premio permiten comprar una vivienda de unos 100 metros cuadrados de media en España",
+   "image": "https://www.infobae.com/resizer/v2/TRCZOE2E5FEWTELOQYN3HKZWGQ.jpg?auth=6095d6c8918b9b321ecdb617b3419cbab19e34012b056f2b70de60d23bc9303e&smart=true&width=1920&height=1581",
+   "date": "2026-12-21T07:16:10+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Albert Camus, filósofo: “No camines delante de mí, puede que no te siga; no camines detrás de mí, puede que no te guíe; camina junto a mí y sé mi amigo”",
+   "link": "https://www.infobae.com/espana/cultura/2026/12/21/albert-camus-filosofo-no-camines-delante-de-mi-puede-que-no-te-siga-no-camines-detras-de-mi-puede-que-no-te-guie-camina-junto-a-mi-y-se-mi-amigo/",
+   "summary": "El autor de ‘El extranjero’ y ‘El mito de Sísifo’ reflexionó sobre la igualdad en las relaciones humanas y la importancia de compartir el camino sin imponer ni seguir a nadie",
+   "image": "https://www.infobae.com/resizer/v2/YYXEQEK2EBGBZHBIZSSI5VVXOE.jpg?auth=f7fa5d70412844f572a0e71ec2728088722681448e2a909caad3d317b3afe479&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T07:16:07+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Dos barcos se incendian tras ser alcanzados por proyectiles en Ormuz, según UKMTO",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/dos-barcos-se-incendian-tras-ser-alcanzados-por-proyectiles-en-ormuz-segun-ukmto/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-21T07:16:04+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Lotería Nacional: resultados de los sorteos Chispazo de este 20 de diciembre",
+   "link": "https://www.infobae.com/mexico/2026/12/21/loteria-nacional-resultados-de-los-sorteos-chispazo-de-este-20-de-diciembre/",
+   "summary": "Consulta los ganadores de los dos sorteos de Chispazo dados a conocer por la Lotería Nacional y descubra si ha sido uno de los ganadores",
+   "image": "https://www.infobae.com/resizer/v2/3KXQY5IA3BAAVP5W6DKVTWVE64.jpg?auth=d436a26edb668e24e69ba19f853667c77e5e754ca82fe2e4f3b1cccb23630112&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T07:16:02+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El tope al alquiler frena los precios en Cataluña, pero el 54% de los contratos supera el límite: los grandes tenedores incumplen más",
+   "link": "https://www.infobae.com/espana/2026/12/21/el-tope-al-alquiler-frena-los-precios-en-cataluna-pero-el-54-de-los-contratos-supera-el-limite-los-grandes-tenedores-incumplen-mas/",
+   "summary": "Un estudio del Instituto de Investgación Urbana de Barcelona (IDRA) estima que los propietarios perciben 115 millones de euros anuales por encima de lo permitido",
+   "image": "https://www.infobae.com/resizer/v2/4T6JZ7RYAFGENB3B2GHTDHM4HY.jpg?auth=4df0f5a8c300f1b90679b98266709ad3956f656949949ec9d4944a58affeeb2a&smart=true&width=1920&height=1280",
+   "date": "2026-12-21T07:15:59+00:00"
   }
  ]
 }
