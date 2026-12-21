@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:53:08.839105+00:00",
+ "generated_at": "2026-12-21T04:57:16.742141+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,11 +82,19 @@
  "items": [
   {
    "source": "semana",
-   "title": "🔴 EN VIVO | Conciliación de la Ley de Rescate Económico: congresistas reprochan demora en la radicación del texto",
+   "title": "🔴 EN VIVO | Conciliación de la Ley de Rescate Económico: ratifican facultades extraordinarias para Abelardo De La Espriella",
    "link": "https://www.semana.com/politica/articulo/en-vivo-conciliacion-de-la-ley-de-rescate-economico-siga-minuto-a-minuto-las-plenarias-de-camara-y-senado-hoy/202639/",
    "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/4T4KGTY72JFD5E4PD2Y3VK73PU.jpeg?auth=f240dd204580990cdd3a0ca13cfcc0218f1f856dbae7bfb644e0a93e3c137f0b&smart=true&width=8192&height=5464",
-   "date": "2026-12-21T03:42:36+00:00"
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/NOEGTQB56JEWVD53JAWYHQ2HYM.jpeg?auth=2c611b75d91db43077ce49711f25fd2720dea5bc53d9bd49c87802a83414f52c&smart=true&width=2000&height=1125",
+   "date": "2026-12-21T04:54:04+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Se cayó el impuesto a la riqueza: fue eliminado en el informe de conciliación del Congreso",
+   "link": "https://www.semana.com/politica/articulo/se-cayo-el-impuesto-a-la-riqueza-fue-eliminado-en-el-informe-de-conciliacion-del-congreso/202630/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HYHE5FOPTZG7PF64BDGNVKATAE.jpg?auth=a9c8a4967d46ec62891d3a43e131183dfd26fb89bdeafefc17a7fe7873e67723&smart=true&width=1280&height=720",
+   "date": "2026-12-21T04:42:33+00:00"
   },
   {
    "source": "semana",
@@ -135,14 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/OF6LBX4V4ZBR5H557QNEA2CLMM.jpg?auth=2b05c0a769b817b63c88d7f648b2de211b3f48580d557c68b1bfeb513ead730a&smart=true&width=4817&height=3211",
    "date": "2026-12-21T01:01:02+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "El municipio de Cundinamarca donde el cordero asado y la picada campesina son una delicia, un lugar con historia y riqueza natural",
-   "link": "https://www.semana.com/turismo/articulo/el-municipio-de-cundinamarca-donde-el-cordero-asado-y-la-picada-campesina-son-una-delicia-un-lugar-con-historia-y-riqueza-natural/202659/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TS6K7L7WGBAS3CVH5XCTCHSKBI.jpg?auth=84360fcb5bd0e6f485951633889cc1ebef1af0b0a1dbf014690f355fcb62711f&smart=true&width=960&height=763",
-   "date": "2026-12-21T00:58:59+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "Temblor hoy en México: noticias actividad sísmica 20 de diciembre de 2026",
-   "link": "https://www.infobae.com/mexico/2026/12/20/temblor-hoy-en-mexico-noticias-actividad-sismica-20-de-diciembre-de-2026/",
-   "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-   "image": "https://www.infobae.com/resizer/v2/VL67FCKTERFCHHLVQFY2A6JDDA.jpg?auth=66083d85b803d58278e26ae8c2ff9ceffb38ef26029d2124eb70e679a5675f53&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T03:47:29+00:00"
+   "title": "Cayó en La Plata la mujer que había escapado de un asalto en el que una policía mató a su cómplice: tenía dos pedidos de captura",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/21/cayo-en-la-plata-la-mujer-que-habia-escapado-de-un-asalto-en-el-que-una-policia-mato-a-su-complice-tenia-dos-pedidos-de-captura/",
+   "summary": "Priscila Ayelén Campos, de 25 años, fue localizada durante un operativo por un ataque a tiros ocurrido el pasado martes. En los allanamientos también hubo otro detenido y cuatro aprehendidos. Secuestraron cocaína, un arma y dinero en efectivo",
+   "image": "https://www.infobae.com/resizer/v2/F2VP3VNZQBBHDHG3B7LQ3NRNWU.jpeg?auth=c97f969f4746301b3623a298eb919ace9c5fd946411e62c6f9b2bbf19e5ab0af&smart=true&width=1600&height=738",
+   "date": "2026-12-21T04:54:15+00:00"
   },
   {
    "source": "infobae",
-   "title": "Mortal Kombat Platinum renueva el clásico arcade con gráficos HD y soporte 32:9 sin deformar la imagen",
-   "link": "https://www.infobae.com/tecno/2026/12/21/mortal-kombat-platinum-renueva-el-clasico-arcade-con-graficos-hd-y-soporte-329-sin-deformar-la-imagen/",
-   "summary": "El remaster incluye ocho personajes jugables: los siete luchadores seleccionables del Mortal Kombat original más Reptile",
-   "image": "https://www.infobae.com/resizer/v2/LK5ELKFZ3FHQBIOKCSZRB4QPIQ.png?auth=1d2a52aa6046e546b2549ca478c424358cc083a085954352af79dd4c13263d11&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T03:46:42+00:00"
+   "title": "OpenAI suspendió un experimento de IA después de que sus agentes desarrollaran objetivos propios y organizaran una boda virtual",
+   "link": "https://www.infobae.com/tecno/2026/12/21/openai-suspendio-un-experimento-de-ia-despues-de-que-sus-agentes-desarrollaran-objetivos-propios-y-organizaran-una-boda-virtual/",
+   "summary": "La empresa creadora de ChatGPT informó el domingo por la noche que el experimento comenzó la semana pasada y que un empleado configuró incorrectamente el equipo de agentes de inteligencia artificial, lo que permitió eludir algunas de las medidas de seguridad previstas",
+   "image": "https://www.infobae.com/resizer/v2/PYJTE27IK5GYHDAIJI3RI43BQM.JPG?auth=cf1f35e2d44d6cb070aa4d0547a1f5206356b8538ecf0a541f083413c6e9da1d&smart=true&width=3500&height=2333",
+   "date": "2026-12-21T04:53:01+00:00"
   },
   {
    "source": "infobae",
-   "title": "Clima en Sevilla: conoce el pronóstico y prepárate antes de salir",
-   "link": "https://www.infobae.com/espana/2026/12/21/clima-en-sevilla-conoce-el-pronostico-y-preparate-antes-de-salir/",
-   "summary": "Los fenómenos meteorológicos y análisis de probabilidad permiten dar información sobre la temperatura, lluvias y vientos para las próximas horas",
-   "image": "https://www.infobae.com/resizer/v2/EYLZQNEYXJBBXNWXL5K5UZRBTE.png?auth=098bd3bec9324707a4c8243831459cff79a106cc3b7d0b053c98185d17df334c&smart=true&width=1920&height=1080",
-   "date": "2026-12-21T03:46:16+00:00"
+   "title": "Clima en Zaragoza: conoce el pronóstico y prepárate antes de salir",
+   "link": "https://www.infobae.com/espana/2026/12/21/clima-en-zaragoza-conoce-el-pronostico-y-preparate-antes-de-salir/",
+   "summary": "Para evitar cualquier imprevisto es importante conocer el pronóstico del tiempo",
+   "image": "https://www.infobae.com/resizer/v2/ROEZ55N4QFBO7GWC7V5PFYFNCA.png?auth=d56ee5315b40ed3e37843718fec236fb2d2ad46e8fb547e075f2cb2a068dbd36&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T04:46:46+00:00"
   },
   {
    "source": "infobae",
-   "title": "Demandan a Flávio Bolsonaro y al alcalde de Salvador por reducir el transporte público durante las elecciones",
-   "link": "https://www.infobae.com/america/agencias/2026/12/21/demandan-a-flavio-bolsonaro-y-al-alcalde-de-salvador-por-reducir-el-transporte-publico-durante-las-elecciones/",
+   "title": "Resultados del Melate, Revancha y Revanchita del sorteo de hoy domingo 20 de diciembre",
+   "link": "https://www.infobae.com/mexico/2026/12/21/resultados-del-melate-revancha-y-revanchita-del-sorteo-de-hoy-domingo-20-de-diciembre/",
+   "summary": "El sorteo Melate se lleva a cabo tres veces a la semana, todos los miércoles, viernes y domingo, después de las 21:00 horas. Estos son los ganadores del sorteo 4307 dados a conocer por la lotería mexicana",
+   "image": "https://www.infobae.com/resizer/v2/LW5AXEKPNJGLVDJWWOTGE5UWQY.jpg?auth=f002ece6ab18f090501641dedd4e7aa596057a1fabacde0c0afab1b58bcee29b&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T04:46:25+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "La Tinka del domingo 20 de diciembre: descubre los números ganadores del último sorteo",
+   "link": "https://www.infobae.com/peru/2026/12/21/la-tinka-del-domingo-20-de-diciembre-descubre-los-numeros-ganadores-del-ultimo-sorteo/",
+   "summary": "Como cada domingo, se publican los resultados ganadores del sorteo. Estos son los nuevos afortunados",
+   "image": "https://www.infobae.com/resizer/v2/H33DULKRCVAKBKZRKJMKWPMETM.jpg?auth=d8921d0331a94f12e8bc6c4aad0d42c4d9d1e6c8c938593314bae6fd0b452381&smart=true&width=1920&height=1080",
+   "date": "2026-12-21T04:46:06+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El Senado de EEUU aprueba un paquete de medidas para restringir el acceso de China a chips avanzados de IA",
+   "link": "https://www.infobae.com/america/agencias/2026/12/21/el-senado-de-eeuu-aprueba-un-paquete-de-medidas-para-restringir-el-acceso-de-china-a-chips-avanzados-de-ia/",
    "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/3Q363KSGLRDIHAF5PRURU5UHHY.jpg?auth=c83381f7ae0bc712f6db570f9fe28d15197c2f138bc4eb9e79d0356f55fa6148&smart=true&width=1920&height=1444",
-   "date": "2026-12-21T03:45:39+00:00"
+   "image": "https://www.infobae.com/resizer/v2/KJ6V6LI6EBFXJFKAFC5RLIP2UA.jpg?auth=7103d4ef572f1ba86949ea3a21f82ce3708b8b8f30cce1b033562fef81df861d&smart=true&width=1920&height=1282",
+   "date": "2026-12-21T04:45:39+00:00"
   },
   {
    "source": "infobae",
-   "title": "OIM llega a 75 años en Panamá con un balance de más de 115,000 migrantes atendidos durante la crisis del Darién",
-   "link": "https://www.infobae.com/panama/2026/12/21/oim-llega-a-75-anos-en-panama-con-un-balance-de-mas-de-115000-migrantes-atendidos-durante-la-crisis-del-darien/",
-   "summary": "Un informe del organismo detalla décadas de trabajo humanitario y cooperación institucional en un país que hoy funciona como punto de origen, destino y tránsito de personas migrantes",
-   "image": "https://www.infobae.com/resizer/v2/LOG6XB2EI5AXDIKRNAFOQDS2HM.png?auth=3d34abc10c310d20373eca01e07e8e73fed25157e09004ad46419035a9a50b7e&smart=true&width=2752&height=1536",
-   "date": "2026-12-21T03:45:32+00:00"
+   "title": "27-24. Los Lions ganan en Minnesota y alcanzan a los Bears al mando del Norte de la NFC",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/21/27-24-los-lions-ganan-en-minnesota-y-alcanzan-a-los-bears-al-mando-del-norte-de-la-nfc/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-21T04:45:18+00:00"
   },
   {
    "source": "infobae",
-   "title": "Morena, PT y Verde amarran alianza en Quintana Roo rumbo a las elecciones de 2027",
-   "link": "https://www.infobae.com/mexico/2026/12/21/morena-pt-y-verde-amarran-alianza-en-quintana-roo-rumbo-a-las-elecciones-de-2027/",
-   "summary": "Las tres fuerzas políticas formalizaron su coalición para competir juntas por la gubernatura, alcaldías y diputaciones locales",
-   "image": "https://www.infobae.com/resizer/v2/I3H3MEHCZBFIHMAA5224KO7I7Q.png?auth=88e21f024a5e27e59c05f7b41cce22a0b1e80217d514daf7a0fda46159ac224f&smart=true&width=2752&height=1536",
-   "date": "2026-12-21T03:45:25+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Por qué las salas VIP de los aeropuertos se convirtieron en espacios estratégicos para las marcas",
-   "link": "https://www.infobae.com/inhouse/2026/12/21/por-que-las-salas-vip-de-los-aeropuertos-se-convirtieron-en-espacios-estrategicos-para-las-marcas/",
-   "summary": "Con una audiencia de perfil socioeconómico medio-alto y tiempos de permanencia prolongados, estos ámbitos suman alternativas para generar vínculos con potenciales clientes",
-   "image": "https://www.infobae.com/resizer/v2/B4ILX5K4DFBBFG3J634GEATNMA.jpeg?auth=d98fa69ae9320f781dc25ff83bbb78d1a89ec8a62a97ac91c28e89699deec747&smart=true&width=1280&height=960",
-   "date": "2026-12-21T03:44:16+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Bray On, el imitador chileno de Luis Miguel, habla tras quedar tercero en 'Yo soy': \"Un premio no define nada\"",
-   "link": "https://www.infobae.com/peru/2026/12/21/bray-on-el-imitador-chileno-de-luis-miguel-habla-tras-quedar-tercero-en-yo-soy-un-premio-no-define-nada/",
-   "summary": "El imitador de Luis Miguel recibió elogios por su talento vocal antes del resultado que encendió las redes sociales. Miles de usuarios cuestionaron si su nacionalidad influyó en la votación del público peruano.",
-   "image": "https://www.infobae.com/resizer/v2/ZHFOSGDTORFBXB2CMZLXGMG6RA.png?auth=8c6528690021113e5808a00a35cacb436055b8811e81bbde7a5fda5a51cb8c21&smart=true&width=1280&height=720",
-   "date": "2026-12-21T03:41:56+00:00"
+   "title": "Crisis política en Malasia: la principal coalición aliada de Anwar Ibrahim retiró su apoyo y dejó al Gobierno con una mayoría ajustada",
+   "link": "https://www.infobae.com/america/mundo/2026/12/21/crisis-politica-en-malasia-la-principal-coalicion-aliada-de-anwar-ibrahim-retiro-su-apoyo-y-dejo-al-gobierno-con-una-mayoria-ajustada/",
+   "summary": "Barisan Nasional confirmó que todos sus ministros y viceministros renunciarán a sus cargos, una decisión que deja al mandatrio con una mayoría parlamentaria ajustada y podría precipitar la convocatoria de elecciones anticipadas",
+   "image": "https://www.infobae.com/resizer/v2/HOXCOUSX7JCTRC34ZCS7YT6IAM.JPG?auth=42e711598735b1d87954ff0e8af0de15b2bb5a479eeabc26db1a6ed68d25c52e&smart=true&width=1248&height=832",
+   "date": "2026-12-21T04:41:26+00:00"
   }
  ]
 }
