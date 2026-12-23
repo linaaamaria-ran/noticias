@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:46:46.466391+00:00",
+ "generated_at": "2026-12-23T11:40:29.035601+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,7 +82,31 @@
  "items": [
   {
    "source": "semana",
-   "title": "Fuerza pública dio dos golpes a la Segunda Marquetalia en menos de 10 horas: abatió a Doble Cero y Óscar Barreto",
+   "title": "“Fue financiado por el mayor lavador de activos del país”: Enrique Gómez arremete contra Petro por caso de Papá Pitufo",
+   "link": "https://www.semana.com/confidenciales/articulo/fue-financiado-por-el-mayor-lavador-de-activos-del-pais-enrique-gomez-arremete-contra-petro-por-caso-de-papa-pitufo/202606/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CCGURUNUPND3VCZ2RTBEE2W5JM.jpeg?auth=100daa6582999e31072f4274abff811309ffed433b97c9b79ef39faa0b231e1b&smart=true&width=2789&height=1818",
+   "date": "2026-12-23T11:27:06+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Marco Rubio habla del futuro de Cuba y asegura que el cambio es “inevitable”",
+   "link": "https://www.semana.com/mundo/articulo/marco-rubio-habla-del-futuro-de-cuba-y-asegura-que-el-cambio-es-inevitable/202611/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/AUKG7QWMQZHMNGLEV7F3Y2VVUI.jpg?auth=536b4f264ba4cd503eb7acf4ec1cf4d7fb62f4a47388e78ce01ea6f1d27ec89b&smart=true&width=1200&height=800",
+   "date": "2026-12-23T11:23:11+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Hijo de Nicolás Maduro revela datos de la captura de su papá: “Sin lugar a dudas hubo algún tipo de traición”",
+   "link": "https://www.semana.com/mundo/articulo/hijo-de-nicolas-maduro-revela-datos-de-la-captura-de-su-papa-sin-lugar-a-dudas-hubo-algun-tipo-de-traicion/202629/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/74EG6QSEJNFE5PEJTQXQALIC4E.jpg?auth=b3a8fa08c2e1362fd3f88fb67a3775092f16591b2cc48ec2d9eaadcec00d5998&smart=true&width=1293&height=679",
+   "date": "2026-12-23T11:09:29+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "La Fuerza Pública dio dos golpes a la Segunda Marquetalia en menos de 10 horas: abatió a Doble Cero y Óscar Barreto",
    "link": "https://www.semana.com/nacion/cali/articulo/fuerza-publica-dio-dos-golpes-a-la-segunda-marquetalia-en-menos-de-10-horas-abatio-a-doble-cero-y-oscar-barreto/202610/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/CK3YBU7ENNB65J44OUH3VPBZHE.jpg?auth=e20997bb1f02a73cbbdfff889877a6d9c71c8937711e9d92c4f7170c6c786cf4&smart=true&width=3264&height=1940",
@@ -119,30 +143,6 @@
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/3YWPFKS42NDQPHMI6L4IPWHMEY.jpg?auth=819afc05c999a81a516636d58dc9dbec4a74228faf8b36047efdf204cf686f55&smart=true&width=980&height=590",
    "date": "2026-12-23T03:58:54+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Revelan todo lo que pasó en camerino de Santa Fe tras el primer tiempo en Bucaramanga: suceso cambió la historia",
-   "link": "https://www.semana.com/deportes/articulo/revelan-todo-lo-que-paso-en-camerino-de-santa-fe-tras-el-primer-tiempo-en-bucaramanga-suceso-cambio-la-historia/202603/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/6AGHZRNTKBHRVDWZN2K55SGMAI.jpeg?auth=90dd14b47af6556d20976da3490df667458a0dbe9a7c448baf6d7067db8f86ce&smart=true&width=1734&height=976",
-   "date": "2026-12-23T03:55:03+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Lotería del Paisita Día y Tarde: resultados del sorteo del martes 22 de diciembre de 2026",
-   "link": "https://www.semana.com/loterias/articulo/loteria-el-paisita-dia-resultados-hoy-del-sorteo/202611/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/RVRBQWW3TNEYHASYEHEP22ID6Y.jpg?auth=1fc5a41a406ba713642d7e321e62638fe61fec4e88d4dca3ab49d94398d3bc02&smart=true&width=1920&height=1080",
-   "date": "2026-12-23T03:54:23+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Locura de Javier Milei: detuvo su caravana en Buenos Aires por un ídolo de Boca; se lanzó y lo abrazó",
-   "link": "https://www.semana.com/deportes/articulo/locura-de-javier-milei-detuvo-su-caravana-en-buenos-aires-por-un-idolo-de-boca-se-lanzo-y-lo-abrazo/202659/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/XF7CXULHYJBTRP7XRQAAM7FAAA.jpg?auth=7acf67bc8513ea9d316cb89edffb2264f9141a9747442ef8c306d36fd4de0ce5&smart=true&width=1280&height=721",
-   "date": "2026-12-23T03:53:59+00:00"
   },
   {
    "source": "eltiempo",
@@ -210,67 +210,67 @@
   },
   {
    "source": "infobae",
-   "title": "WhatsApp empezó a blindar sus chats contra las computadoras cuánticas",
-   "link": "https://www.infobae.com/tecno/2026/12/23/whatsapp-empezo-a-blindar-sus-chats-contra-las-computadoras-cuanticas/",
-   "summary": "Meta no precisó cuántos mensajes ya tienen la mejora ni cómo saber si una charla está cubierta; el resto de la aplicación llegará en el primer semestre de 2027",
-   "image": "https://www.infobae.com/resizer/v2/4TLTNDTGSNDURHKS33AAEUE5YY.jpg?auth=89f71b7cc45315e5134fa6e5f1654d7aa37a7a1e44c3edc778600727943c3f43&smart=true&width=1912&height=1076",
-   "date": "2026-12-23T10:43:00+00:00"
+   "title": "Jenni Rivera lanza documental: fechas y detalles de sus estrenos especiales de Navidad",
+   "link": "https://www.infobae.com/mexico/2026/12/23/jenni-rivera-lanza-documental-fechas-y-detalles-de-sus-estrenos-especiales-de-navidad/",
+   "summary": "Entre el 23 y el 24 de diciembre llegan dos producciones que reconstruyen la presentación de 2011",
+   "image": "https://www.infobae.com/resizer/v2/J3YNERBXIFETHLXRVDQQMDQLUE.jpg?auth=06353857ee41d4e618330faedf10b63b432bb127101a5929def4c30c13160cdd&smart=true&width=1920&height=1080",
+   "date": "2026-12-23T11:39:13+00:00"
   },
   {
    "source": "infobae",
-   "title": "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González y a otros cuatro acusados por las adjudicaciones del Canal de Isabel II",
-   "link": "https://www.infobae.com/espana/2026/12/23/la-audiencia-nacional-absuelve-al-expresidente-madrileno-ignacio-gonzalez-y-a-otros-cuatro-acusados-por-las-adjudicaciones-del-canal-de-isabel-ii/",
-   "summary": "La Sala no considera probado que el expresidente regional conociera la participación de su hermano y su cuñado en Tecnoconcret, la empresa que obtuvo contratos vinculados a la construcción y explotación del campo de golf del Canal",
-   "image": "https://www.infobae.com/resizer/v2/OPJHV36GRZEAVHF6YQY3YISTQY.jpg?auth=48c6024d0db84d2e43d256408fe5cceef9aea8a5c5eb1d53df074dbf544b1d8d&smart=true&width=1600&height=1067",
-   "date": "2026-12-23T10:40:12+00:00"
+   "title": "Una abogada y un técnico de l’Eliana crearon un invento viral tras la DANA: un rodillo giratorio que evita que los puentes se taponen",
+   "link": "https://www.infobae.com/espana/2026/12/23/una-abogada-y-un-tecnico-de-leliana-crearon-un-invento-viral-tras-la-dana-un-rodillo-giratorio-que-evita-que-los-puentes-se-taponen/",
+   "summary": "Aprovecha la fuerza del agua para desviar cañas y evitar tapones en los puentes durante una riada. Así funciona el prototipo valenciano que busca financiación para ensayos",
+   "image": "https://www.infobae.com/resizer/v2/FFYYHZ7QC5A45PQAGPPSVDH7BI.jpg?auth=cb2a2811380ff59ff52585f2306131a64992c9c3a913f7df2bf7ed823518c135&smart=true&width=1920&height=1280",
+   "date": "2026-12-23T11:38:46+00:00"
   },
   {
    "source": "infobae",
-   "title": "Amtrak reactivará los trenes de Miami a Nueva York y de Chicago a Washington en marzo de 2027",
-   "link": "https://www.infobae.com/estados-unidos/2026/12/23/amtrak-reactivara-los-trenes-de-miami-a-nueva-york-y-de-chicago-con-washington-en-marzo-de-2027/",
-   "summary": "El Silver Star y el Capitol Limited reemplazan al Floridian y al servicio provisional entre Illinois y la capital federal, con coches cama Viewliner y comidas preparadas a bordo desde el 2 de marzo",
-   "image": "https://www.infobae.com/resizer/v2/RLNOYHBJ2RB33J3EUOV65M42GA.jpg?auth=e56a2a9dab302fcbd8c038023093ae026fe10fc5deafff1a57668f78604df442&smart=true&width=1920&height=1080",
-   "date": "2026-12-23T10:40:12+00:00"
+   "title": "Quién es “La Tía”, la mujer argentina presa por reclutar indigentes como mercenarios para la guerra en Ucrania",
+   "link": "https://www.infobae.com/sociedad/policiales/2026/12/23/quien-es-la-tia-la-mujer-argentina-presa-por-reclutar-indigentes-como-mercenarios-para-la-guerra-en-ucrania/",
+   "summary": "Oriunda de General Rodríguez, fue capturada por la PSA tras una investigación de la fiscal Cecilia Incardona, vinculada a cuatro ciudadanos rusos que también fueron detenidos. Así operaban",
+   "image": "https://www.infobae.com/resizer/v2/AU7UNAOOKVCXLGGJM2LDBJZFM4.jpg?auth=d4531eca60e7a97ad060cd00b8672dafa489b476912d6408b7fc241f776b1d5f&smart=true&width=1920&height=1080",
+   "date": "2026-12-23T11:38:30+00:00"
   },
   {
    "source": "infobae",
-   "title": "Feijóo prevé que su investidura sea la semana del 11 de enero",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-23T10:35:29+00:00"
+   "title": "Solo con la voz ya se puede crear un video en el PC con Skydive de ChatGPT",
+   "link": "https://www.infobae.com/tecno/2026/12/23/solo-con-la-voz-ya-se-puede-crear-un-video-en-el-pc-con-skydive-de-chatgpt/",
+   "summary": "La función ofrece opciones para ejecutar acciones autónomas como editar textos y mover programas",
+   "image": "https://www.infobae.com/resizer/v2/DZIFB3KTTVGS5MEO7KCB4DKNQU.jpeg?auth=a527f505209edf550a3d606f5336902c44aaf5b9dbe048cc2ee3c8d955ab1ab2&smart=true&width=1600&height=915",
+   "date": "2026-12-23T11:37:00+00:00"
   },
   {
    "source": "infobae",
-   "title": "El Ayuntamiento de Sevilla desestima el recurso de Vox contra el proyecto de mezquita",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/23/el-ayuntamiento-de-sevilla-desestima-el-recurso-de-vox-contra-el-proyecto-de-mezquita/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-23T10:35:12+00:00"
+   "title": "Cambios en los seguros de autos: cómo son los nuevos criterios para la destrucción total, las reparaciones y las indemnizaciones",
+   "link": "https://www.infobae.com/economia/2026/12/23/cambios-en-los-seguros-de-autos-como-son-los-nuevos-criterios-para-la-destruccion-total-las-reparaciones-y-las-indemnizaciones/",
+   "summary": "La norma fija un tope para declarar la destrucción o pérdida total, define cuándo las compañías podrán optar por el arreglo en lugar del pago y establece un máximo de 30 días para entregar la unidad reparada",
+   "image": "https://www.infobae.com/resizer/v2/OZT26CLDJRFOVCCNPFZXZN2I2E.jpg?auth=4c2efa278db972a457a2b57598338bb719694a97afa0f7e237fdd1a35ab392ce&smart=true&width=1456&height=816",
+   "date": "2026-12-23T11:36:09+00:00"
   },
   {
    "source": "infobae",
-   "title": "Cayetana Álvarez de Toledo, elegida presidenta del Congreso",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/23/cayetana-alvarez-de-toledo-elegida-presidenta-del-congreso/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-23T10:34:56+00:00"
+   "title": "La jueza de Nashville que falla en casos de violencia doméstica, detenida: la acusan de golpear a su novio",
+   "link": "https://www.infobae.com/estados-unidos/2026/12/23/la-jueza-de-nashville-que-falla-en-casos-de-violencia-domestica-detenida-la-acusan-de-golpear-a-su-novio/",
+   "summary": "El acta de arresto contradice su propia versión de los hechos y la señala como agresora principal tras una pelea que quedó registrada en las cámaras de seguridad de su vivienda",
+   "image": "https://www.infobae.com/resizer/v2/NQ6TLROHXZAVBB7T37W6RMST3U.png?auth=d326e617c697bd118143cd98fc7d7669271a7d6bd5b5c7fed5ecec52af53fb9c&smart=true&width=1920&height=1080",
+   "date": "2026-12-23T11:35:27+00:00"
   },
   {
    "source": "infobae",
-   "title": "Constitución de las Cortes, en directo: Cayetana Álvarez de Toledo, elegida presidenta del Congreso de los Diputados",
-   "link": "https://www.infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo/",
-   "summary": "Ambas cámaras se constituyen hoy con el inicio de la decimosexta legislatura. El PP, respaldado por su pacto con Vox, controlará la Presidencia de las dos: Cayetana Álvarez de Toledo en el Congreso y Pedro Rollán en el Senado",
-   "image": "https://www.infobae.com/resizer/v2/EW3SYUQ5LVD5DEWE3SAPW2J3FI.jpg?auth=d93f0378c3a52679e44e31aa1808f26f83aeb4a4e7fcc22ca16f2fa10b4a68da&smart=true&width=1905&height=1072",
-   "date": "2026-12-23T10:34:45+00:00"
+   "title": "Clint Eastwood en Hollywood: cómo un director libertario y republicano construyó una obra monumental sin cancelaciones",
+   "link": "https://www.infobae.com/cultura/2026/12/23/clint-eastwood-en-hollywood-como-un-director-libertario-y-republicano-construyo-una-obra-monumental-sin-cancelaciones/",
+   "summary": "Durante más de seis décadas, con sus películas y opiniones políticas, desafió la lógica de una industria dominada por el progresismo y nunca perdió el respeto de sus pares",
+   "image": "https://www.infobae.com/resizer/v2/IQQ6IA4IVJBIPAZEAZ34EBDMVA.JPG?auth=7dba91399799132bd3969649605a4d49cfd5b25587036184349d0b5a2523b24c&smart=true&width=3500&height=2424",
+   "date": "2026-12-23T11:34:46+00:00"
   },
   {
    "source": "infobae",
-   "title": "El presidente de la mesa de edad del Senado lo define como el \"seguro de la democracia\"",
-   "link": "https://www.infobae.com/espana/agencias/2026/12/23/el-presidente-de-la-mesa-de-edad-del-senado-lo-define-como-el-seguro-de-la-democracia/",
-   "summary": "",
-   "image": null,
-   "date": "2026-12-23T10:34:40+00:00"
+   "title": "Bono FEN de S/200 y S/500: ¿Cuándo se pagarán los apoyos económicos, según el MEF?",
+   "link": "https://www.infobae.com/peru/2026/12/22/bono-fen-de-s200-y-s500-cuando-se-pagaran-los-apoyos-economicos-segun-el-mef/",
+   "summary": "Elmer Cuba y otros funcionarios dieron los detalles de las intervenciones que ya estará pagando el gobierno hacia el 2027",
+   "image": "https://www.infobae.com/resizer/v2/JUTUWG6FIVFW5B2J46ZB3XZ67I.jpg?auth=97b6f7588b83737a707abc1e7a6f28c764e16628559f0b5c08fbe4cc6794e3d0&smart=true&width=1920&height=1080",
+   "date": "2026-12-23T11:34:37+00:00"
   }
  ]
 }
