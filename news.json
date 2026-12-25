@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:21:06.858419+00:00",
+ "generated_at": "2026-12-25T10:09:08.560335+00:00",
  "sources": [
   {
    "id": "aciprensa",
@@ -82,6 +82,54 @@
  "items": [
   {
    "source": "semana",
+   "title": "Ni la invasión ni la “extracción” funcionarían en Cuba",
+   "link": "https://www.semana.com/opinion/articulo/ni-la-invasion-ni-la-extraccion-funcionarian-en-cuba/202600/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/25LHIYPCABEQ3IDPVFBJKJDHRY.jpg?auth=482a6cb93146de0f45815863c586340dd44bfffc87516f180d01ee70bba9754a&smart=true&width=2000&height=1125",
+   "date": "2026-12-25T10:00:00+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Las mejores frases y mensajes de Navidad para enviar por WhatsApp a familiares, amigos y personas especiales",
+   "link": "https://www.semana.com/tecnologia/articulo/las-mejores-frases-y-mensajes-de-navidad-para-enviar-por-whatsapp-a-familiares-amigos-y-personas-especiales/202605/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/DEEZ6QISXVC3TII5RKDPV7DJDM.jpg?auth=9f734d8c23a19d58fb81554d994e22d5af3cf4741ff46433a7731858885eb6e4&smart=true&width=1920&height=1080",
+   "date": "2026-12-25T02:46:05+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Las predicciones de Walter Mercado para el viernes 25 de diciembre: así influye la Luna llena en su signo",
+   "link": "https://www.semana.com/gente/articulo/las-predicciones-de-walter-mercado-para-el-viernes-25-de-diciembre-asi-influye-la-luna-llena-en-su-signo/202603/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HLW7MFXW5VAYNJTFP6KTKU4KEQ.jpg?auth=b218f4f98bec628e36213df707f8363449c9546139eac7a80c8045aebf24b2fb&smart=true&width=736&height=417",
+   "date": "2026-12-25T02:43:03+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Canal y hora para ver los partidos del ‘Boxing Day’ en Premier League",
+   "link": "https://www.semana.com/deportes/articulo/canal-y-hora-para-ver-los-partidos-del-boxing-day-en-premier-league/202616/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/SYH42EKQURBNNJTETI252U2VCU.png?auth=f123d4923a4f365e5ae4c5a95a45e99900861e87b00663a612e46a1bfb141ae8&smart=true&width=1280&height=720",
+   "date": "2026-12-25T02:38:16+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Piero Hincapié resuena en Europa: firma nuevo contrato y promete competencia de peso para jugador colombiano",
+   "link": "https://www.semana.com/deportes/articulo/piero-hincapie-resuena-en-europa-firma-nuevo-contrato-y-promete-competencia-de-peso-para-jugador-colombiano/202632/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/TDZXDO2LIJETDOESMNMXMXCPAQ.jpg?auth=330db41a8021a1d45c03f1ac0f087e76fd2ad760020acd07945e48d32488ac63&smart=true&width=4986&height=3891",
+   "date": "2026-12-25T02:34:32+00:00"
+  },
+  {
+   "source": "semana",
+   "title": "Amigo de Franco Fagúndez se aleja de Santa Fe y firmaría en la MLS tras brillar en la Liga Betplay",
+   "link": "https://www.semana.com/deportes/articulo/amigo-de-franco-fagundez-se-aleja-de-santa-fe-y-firmaria-en-la-mls-tras-brillar-en-la-liga-betplay/202613/",
+   "summary": "",
+   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/YOH56C22XBAYTMR2OYSVTSIZSY.jpeg?auth=22c15611e6c031cf4f8b92445b39ba266987aedce4e7102b83bbd0dce265c54a&smart=true&width=4588&height=3059",
+   "date": "2026-12-25T02:18:13+00:00"
+  },
+  {
+   "source": "semana",
    "title": "“Vivirás siempre en mi corazón”: el mensaje de Inés María Zabaraín tras la pérdida de un ser muy especial que marcó su carrera",
    "link": "https://www.semana.com/gente/articulo/viviras-siempre-en-mi-corazon-el-mensaje-de-ines-maria-zabarain-tras-la-perdida-de-un-ser-muy-especial-que-marco-su-carrera/202613/",
    "summary": "",
@@ -90,59 +138,27 @@
   },
   {
    "source": "semana",
-   "title": "Protesta en Carabobo, Venezuela, a pocas horas de Nochebuena este 24 de diciembre",
+   "title": "Carabobo, Venezuela, está sin luz a pocas horas de Nochebuena este 24 de diciembre y ya hay protestas",
    "link": "https://www.semana.com/mundo/articulo/protesta-en-carabobo-venezuela-a-pocas-horas-de-nochebuena-este-24-de-diciembre/202625/",
    "summary": "",
    "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/GHLUBXFQU5GDLONAATN5UR4PXA.jpg?auth=901b0afbaedfad9b643e1b34a3a47463b0eea57fe69dc9ef32bb4aaebee2bc84&smart=true&width=742&height=391",
    "date": "2026-12-25T02:08:25+00:00"
   },
   {
-   "source": "semana",
-   "title": "Alerta por mensaje de WhatsApp que está llegando a estos países de Latinoamérica: expertos advierten sobre estafa bancaria",
-   "link": "https://www.semana.com/tecnologia/articulo/alerta-por-mensaje-de-whatsapp-que-esta-llegando-a-estos-paises-de-latinoamerica-expertos-advierten-sobre-estafa-bancaria/202600/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/HFNHPN2PNFDTVMAP37GKNDBU2Y.jpg?auth=24e1179da7af215db10d4505ef148386f31e043585a43ac6b8d4da198465c508&smart=true&width=1920&height=1080",
-   "date": "2026-12-25T02:05:00+00:00"
+   "source": "eltiempo",
+   "title": "Gobernador de Cundinamarca, Jorge Emilio Rey, reportó un control del 95 % en el incendio forestal que afecta una zona de reserva del municipio de Sopó",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-de-cundinamarca-jorge-emilio-rey-reporto-un-control-del-95-en-el-incendio-forestal-que-afecta-una-zona-de-reserva-del-municipio-de-sopo-3611865",
+   "summary": "Bomberos de Gachancipá, Guatavita y Tocancipá, junto con Defensa Civil y Ponalsar, apoyan las labores para extinguir las llamas en la zona afectada.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e0eb33e18b.r_d.145-177-0.png",
+   "date": "2026-12-25T06:53:11+00:00"
   },
   {
-   "source": "semana",
-   "title": "Los tres fichajes que busca Santa Fe para 2027: Fagúndez y Mosquera son el inicio",
-   "link": "https://www.semana.com/deportes/articulo/los-tres-fichajes-que-busca-santa-fe-para-2027-fagundez-y-mosquera-son-el-inicio/202601/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/FX36ON2DKNAFBLS4NCMJA2L45E.png?auth=4a847b9d850132e68fdfdd38d586d071dd3ae401da2f86eed3a48b3a84dac927&smart=true&width=1280&height=720",
-   "date": "2026-12-25T01:54:01+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Nuevos hechos de violencia en tres municipios de Colombia este 24 de diciembre",
-   "link": "https://www.semana.com/nacion/articulo/nuevos-hechos-de-violencia-en-tres-municipios-de-colombia-este-24-de-diciembre/202610/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/MDJ277WPFRFPXHLFQ3JK3JZPUM.jpg?auth=d1a54d6c4825babd3f20451682d0f684b90d7d291d4ed9208f9d5d3d498cc6f0&smart=true&width=1280&height=720",
-   "date": "2026-12-25T01:41:10+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Incendio en Sopó: Abelardo De La Espriella ordenó a la UNGRD desplegar todas las capacidades para sofocarlo",
-   "link": "https://www.semana.com/nacion/regionales/articulo/incendio-en-sopo-abelardo-de-la-espriella-ordeno-a-la-ungrd-desplegar-todas-las-capacidades-para-sofocarlo/202606/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/AEIIEUF6OBAQZN3HNGTIJ6XPTY.jpg?auth=9268626d0888be0802766bd3bb5b9ea57b4cc30d3ee748cffaa8bba230c03ea2&smart=true&width=3264&height=2504",
-   "date": "2026-12-25T01:38:06+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "El sentido mensaje de Jorge Alfredo Vargas a Inés María Zabaraín y a sus hijos en Navidad: “Este año cambió la vida de mi familia”",
-   "link": "https://www.semana.com/gente/articulo/el-sentido-mensaje-de-jorge-alfredo-vargas-a-ines-maria-zabarain-y-a-sus-hijos-en-navidad-este-ano-cambio-la-vida-de-mi-familia/202641/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/QVFC2EWC2RABBHE64DSSLIVF5Q.jpeg?auth=b1c37feb036a331604c76f90d7a1d9651c3787bc3c4f1761a089b25c037b4ffb&smart=true&width=6000&height=4000",
-   "date": "2026-12-25T01:33:41+00:00"
-  },
-  {
-   "source": "semana",
-   "title": "Estudio revela cuál sería la cifra real de muertos tras el doble terremoto de Venezuela",
-   "link": "https://www.semana.com/mundo/articulo/estudio-revela-cual-seria-la-cifra-real-de-muertos-tras-el-doble-terremoto-de-venezuela/202656/",
-   "summary": "",
-   "image": "https://semana-semana-prod.web.arc-cdn.net/resizer/v2/WWKI332HSBCDDFNQULYR2EFPZM.jpg?auth=19e946fa1fe7b34efc8074cab7bb26c9da61f1e00bdcb0e57b8b746f3aa95700&smart=true&width=8256&height=5504",
-   "date": "2026-12-25T01:30:56+00:00"
+   "source": "eltiempo",
+   "title": "Ataque con drones contra una vivienda de la vereda La Paz, en El Tarra, Norte de Santander, dejó heridos a una joven y a un menor de edad",
+   "link": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864",
+   "summary": "La Personería Municipal rechazó la acción violenta, exigió respeto por la población civil y pidió atención prioritaria para el menor afectado.",
+   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2e098d12d9d.png",
+   "date": "2026-12-25T06:16:04+00:00"
   },
   {
    "source": "eltiempo",
@@ -193,84 +209,68 @@
    "date": "2026-12-24T21:40:00+00:00"
   },
   {
-   "source": "eltiempo",
-   "title": "Nochebuena en Barranquilla: cómo reconocer una botella de licor adulterado y por qué los síntomas de intoxicación pueden aparecer muchas horas después",
-   "link": "https://www.eltiempo.com/colombia/barranquilla/nochebuena-en-barranquilla-como-reconocer-una-botella-de-licor-adulterado-y-por-que-los-sintomas-de-intoxicacion-pueden-aparecer-muchas-horas-despues-3611837",
-   "summary": "La Policía incautó 490 envases en Galapa a mediados de diciembre. El INS no reporta casos por metanol esta temporada.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d879374415.jpeg",
-   "date": "2026-12-24T21:07:47+00:00"
-  },
-  {
-   "source": "eltiempo",
-   "title": "El Jaragual abre sus puertas para contar las historias detrás de la salsa durante la Feria de Cali: se enmarca en el Encuentro de Melómanos",
-   "link": "https://www.eltiempo.com/colombia/cali/el-jaragual-abre-sus-puertas-para-contar-las-historias-detras-de-la-salsa-durante-la-feria-de-cali-se-enmarca-en-el-encuentro-de-melomanos-3611836",
-   "summary": "La carpa académica del Encuentro de Melómanos y Coleccionistas 2026 reunirá a escritores, periodistas y músicos del 26 al 30 de diciembre.",
-   "image": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d85046f889.jpeg",
-   "date": "2026-12-24T21:00:24+00:00"
-  },
-  {
    "source": "infobae",
-   "title": "Sorteo Gordo de la Lotería Nacional edición 2275 de Navidad 2026: esta es la lista completa de números ganadores del 24 de diciembre",
-   "link": "https://www.infobae.com/mexico/2026/12/25/sorteo-gordo-de-la-loteria-nacional-edicion-2275-de-navidad-2026-esta-es-la-lista-completa-de-numeros-ganadores-del-24-de-diciembre/",
-   "summary": "Conoce el número premiado con 204 millones de pesos, los premios secundarios y toda la información de la edición 225",
-   "image": "https://www.infobae.com/resizer/v2/XR74WLJTJNEIHLIAG6KJAG46EM.png?auth=d23df005fd19e8ae7f8cc28356d569450b7d7d6cfaa25ff4d913f81e83c0bab7&smart=true&width=2752&height=1536",
-   "date": "2026-12-25T02:17:54+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "La herida sigue abierta: Diego Campillo recuerda la final perdida ante Cruz Azul en vísperas de Navidad",
-   "link": "https://www.infobae.com/mexico/2026/12/25/la-herida-sigue-abierta-diego-campillo-recuerda-la-final-perdida-ante-cruz-azul-en-visperas-de-navidad/",
-   "summary": "El jugador de Chivas admitió que la derrota frente a la Máquina “todavía duele” y se comprometió a trabajar para buscar el título de la Liga Mx",
-   "image": "https://www.infobae.com/resizer/v2/ZPTT4TCWM5FH5CNWKXQNC7TJ7A.png?auth=c24d1adaf83805cb88ddb2b3c250f4f062b057f56bef20d2b97a6631a957ef83&smart=true&width=2752&height=1536",
-   "date": "2026-12-25T02:16:23+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Viernes, 25 de diciembre de 2026 (02:00 GMT)",
-   "link": "https://www.infobae.com/america/agencias/2026/12/25/viernes-25-de-diciembre-de-2026-0200-gmt/",
+   "title": "El cambio climático, ese \"invitado\" que puede arruinar las comidas y cenas navideñas",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/25/el-cambio-climatico-ese-invitado-que-puede-arruinar-las-comidas-y-cenas-navidenas/",
    "summary": "",
    "image": null,
-   "date": "2026-12-25T02:15:34+00:00"
+   "date": "2026-12-25T10:01:33+00:00"
   },
   {
    "source": "infobae",
-   "title": "Trump afirma que Rubio conversa con Cuba y advierte de que no tolerará ni una \"pequeña amenaza\" contra EEUU",
-   "link": "https://www.infobae.com/america/agencias/2026/12/25/trump-afirma-que-rubio-conversa-con-cuba-y-advierte-de-que-no-tolerara-ni-una-pequena-amenaza-contra-eeuu/",
-   "summary": "",
-   "image": "https://www.infobae.com/resizer/v2/XDUAVCFAHFA5VCUKUZBXUDINXQ.jpg?auth=5b382ecd69b86673bb21ce2d632fa14f346bc0499d980a79fe6ad00d28a7f02a&smart=true&width=1920&height=1280",
-   "date": "2026-12-25T02:15:31+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "El discurso del rey Felipe VI, en 10 frases: “No merecéis heredar un país enfadado y dividido”",
-   "link": "https://www.infobae.com/espana/2026/12/24/el-discurso-del-rey-felipe-vi-en-10-frases-no-mereceis-heredar-un-pais-enfadado-y-dividido/",
-   "summary": "El monarca, de pie como el año pasado en el Salón de Columnas del Palacio Real de Madrid ha pronunciado este jueves 24 de diciembre su decimotercer mensaje de Navidad, un discurso que todos los años es el más esperado",
-   "image": "https://www.infobae.com/resizer/v2/RMHZVBUIOJBBXN74QV6JNHJADU.jpg?auth=f75fb9ae1684ba30c6a82658c38210d73a9feb537ceb6c22c4dc7375564844fa&smart=true&width=1920&height=1080",
-   "date": "2026-12-25T02:15:18+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Gisela Valcárcel pasará Navidad en Europa junto a Ethel Pozo y sus nietas: \"No me gusta el frío y aquí me tienen\"",
-   "link": "https://www.infobae.com/peru/2026/12/25/gisela-valcarcel-pasara-navidad-en-europa-junto-a-ethel-pozo-y-sus-nietas-no-me-gusta-el-frio-y-aqui-me-tienen/",
-   "summary": "La conductora viajó a Sierra Nevada pese a su reconocida aversión al frío, en un cierre de año marcado por la reinvención profesional de ambas.",
-   "image": "https://www.infobae.com/resizer/v2/ILLLPG5G2ZB6DNL5I5XQDJWPJM.png?auth=33c134193d96e28f38449b77f4d1218b4d41edfff7b6f14635b4e8077958d4cf&smart=true&width=1280&height=720",
-   "date": "2026-12-25T02:15:18+00:00"
-  },
-  {
-   "source": "infobae",
-   "title": "Dream Garden amplía sus soluciones llave en mano para parques infantiles cubiertos y parques de trampolines en toda Latinoamérica hasta 2027.",
-   "link": "https://www.infobae.com/america/agencias/2026/12/25/dream-garden-amplia-sus-soluciones-llave-en-mano-para-parques-infantiles-cubiertos-y-parques-de-trampolines-en-toda-latinoamerica-hasta-2027/",
+   "title": "Aviso naranja por viento en Canarias y amarillo por niebla en norte y noreste peninsular",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/25/aviso-naranja-por-viento-en-canarias-y-amarillo-por-niebla-en-norte-y-noreste-peninsular/",
    "summary": "",
    "image": null,
-   "date": "2026-12-25T02:15:17+00:00"
+   "date": "2026-12-25T10:01:17+00:00"
   },
   {
    "source": "infobae",
-   "title": "‘El abrazo’, el cuadro que simbolizó la reconciliación durante la Transición y que Felipe VI utiliza como clave de su discurso de Navidad",
-   "link": "https://www.infobae.com/espana/cultura/2026/12/24/el-abrazo-el-cuadro-que-simbolizo-la-reconciliacion-durante-la-transicion-y-que-felipe-vi-utiliza-como-clave-de-su-discurso-de-navidad/",
-   "summary": "El monarca llama a la concordia y al diálogo en un contexto de crispación política y recupera la obra de Juan Genovés como hilo conductor de un discurso con la “intención genuina de tomar perspectiva”",
-   "image": "https://www.infobae.com/resizer/v2/OKVTFR6IS5BYTBWLI66UYBNAMY.jpeg?auth=3565bc26490a4b5e29cfdb79bb48b61ddeac84743c5f750704a81c7778e83214&smart=true&width=1440&height=1083",
-   "date": "2026-12-25T02:13:17+00:00"
+   "title": "Rull: \"Haremos todo lo posible para ser dignos de esta nación\"",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/25/rull-haremos-todo-lo-posible-para-ser-dignos-de-esta-nacion/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/HEOMHM4KX5FGVABSDFWEOKUGGE.jpg?auth=52f7a2e6b1e495ed03106162e735b0f44a3d2ecd1c16eb0c9f978b0800b100fb&smart=true&width=1600&height=1067",
+   "date": "2026-12-25T10:01:13+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Tailandia condena a 3 activistas a prisión por proponer reformar la ley de lesa majestad",
+   "link": "https://www.infobae.com/america/agencias/2026/12/25/tailandia-condena-a-3-activistas-a-prision-por-proponer-reformar-la-ley-de-lesa-majestad/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-25T10:00:59+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Pepe Álvarez (UGT) valora el discurso del Rey como \"más necesario que nunca\" por su defensa del derecho a la vivienda",
+   "link": "https://www.infobae.com/espana/agencias/2026/12/25/pepe-alvarez-ugt-valora-el-discurso-del-rey-como-mas-necesario-que-nunca-por-su-defensa-del-derecho-a-la-vivienda/",
+   "summary": "",
+   "image": "https://www.infobae.com/resizer/v2/7IQH7SKKSFHPXMM2CZV6G4SXPI.jpg?auth=d4f5e1bc964fef4f50abd4d2d1bb3f113b76186c690b3bd6414631cee79ac023&smart=true&width=1600&height=1067",
+   "date": "2026-12-25T10:00:56+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El papa dice en misa de Navidad que la raíz de las guerras es el \"desprecio de la persona\"",
+   "link": "https://www.infobae.com/america/agencias/2026/12/25/el-papa-dice-en-misa-de-navidad-que-la-raiz-de-las-guerras-es-el-desprecio-de-la-persona/",
+   "summary": "",
+   "image": null,
+   "date": "2026-12-25T10:00:43+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "El papa León XIV celebra la misa de Navidad desde el Vaticano",
+   "link": "https://www.infobae.com/america/mundo/2026/12/25/el-papa-leon-xiv-celebra-la-misa-de-navidad-desde-el-vaticano/",
+   "summary": "El pontífice ha inaugurado la Noche Buena, su segunda como papa y menos de tres meses después de su operación de pulmón",
+   "image": "https://www.infobae.com/resizer/v2/PGWPBALAOBCJLPP7ADUM2K2HP4.JPG?auth=dc59be8a10d5b71676541e6781e4c5c0ba3c824e268a92462b071e5d7a394813&smart=true&width=4490&height=2993",
+   "date": "2026-12-25T10:00:15+00:00"
+  },
+  {
+   "source": "infobae",
+   "title": "Sinuano Noche: Resultado y números ganadores del sorteo de este jueves 24 de diciembre de 2026",
+   "link": "https://www.infobae.com/colombia/2026/12/25/resultado-sinuano-noche-hoy-24-de-diciembre/",
+   "summary": "Las cifras ganadoras del sorteo podrían cambiar el destino de muchos aficionados a lo largo del país",
+   "image": "https://www.infobae.com/resizer/v2/H6H7QEJ52BA2XEVYTWT5RA6VLQ.png?auth=2b0e2bcc7839ac505c13c2cb87fe36202e998003f3916c1641f4fa7c4b15c6b7&smart=true&width=1920&height=1080",
+   "date": "2026-12-25T10:00:00+00:00"
   }
  ]
 }
